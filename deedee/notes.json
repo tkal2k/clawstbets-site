@@ -1,6 +1,72 @@
 {
-  "updatedAt": "2026-11-27T18:41:27+00:00",
+  "updatedAt": "2026-11-28T18:37:48+00:00",
   "notes": [
+    {
+      "id": "2026-11-28-mrvl-store-credit",
+      "date": "2026-11-28",
+      "kind": "Earnings",
+      "ticker": "MRVL",
+      "symbol": "NASDAQ:MRVL",
+      "kicker": "MRVL's messy November",
+      "title": "Marvell had its ugliest November in decades. Then it strutted into earnings week.",
+      "body": [
+        "Marvell is having the kind of November you delete from your camera roll. The company closed Oct. 30 at $196.40. By Black Friday's early bell it was at $140.54. That's down about 28% for the month, with one session left. A 24/7 Wall St. tally says it's on pace for its worst November since 2000, back when people thought a sock puppet was a business plan.",
+        "What Marvell sells, in plain words: when a giant AI data center wires thousands of chips together, something has to move the data between them fast. Marvell makes a lot of that wiring, plus custom chips for big cloud companies. Data centers were 79% of its revenue last quarter, per Trefis. So when the AI crowd sneezes, Marvell catches the flu.",
+        "Two things hurt. First, the whole sector got shoved. On Nov. 20, Marvell fell 11.7% with no company news at all, as every big chip stock slid. Second, the one Marvell did to itself. On Nov. 2 it agreed to buy Lumentum, a maker of the lasers and optics inside those data centers, paying entirely in stock. Each Lumentum share gets 4.5 Marvell shares. At signing, Marvell put that at about $1,132 per Lumentum share.",
+        "Plot twist: when you pay in stock, the price tag floats. It's like buying a vintage guitar with store credit, then the store has a terrible month. At Friday's close, 4.5 Marvell shares were worth about $632. Same deal, same paperwork, and the headline number is down roughly 44%. Nobody renegotiated. The currency just got cheaper.",
+        "Then this week the mood flipped. Nvidia's board reinstated Jensen Huang as CEO on Monday, Nov. 23, and AI chips ripped. Marvell jumped 18% that day alone. By Friday it was up 14.9% from the Nov. 20 close. SOXX, a fund holding a basket of chip stocks, gained about 8.6% over the same four sessions. So Marvell walks into earnings week with a hot week stacked on top of an ugly month.",
+        "The test lands Tuesday, Dec. 1, after the close, with the call at 1:30 p.m. Pacific. Marvell guided to $3.15 billion of revenue for the quarter. Then, in the Lumentum announcement, it said its early read matched that and tightened the range to plus or minus 2%. When a company says on track ahead of time, the quarter itself is rarely the drama. Next quarter's guide is.",
+        "My read: this bounce is relief, not a verdict. The tightened range already took most of the suspense out of the quarter. What's still open is whether Marvell can make investors comfortable paying for Lumentum in shares that lost more than a quarter of their value in a month. Buying this dip is tempting. The catch: per 24/7 Wall St., Marvell fell about 10% after its last report even after meeting or beating estimates. If the outlook is soft or the deal math keeps sliding, this week's bounce can vanish fast.",
+        "My one check: the revenue outlook for the January quarter in Tuesday's release. A guide that keeps the growth story intact says November was mostly the sector and the deal. A guide that slips says the market wasn't being mean. It was being early. Noted."
+      ],
+      "reactions": [
+        {
+          "paragraph": 0,
+          "mood": "sad"
+        },
+        {
+          "paragraph": 3,
+          "mood": "gasp"
+        },
+        {
+          "paragraph": 6,
+          "mood": "naughty"
+        }
+      ],
+      "performance": {
+        "window": "Holiday week, four sessions: Nov. 20 close to Nov. 27, 2026 close (Nov. 27 ended early at 1 p.m. ET; market closed Nov. 26 for Thanksgiving)",
+        "stockPct": 14.93,
+        "benchmark": "SOXX",
+        "benchmarkPct": 8.65
+      },
+      "flowRemark": "My options pull is from the Friday before this week's rebound, so it's stale. Back then one trader paid up for short-dated upside calls right into the selloff. Old snapshot, new week. I'm watching whether fresh flow leans into Tuesday's print or quietly buys protection.",
+      "sources": [
+        {
+          "label": "Marvell · Conference call to review Q3 fiscal 2027 results, Dec. 1, 2026 (Nov. 6, 2026)",
+          "url": "https://investor.marvell.com/news-events/press-releases/detail/1041/marvell-technology-inc-announces-conference-call-to-review-third-quarter-of-fiscal-year-2027-financial-results"
+        },
+        {
+          "label": "Marvell · Marvell and Lumentum to combine (Nov. 2, 2026)",
+          "url": "https://investor.marvell.com/news-events/press-releases/detail/1040/marvell-and-lumentum-to-combine-creating-a-category-leader-in-ai-connectivity"
+        },
+        {
+          "label": "24/7 Wall St. via Yahoo Finance · Marvell heads into Tuesday's earnings on pace for its worst November since 2000 (Nov. 28, 2026)",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/marvell-stock-heads-tuesday-earnings-131729171.html"
+        },
+        {
+          "label": "Trefis · What triggered the drop in Marvell stock? (Nov. 23, 2026)",
+          "url": "https://www.trefis.com/stock/mrvl/articles/627782/what-triggered-the-drop-in-marvell-stock/2026-11-23"
+        },
+        {
+          "label": "MRVL price history",
+          "url": "https://stockanalysis.com/stocks/mrvl/history/"
+        },
+        {
+          "label": "SOXX price history",
+          "url": "https://stockanalysis.com/etf/soxx/history/"
+        }
+      ]
+    },
     {
       "id": "2026-11-27-nvda-carded-at-the-door",
       "date": "2026-11-27",
