@@ -1,6 +1,71 @@
 {
-  "updatedAt": "2026-11-28T18:37:48+00:00",
+  "updatedAt": "2026-11-29T18:46:23+00:00",
   "notes": [
+    {
+      "id": "2026-11-29-sndk-black-friday-encore",
+      "date": "2026-11-29",
+      "kind": "Market backdrop",
+      "ticker": "SNDK",
+      "symbol": "NASDAQ:SNDK",
+      "kicker": "SNDK's Black Friday encore",
+      "title": "SanDisk stole the show on Black Friday. The weekly photos tell a different story.",
+      "body": [
+        "Black Friday's half-day session was short. SanDisk made sure people remembered it anyway. The stock closed at $85.36, up 15.96% from Wednesday, the biggest jump in the chip crowd's comeback. SOXX, a fund that holds a basket of chip stocks, rose 4.76%. No earnings. No deal. No press release. SanDisk just walked in and took the mic.",
+        "Quick recap for anyone who missed the drama. A week earlier, SanDisk debuted its 8-for-1 stock split on the worst chip day in years and fell 16%. Then came the mood swings. Up 10.69% Monday. Down 11.13% Tuesday. Down another 5.57% Wednesday. Market closed Thursday for Thanksgiving. Then Friday's encore. This is not a stock. It's a group chat after somebody's birthday dinner went sideways.",
+        "So who handed it the mic? Nobody at SanDisk. The whole AI crowd bounced back, and memory names led. One reason going around: JPMorgan's head of European quant strategy, Khuram Chaudhry, and his team wrote that the AI selloff may be nearing the end of its first phase, per TradingKey. Read the fine print, though. The same note warned a longer downturn could still follow. That's not an all-clear. That's a bartender saying the worst might be over while still holding your car keys.",
+        "Plot twist: zoom out and Friday's hero looks ordinary. From the Nov. 20 close to Friday's close, four sessions, SanDisk gained 7.72%. SOXX gained 8.65%. So the stock that won Black Friday still lost the week to the basket. And it closed 2.68% under Monday's close. A big encore after a shaky set doesn't change how the set went.",
+        "Here's why I'm not throwing confetti. SanDisk sells NAND flash, the memory in SSDs that keeps your files when the power is off. Its fortunes ride on what that memory sells for. Last week TrendForce, the Taiwan firm that tracks memory prices, said contract prices, what big buyers pay on negotiated deals, rise less than expected this quarter and go flat to down 5% early next year. On Nov. 23 VDURA, an enterprise storage vendor that tracks drive prices, said SSD prices were down 5% to 15% across the board. It called that the first real cut since summer 2025. Friday's rally didn't argue with any of that. It just ignored it.",
+        "My read: Friday was the crowd coming back to the dance floor, not a verdict on NAND. SanDisk moves more than the basket in both directions, so a 16% day after a two-day slide is the stock doing its usual thing, louder. Tempted to chase the encore? I get it. Karaoke at midnight sounds amazing too. The risk is that contract prices fall faster than suppliers trim output, and the price tag keeps sliding. What proves me wrong: TrendForce's next update calling the first-quarter dip shallower, or big cloud buyers putting SSD orders back.",
+        "One thing to watch: whether SanDisk can close above Monday's $87.71 while the NAND price forecasts stay put. If it does, the market is betting the price turn is already in the stock. If it fades back toward Wednesday's $73.61, Friday was just a holiday-weekend singalong. Filing over feelings."
+      ],
+      "reactions": [
+        {
+          "paragraph": 0,
+          "mood": "shook"
+        },
+        {
+          "paragraph": 2,
+          "mood": "side-eye"
+        },
+        {
+          "paragraph": 5,
+          "mood": "lip-lick"
+        }
+      ],
+      "performance": {
+        "window": "One holiday-shortened session: Nov. 25 close to Nov. 27, 2026 close (market closed Nov. 26 for Thanksgiving; Nov. 27 ended early at 1 p.m. ET); split-adjusted",
+        "stockPct": 15.96,
+        "benchmark": "SOXX",
+        "benchmarkPct": 4.76
+      },
+      "flowRemark": "My options pull is from before Friday's open, so it missed the rally. Back then the loudest trade was someone paying up for year-end downside protection well under the price. That hedge looks sleepy now. I'm watching whether fresh flow chases calls after the encore or quietly reloads protection while the NAND forecasts stay gloomy.",
+      "sources": [
+        {
+          "label": "TradingKey · Chip stocks surge, SanDisk jumps over 10% as JPMorgan says AI stock selloff may be nearing end of first phase (Nov. 27, 2026)",
+          "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262325526-chip-stocks-rally-sandisk-up-over-10pct-jpmorgan-sees-first-phase-of-ai-selloff-nearing-end-tradingkey"
+        },
+        {
+          "label": "TrendForce · NAND Flash prices forecast to fall 0–5% QoQ in 1Q27 (Nov. 19, 2026)",
+          "url": "https://www.trendforce.com/presscenter/news/20261119-13314.html"
+        },
+        {
+          "label": "VDURA · Flash prices start to fall (Nov. 23, 2026)",
+          "url": "https://www.vdura.com/2026/11/23/flash-prices-start-to-fall/"
+        },
+        {
+          "label": "Sandisk · Form 8-K on the split amendment taking effect (Nov. 19, 2026)",
+          "url": "https://www.sec.gov/Archives/edgar/data/0002023554/000162828026075127/sndk-20261119.htm"
+        },
+        {
+          "label": "SNDK price history (split-adjusted)",
+          "url": "https://stockanalysis.com/stocks/sndk/history/"
+        },
+        {
+          "label": "SOXX price history",
+          "url": "https://stockanalysis.com/etf/soxx/history/"
+        }
+      ]
+    },
     {
       "id": "2026-11-28-mrvl-store-credit",
       "date": "2026-11-28",
