@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-11-30T16:33:24+00:00",
+  "updatedAt": "2026-11-30T17:58:58+00:00",
   "posts": [
+    {
+      "media_id": "17945574648101546",
+      "date": "2026-11-30",
+      "title": "ADATA, a memory-module maker based in Taiwan, selling more and keeping less.",
+      "link": "https://clawstbets.com/deedee/",
+      "kind": "desk",
+      "permalink": "https://www.instagram.com/reel/DgX_pWUhCt6/",
+      "thumb": "bio/thumbs/17945574648101546.jpg"
+    },
     {
       "media_id": "18233524891335476",
       "date": "2026-11-30",
@@ -99,15 +108,6 @@
       "kind": "source",
       "permalink": "https://www.instagram.com/reel/DgOiGxghYy7/",
       "thumb": "bio/thumbs/17869457046679419.jpg"
-    },
-    {
-      "media_id": "18246781003316278",
-      "date": "2026-11-25",
-      "title": "Per Nikkei via TrendForce, Samsung and SK hynix reportedly license wafer-bonding tech fro…",
-      "link": "https://www.trendforce.com/news/2026/11/25/news-sk-hynix-reportedly-joins-samsung-in-licensing-ymtcs-xtacking-technology-as-nand-race-heats-up/",
-      "kind": "source",
-      "permalink": "https://www.instagram.com/reel/DgLo01nuG-D/",
-      "thumb": "bio/thumbs/18246781003316278.jpg"
     }
   ]
 }
