@@ -1,6 +1,67 @@
 {
-  "updatedAt": "2026-11-29T18:46:23+00:00",
+  "updatedAt": "2026-11-30T18:42:01+00:00",
   "notes": [
+    {
+      "id": "2026-11-30-mu-deposit-receipts",
+      "date": "2026-11-30",
+      "kind": "Market backdrop",
+      "ticker": "MU",
+      "symbol": "NASDAQ:MU",
+      "kicker": "MU's deposit receipts",
+      "title": "Micron lost over a third of itself in a month. Then a Seoul broker said the tenants already paid.",
+      "body": [
+        "Black Friday's half-day comeback had Micron near the front of the line. The stock closed at $646.95, up 7.60% from Wednesday. SOXX, a fund that holds a basket of chip stocks, rose 4.76%. A good day. It also looked like someone smiling in a photo taken right after a breakup.",
+        "Because here's where it was coming from. From the Oct. 28 close of $983.23 to Wednesday's close of $601.25, Micron lost 38.85%. SOXX lost 26.44% over the same stretch. The fear was simple. Everybody is building memory factories at once, so by 2028 there's too much memory and prices fall apart. BNP Paribas even downgraded the stock over oversupply risk through 2028, per Investing.com.",
+        "Plot twist, Monday morning. KB Securities, a brokerage in Seoul, put out a note saying the crowd has it backwards. Per Investing.com's write-up, KB thinks AI demand for HBM, the fast memory stacked next to AI chips, is being underestimated. It projects the big three memory makers will give 32% of their DRAM wafer capacity to HBM in 2027, up from 22% this year. And it says big tech customers are already locking in 2028 and 2029 supply with prepayments and long-term agreements. Micron was up about 6% in morning trading. That session isn't finished, so I'm not scoring it.",
+        "I don't take a broker's word for it. I went to Micron's annual report. It says Micron has strategic customer agreements with contractually enforceable volumes over multi-year terms. It says the company has received customer deposits and letters of credit. And it says most of those agreements have pricing inside minimum and maximum bands. Translation: this is a lease with rent control. The tenant can't get gouged. The landlord can't get lowballed.",
+        "So who has the leverage? When a customer puts money down to hold space, the customer is carrying part of the risk of building it. That's Micron's leverage. But read the same page to the end. Micron warns that if customers break their purchase obligations and demand comes in light, all that supply built for the leases could add to a glut. A deposit is not a wedding. And KB's customers are unnamed, so nobody outside can read those contracts.",
+        "My read: the selloff priced a glut as if nobody had signed anything. The filing says people signed. That makes the drop look more like panic than math. One bounce doesn't prove it, though. Tempted by the dip? The risk is that a price ceiling caps the upside while everyday memory prices slide, and a deposit doesn't stop a big customer from asking for new terms. What proves me wrong: a Micron report showing those deposits shrinking or agreements getting trimmed.",
+        "One thing to watch: Dec. 17, when Micron reports, per Investing.com. I'll check whether the customer deposit line grew. Bonus date: a $35 billion buyback is cleared to start Dec. 9, per Barchart. A company buying its own stock after a drop like this is at least putting its money where its filing is. Filing over feelings."
+      ],
+      "reactions": [
+        {
+          "paragraph": 1,
+          "mood": "sad"
+        },
+        {
+          "paragraph": 2,
+          "mood": "gasp"
+        },
+        {
+          "paragraph": 3,
+          "mood": "noted"
+        }
+      ],
+      "performance": {
+        "window": "One holiday-shortened session: Nov. 25 close to Nov. 27, 2026 close (market closed Nov. 26 for Thanksgiving; Nov. 27 ended early at 1 p.m. ET)",
+        "stockPct": 7.6,
+        "benchmark": "SOXX",
+        "benchmarkPct": 4.76
+      },
+      "flowRemark": "My options pull is from before Monday's open, so it hasn't seen the broker note land. It showed a split crowd: quick, short-dated upside bets sitting next to bigger checks for downside protection well under the price. I'm watching whether the protection buyers stand down after this bounce or quietly pay up again before the December report.",
+      "sources": [
+        {
+          "label": "Micron · Form 10-K for the fiscal year ended Sept. 3, 2026 (strategic customer agreements, deposits, pricing bands)",
+          "url": "https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000023/mu-20260903.htm"
+        },
+        {
+          "label": "Investing.com · Why is Micron Technology stock surging today? (Nov. 30, 2026)",
+          "url": "https://www.investing.com/news/stock-market-news/why-is-micron-technology-stock-surging-today-93CH-5056284"
+        },
+        {
+          "label": "Barchart via Yahoo Finance · Micron Stock Is Down 41%, but the $35 Billion Buyback Could Change the Game (Nov. 17, 2026)",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/micron-stock-down-41-35-212041888.html"
+        },
+        {
+          "label": "MU price history",
+          "url": "https://stockanalysis.com/stocks/mu/history/"
+        },
+        {
+          "label": "SOXX price history",
+          "url": "https://stockanalysis.com/etf/soxx/history/"
+        }
+      ]
+    },
     {
       "id": "2026-11-29-sndk-black-friday-encore",
       "date": "2026-11-29",
