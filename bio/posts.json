@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-11-29T19:29:23+00:00",
+  "updatedAt": "2026-11-30T01:48:01+00:00",
   "posts": [
+    {
+      "media_id": "18382648792242800",
+      "date": "2026-11-30",
+      "title": "Per The Tribune, Yahoo News and Seoul Economic Daily, Trump told reporters two new Nvidia…",
+      "link": "https://en.sedaily.com/world/2026/11/30/trump-says-nvidia-to-unveil-two-chips-that-will-make",
+      "kind": "source",
+      "permalink": "https://www.instagram.com/reel/DgWQkCDsVmD/",
+      "thumb": "bio/thumbs/18382648792242800.jpg"
+    },
     {
       "media_id": "18111533417631124",
       "date": "2026-11-29",
@@ -99,15 +108,6 @@
       "kind": "source",
       "permalink": "https://www.instagram.com/reel/DgLRx8CSFMY/",
       "thumb": "bio/thumbs/17897869914527213.jpg"
-    },
-    {
-      "media_id": "18115817606233274",
-      "date": "2026-11-25",
-      "title": "Dell, a server and PC maker, sold parts bought cheap.",
-      "link": "https://clawstbets.com/deedee/",
-      "kind": "desk",
-      "permalink": "https://www.instagram.com/reel/DgLKGj6zoTj/",
-      "thumb": "bio/thumbs/18115817606233274.jpg"
     }
   ]
 }
