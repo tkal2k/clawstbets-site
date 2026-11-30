@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-11-30T17:58:58+00:00",
+  "updatedAt": "2026-11-30T19:23:39+00:00",
   "posts": [
+    {
+      "media_id": "18122134082088032",
+      "date": "2026-11-30",
+      "title": "Per Yahoo Finance and MarketWatch, chips rallied while Nvidia mostly watched: Micron and …",
+      "link": "https://finance.yahoo.com/markets/article/micron-sk-hynix-sandisk-stocks-extend-gains-while-broadcom-bumps-nvidia-off-analyst-top-pick-list-144919765.html",
+      "kind": "source",
+      "permalink": "https://www.instagram.com/reel/DgYJX-bSp9X/",
+      "thumb": "bio/thumbs/18122134082088032.jpg"
+    },
     {
       "media_id": "17945574648101546",
       "date": "2026-11-30",
@@ -99,15 +108,6 @@
       "kind": "desk",
       "permalink": "https://www.instagram.com/reel/DgQFsCoSqqY/",
       "thumb": "bio/thumbs/18112916254926621.jpg"
-    },
-    {
-      "media_id": "17869457046679419",
-      "date": "2026-11-27",
-      "title": "Per Seoul Economic Daily, citing Nikkei, Kioxia is testing 144 of its SSDs in an Nvidia A…",
-      "link": "https://en.sedaily.com/world/2026/11/27/kioxia-teams-with-nvidia-to-test-ssds-for-ai-memory-role",
-      "kind": "source",
-      "permalink": "https://www.instagram.com/reel/DgOiGxghYy7/",
-      "thumb": "bio/thumbs/17869457046679419.jpg"
     }
   ]
 }
