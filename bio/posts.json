@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-11-30T19:23:39+00:00",
+  "updatedAt": "2026-12-01T01:50:08+00:00",
   "posts": [
+    {
+      "media_id": "18122636777051120",
+      "date": "2026-12-01",
+      "title": "Per TechCrunch and Taiwan News, Gigabyte says the Nvidia sample server reportedly found i…",
+      "link": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
+      "kind": "source",
+      "permalink": "https://www.instagram.com/reel/DgY1kg9xvGV/",
+      "thumb": "bio/thumbs/18122636777051120.jpg"
+    },
     {
       "media_id": "18122134082088032",
       "date": "2026-11-30",
@@ -99,15 +108,6 @@
       "kind": "source",
       "permalink": "https://www.instagram.com/reel/DgQb-K5hSVV/",
       "thumb": "bio/thumbs/18124223276320707.jpg"
-    },
-    {
-      "media_id": "18112916254926621",
-      "date": "2026-11-27",
-      "title": "A chiplet splits one big chip into small specialized dies joined in one package.",
-      "link": "https://clawstbets.com/deedee/",
-      "kind": "desk",
-      "permalink": "https://www.instagram.com/reel/DgQFsCoSqqY/",
-      "thumb": "bio/thumbs/18112916254926621.jpg"
     }
   ]
 }
