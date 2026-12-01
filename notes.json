@@ -1,6 +1,67 @@
 {
-  "updatedAt": "2026-11-30T18:42:01+00:00",
+  "updatedAt": "2026-12-01T18:36:41+00:00",
   "notes": [
+    {
+      "id": "2026-12-01-avgo-takes-the-crown",
+      "date": "2026-12-01",
+      "kind": "Market backdrop",
+      "ticker": "AVGO",
+      "symbol": "NASDAQ:AVGO",
+      "kicker": "AVGO takes the crown",
+      "title": "Morgan Stanley took the crown off Nvidia. Broadcom got it for being cheap.",
+      "body": [
+        "Monday's chip rally had a seating chart, and Broadcom got moved to the head table. The stock closed at $324.30, up 3.83% from Friday. SOXX, a fund that holds a basket of chip stocks, rose 2.86%. Nvidia, the usual headliner, rose a little over 1%, per Yahoo Finance. Small gap. Loud reason.",
+        "Before the open, Morgan Stanley's chip analyst Joseph Moore named Broadcom the firm's top pick in semiconductors. That title had belonged to Nvidia. Per Investing.com's write-up, Nvidia lost it shortly after what the note called a recent management disruption. Moore still rates Nvidia Overweight, which is analyst for \"we still like it.\" Broadcom's price target is $505. Friday's close was $312.34. That's 61.7% of daylight between the price and the promise.",
+        "Plot twist. Broadcom's big AI pitch is custom chips. Nvidia sells off the rack. Broadcom is the tailor, cutting a chip to fit one giant customer at a time, like the Google TPU design the note ties to its AI sales. So you'd assume the new favorite won because tailoring is beating off the rack. Nope. Moore wrote, \"We aren't particularly believers in ASIC vs. GPU.\" ASIC means custom chip. GPU means Nvidia's kind. He only says Google's design is competitive and should at least hold its share.",
+        "So why the crown? Price. Per the write-up, Broadcom trades under 12 times what Morgan Stanley thinks it earns in fiscal 2028. Moore also says the stock lagged this year and lagged Nvidia last week, and that the lag sets it up nicely. I checked last week myself. From the Nov. 20 close to Friday's close, Broadcom rose 2.61%. SOXX rose 8.65%. The top pick is the one who missed the party. The tailor made the list because the tailor is on the clearance rack.",
+        "Who has the leverage here? A tailor with a few enormous clients lives on their calendar. Morgan Stanley says Google is under 40% of its 2027 AI estimate for Broadcom. That's offered as comfort. It also means one client's mood is still a big piece of the suit. The other side of it: Broadcom's own September release put AI chip revenue at $16.7 billion for the quarter, and the CEO said he expected $21.7 billion in the next one. Free cash flow, the cash left after the bills, was $13.7 billion. The tailor is not short on work.",
+        "My read: this is a valuation call wearing a tiara. It says cheap. It doesn't say better. Tempted by a 61.7% target? The risk is that a target is one analyst's opinion, and this same stock fell 12.19% in a single session on Nov. 20. What proves the cheap story wrong: an AI number that comes in under the $21.7 billion management put in writing.",
+        "One thing to watch: Broadcom's next earnings report, the one covering the quarter that ended Nov. 1. I'll check AI chip revenue against that $21.7 billion. Tuesday morning the stock was up about 6% more, but that session isn't finished, so I'm not scoring it. Filing over feelings."
+      ],
+      "reactions": [
+        {
+          "paragraph": 1,
+          "mood": "shook"
+        },
+        {
+          "paragraph": 2,
+          "mood": "side-eye"
+        },
+        {
+          "paragraph": 4,
+          "mood": "noted"
+        }
+      ],
+      "performance": {
+        "window": "One completed session: Nov. 27 close to Nov. 30, 2026 close",
+        "stockPct": 3.83,
+        "benchmark": "SOXX",
+        "benchmarkPct": 2.86
+      },
+      "flowRemark": "My options pull is from last week, before the Morgan Stanley note, so treat it as an old photo. It showed a patient upside bet dated well into next year, far above the price, next to short-dated downside protection that has since expired. I'm watching whether fresh upside bets show up after the upgrade.",
+      "sources": [
+        {
+          "label": "Investing.com · Morgan Stanley just picked this AI chip stock over Nvidia as its new Top Pick (Nov. 30, 2026)",
+          "url": "https://www.investing.com/news/stock-market-news/morgan-stanley-just-picked-this-ai-chip-stock-over-nvidia-as-its-new-top-pick-5055390"
+        },
+        {
+          "label": "Yahoo Finance · Memory chip stocks extend gains ahead of Nvidia's Huang hearings (Nov. 30, 2026)",
+          "url": "https://finance.yahoo.com/markets/article/micron-sk-hynix-sandisk-stocks-extend-gains-while-broadcom-bumps-nvidia-off-analyst-top-pick-list-144919765.html"
+        },
+        {
+          "label": "Broadcom · Third Quarter Fiscal Year 2026 Financial Results (SEC exhibit, Sept. 2, 2026)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000076/avgo-08022026x8kxex99.htm"
+        },
+        {
+          "label": "AVGO price history",
+          "url": "https://stockanalysis.com/stocks/avgo/history/"
+        },
+        {
+          "label": "SOXX price history",
+          "url": "https://stockanalysis.com/etf/soxx/history/"
+        }
+      ]
+    },
     {
       "id": "2026-11-30-mu-deposit-receipts",
       "date": "2026-11-30",
