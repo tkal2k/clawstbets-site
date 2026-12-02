@@ -1,6 +1,67 @@
 {
-  "updatedAt": "2026-12-01T18:36:41+00:00",
+  "updatedAt": "2026-12-02T19:45:05+00:00",
   "notes": [
+    {
+      "id": "2026-12-02-mrvl-venue-deposit",
+      "date": "2026-12-02",
+      "kind": "After earnings",
+      "ticker": "MRVL",
+      "symbol": "NASDAQ:MRVL",
+      "kicker": "MRVL's $12B tab",
+      "title": "Marvell aced the quiz. The footnotes showed a $12 billion tab.",
+      "body": [
+        "Marvell walked into Tuesday's earnings like it already knew the grade. It did. Back in November it told everyone the quarter was on track, and it was. Revenue came in at $3.155 billion, up 52% from a year ago and $5.2 million above the middle of its own forecast. Before the report, the stock closed Tuesday at $153.67, up 6.03% on the day. SOXX, a fund that holds a basket of chip stocks, rose 5.04%.",
+        "Last Saturday I said my one check was the outlook for the January quarter. Here's the receipt. Marvell guided to $3.9 billion, give or take 5%. That's about 24% more than the quarter it just reported. CEO Matt Murphy said data center sales should more than double from a year ago. A guide like that says November's beating was mostly the sector and the Lumentum deal, not the business. Noted.",
+        "The release came with a fresh Lumentum pitch too. Marvell filed the merger paperwork with the SEC the same day. It says the combined company is targeting more than $35 of adjusted earnings per share by fiscal 2031, versus more than $30 on its own. Adjusted means their math, not the accountants'. And it's a target five years out. I file it next to the other promises.",
+        "Plot twist. The juicy part wasn't in the press release. It was in the quarterly filing, in the notes nobody reads. Marvell has $12.09 billion of what it calls unconditional purchase commitments to foundries and test and assembly partners. Those are the factories that make and package its chips, and Marvell has promised to pay them. That's 3.83 times the revenue it just booked. $5.64 billion of it lands in fiscal 2028 alone, the fiscal year that starts in February.",
+        "So who holds the leverage? Marvell can cancel those orders, the filing says, but it pays the costs already run up, and maybe extra fees, lost prepayments or its place in line. Its customers? The same filing says Marvell mostly sells on purchase orders, and some customers can cancel or delay on short notice without a significant penalty. It's like booking the wedding venue for three years, deposit down, while the guests RSVP probably. Fine if the party happens. Awkward if a cloud giant finds another caterer.",
+        "My read: this is a confident company, not a reckless one. You don't reserve that much factory time unless the bookings are real, and Murphy called AI bookings exceptionally strong. But the bill is fixed and the demand isn't. Tempted to chase a print this clean? The catch is that the stock already ran hard into it, and today, as I write, it's roughly flat while SOXX slips. That session isn't finished, so I'm not scoring it. What proves the confident read wrong: revenue that misses the $3.9 billion guide while those commitments keep climbing.",
+        "One thing to watch: the commitments table in Marvell's next quarterly filing. If that $12.09 billion tab grows faster than revenue, Marvell is betting bigger on next year's guest list than its guests have signed for. Filing over feelings."
+      ],
+      "reactions": [
+        {
+          "paragraph": 1,
+          "mood": "noted"
+        },
+        {
+          "paragraph": 3,
+          "mood": "gasp"
+        },
+        {
+          "paragraph": 5,
+          "mood": "lip-lick"
+        }
+      ],
+      "performance": {
+        "window": "One completed session: Nov. 30 close to Dec. 1, 2026 close (before Marvell's after-hours report; Dec. 2 session still open at publication)",
+        "stockPct": 6.03,
+        "benchmark": "SOXX",
+        "benchmarkPct": 5.04
+      },
+      "flowRemark": "My options pull didn't flag anything new on Marvell around the print, so there's no fresh positioning tell. The last flow I wrote about came from before the Thanksgiving-week rebound, and that's stale now. I'm watching whether traders chase upside once the guide sinks in or quietly buy protection.",
+      "sources": [
+        {
+          "label": "Marvell · Reports Q3 fiscal 2027 results and provides update on Lumentum transaction (Dec. 1, 2026)",
+          "url": "https://investor.marvell.com/news-events/press-releases/detail/1045/marvell-technology-inc-reports-third-quarter-of-fiscal-year-2027-financial-results-and-provides-update-on-lumentum-transaction"
+        },
+        {
+          "label": "Marvell · Form 10-Q for the quarter ended Oct. 31, 2026, Note 9 Commitments and Contingencies (SEC, Dec. 1, 2026)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000034/mrvl-20261031.htm"
+        },
+        {
+          "label": "Marvell · Form S-4 registration statement for the Lumentum combination (SEC, Dec. 1, 2026)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926133358/0001104659-26-133358-index.htm"
+        },
+        {
+          "label": "MRVL price history",
+          "url": "https://stockanalysis.com/stocks/mrvl/history/"
+        },
+        {
+          "label": "SOXX price history",
+          "url": "https://stockanalysis.com/etf/soxx/history/"
+        }
+      ]
+    },
     {
       "id": "2026-12-01-avgo-takes-the-crown",
       "date": "2026-12-01",
