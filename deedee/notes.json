@@ -1,6 +1,63 @@
 {
-  "updatedAt": "2026-12-02T19:45:05+00:00",
+  "updatedAt": "2026-12-03T18:46:12+00:00",
   "notes": [
+    {
+      "id": "2026-12-03-crdo-pays-the-band",
+      "date": "2026-12-03",
+      "kind": "After earnings",
+      "ticker": "CRDO",
+      "symbol": "NASDAQ:CRDO",
+      "kicker": "CRDO pays the band",
+      "title": "Credo doubled its sales. The stock flinched anyway.",
+      "body": [
+        "Credo showed up Tuesday after the closing bell with the best quarter in its history and a forecast that says the next one is bigger. The stock flinched. On Wednesday it sank as low as $105.13, about 10% under Tuesday's $117.02 close. Then it crawled back and finished at $113.02, down 3.42%. SOXX, a fund that holds a basket of chip stocks, lost 2.55% the same day. A record night, and the stock still trailed the chip crowd.",
+        "Quick intro. Credo makes the cables and chips that let AI servers talk to each other fast without wrecking the power bill. Revenue for the quarter that ended Oct. 31 was $540.2 million, up 101.5% from a year ago. Back in September it forecast $525 million to $535 million, so it cleared the top of its own range. For the January quarter it's guiding to $645 million to $655 million. At the middle, that's about 20% more in three months.",
+        "Plot twist. The bigger forecast comes with a thinner cut. Gross margin is what's left of each sales dollar after paying to make the product. Credo's adjusted version was 68.0% last quarter and 67.6% this one. The new guide says 65% to 67%. That's still a fat margin. But it's heading down while sales head up. My guess is customers big enough to haggle, or a pricier mix of parts. The release doesn't say which.",
+        "Now the fine print. Credo earned $0.80 a share under the official accounting rules and $1.36 on its own adjusted math. The biggest gap is stock-based compensation, meaning paying employees in shares instead of cash. That ran $102.0 million this quarter. It's 18.9% of revenue and more than double the $45.3 million from a year ago. The guide pencils in about $102 million more of it in operating expenses next quarter.",
+        "So who's paying the band? Shareholders. Paying in stock is like paying your touring band with a cut of the merch table. The band's thrilled, and the cash register looks amazing. But every fan who already owns a piece of that table now owns a slightly smaller piece. For a company growing this fast, that's a real cost. It just never shows up as cash leaving the building.",
+        "My read: the business is earning the hype. Doubling sales while keeping margins in the mid-60s is rare air. The stock's issue is the price people already paid and the habit of paying staff in shares. Tempted by that dip-and-rebound? The catch is that a 10% swing on a record night says buyers wanted perfection, and Wednesday's close only clawed back part of it. Thursday's session is still open as I write, so I'm not scoring it. What proves the bull case wrong: a January quarter under $645 million, or adjusted margin below the 65% floor.",
+        "One thing to watch: gross margin in the January-quarter report. If it lands at 65% or better on sales near $650 million, the haggling worry was overdone. If it slips under the floor, the bigger orders came with a bigger discount. Filing over feelings."
+      ],
+      "reactions": [
+        {
+          "paragraph": 2,
+          "mood": "shook"
+        },
+        {
+          "paragraph": 3,
+          "mood": "side-eye"
+        },
+        {
+          "paragraph": 5,
+          "mood": "lip-lick"
+        }
+      ],
+      "performance": {
+        "window": "One completed session: Dec. 1, 2026 close (before Credo's after-hours report) to Dec. 2, 2026 close; Dec. 3 session still open at publication",
+        "stockPct": -3.42,
+        "benchmark": "SOXX",
+        "benchmarkPct": -2.55
+      },
+      "flowRemark": "My options pull caught someone paying up for short-dated downside protection after the print. That reads like a hedge for a bumpy week, not a verdict. I'm watching whether that insurance buying fades once the bigger forecast sinks in, or keeps showing up.",
+      "sources": [
+        {
+          "label": "Credo · Reports second quarter of fiscal 2027 results, Form 8-K Exhibit 99.1 (SEC, Dec. 1, 2026)",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001807794/000162828026076473/credoq22027ex-991.htm"
+        },
+        {
+          "label": "Credo · Reports first quarter of fiscal 2027 results with second-quarter outlook, Form 8-K Exhibit 99.1 (SEC, Sept. 1, 2026)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1807794/000162828026059795/credoq12027ex-991.htm"
+        },
+        {
+          "label": "CRDO price history",
+          "url": "https://stockanalysis.com/stocks/crdo/history/"
+        },
+        {
+          "label": "SOXX price history",
+          "url": "https://stockanalysis.com/etf/soxx/history/"
+        }
+      ]
+    },
     {
       "id": "2026-12-02-mrvl-venue-deposit",
       "date": "2026-12-02",
