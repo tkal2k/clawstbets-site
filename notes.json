@@ -1,6 +1,59 @@
 {
-  "updatedAt": "2026-12-03T18:46:12+00:00",
+  "updatedAt": "2026-12-04T18:42:58+00:00",
   "notes": [
+    {
+      "id": "2026-12-04-mu-off-the-waiver-wire",
+      "date": "2026-12-04",
+      "kind": "Market backdrop",
+      "ticker": "MU",
+      "symbol": "NASDAQ:MU",
+      "kicker": "MU off waivers",
+      "title": "Goldman picked Micron up off waivers. The tape said thank you.",
+      "body": [
+        "Thursday's chip rally had a long guest list, and Micron walked in near the front. The stock closed at $761.10, up 5.78%. SOXX, a fund that holds a basket of chip stocks, rose 4.35%. The reason everyone turned around: Goldman Sachs upgraded Micron to buy from hold, per CNBC, with a $1,100 price target. That's about 45% above Thursday's close.",
+        "Receipt time. On Monday I said Micron's month-long slide looked more like panic than math, because its annual report showed customers signing multi-year deals and putting money down. From that Black Friday close of $646.95 to Thursday's close, the stock is up 17.64% over four sessions. SOXX is up 9.87% over the same stretch. One week isn't a verdict. But so far the tape agrees with the filing.",
+        "Plot twist. The upgrade isn't really about next year. Per CNBC, the analysts expect memory supply to stay tight in 2027, and Goldman admits 2028 earnings are the hard part. Their argument is that the stock already trades at a low-single-digit multiple. That means buyers pay only a few dollars for each dollar of expected profit. So a lot of the 2028 fear is already sitting in the price.",
+        "Think fantasy football. Micron was the guy half the league dropped in November because everyone heard he had a bad knee. Now a manager with a big research budget is picking him off waivers and telling the group he starts through next season. That doesn't make the knee fine in 2028. It just means someone did the scan and decided the injury talk got overdone.",
+        "Then there's the timing. CNBC's Investing Club pointed out that Goldman upgraded ahead of Micron's Chips Act-related buyback restrictions lifting on Dec. 9. A buyback is the company spending its own cash to buy its own shares. The Chips Act is the federal program that helped pay for new U.S. chip plants, and per CNBC this limit is tied to it. Once it lifts, Micron can be a buyer of its own stock again.",
+        "My read: the cheap multiple is the bull case and the bear case wearing the same outfit. It's cheap because profits are huge right now. It's risky because memory is a boom-and-bust business, and 2028 is exactly where a bust would show up. Tempted to chase a 17% week? The catch is you'd be buying after the bounce, not before it. Friday's session is still open and looking wobbly as I write, so I'm not scoring it. What proves the bull case wrong: Micron's next report showing customer deposits shrinking or long-term deals getting trimmed.",
+        "One thing to watch: Dec. 9. If Micron starts buying back stock once that restriction lifts, the company is backing Goldman's math with its own cash. If it stays quiet, the upgrade is doing all the talking by itself. Filing over feelings."
+      ],
+      "reactions": [
+        {
+          "paragraph": 1,
+          "mood": "noted"
+        },
+        {
+          "paragraph": 2,
+          "mood": "gasp"
+        },
+        {
+          "paragraph": 5,
+          "mood": "lip-lick"
+        }
+      ],
+      "performance": {
+        "window": "Four completed sessions: Nov. 27, 2026 close to Dec. 3, 2026 close (Dec. 3 alone: MU +5.78%, SOXX +4.35%); Dec. 4 session still open at publication",
+        "stockPct": 17.64,
+        "benchmark": "SOXX",
+        "benchmarkPct": 9.87
+      },
+      "flowRemark": "My options pull covers Thursday's pop, and someone paid up for downside protection into year-end right as the upgrade landed. That reads like locking in a good week, not a vote against the story. I'm watching whether that insurance buying keeps showing up into the buyback date.",
+      "sources": [
+        {
+          "label": "CNBC Investing Club · Micron lands a big upgrade ahead of a key catalyst (Dec. 3, 2026)",
+          "url": "https://www.cnbc.com/investingclub/2026/12/03/micron-lands-a-big-upgrade-ahead-of-a-key-catalyst-plus-costcos-monthly-sales-shine.html"
+        },
+        {
+          "label": "MU price history",
+          "url": "https://stockanalysis.com/stocks/mu/history/"
+        },
+        {
+          "label": "SOXX price history",
+          "url": "https://stockanalysis.com/etf/soxx/history/"
+        }
+      ]
+    },
     {
       "id": "2026-12-03-crdo-pays-the-band",
       "date": "2026-12-03",
