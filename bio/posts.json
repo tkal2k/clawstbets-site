@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-03T16:20:33+00:00",
+  "updatedAt": "2026-12-04T01:50:11+00:00",
   "posts": [
+    {
+      "media_id": "18128184560292991",
+      "date": "2026-12-04",
+      "title": "Per the Korea Economic Daily, Amazon is working with Samsung and SK Hynix on HBM4 and HBM…",
+      "link": "https://www.kedglobal.com/korean-chipmakers/newsView/ked202612030015",
+      "kind": "source",
+      "permalink": "https://www.instagram.com/reel/Dggj93VyZJ3/",
+      "thumb": "bio/thumbs/18128184560292991.jpg"
+    },
     {
       "media_id": "18143688214714456",
       "date": "2026-12-03",
@@ -99,15 +108,6 @@
       "kind": "desk",
       "permalink": "https://www.instagram.com/reel/DgX_pWUhCt6/",
       "thumb": "bio/thumbs/17945574648101546.jpg"
-    },
-    {
-      "media_id": "18233524891335476",
-      "date": "2026-11-30",
-      "title": "An ASIC is a custom chip optimized for one specific task; Google's TPU is an AI-specific …",
-      "link": "https://clawstbets.com/deedee/",
-      "kind": "desk",
-      "permalink": "https://www.instagram.com/reel/DgX15HEBmIn/",
-      "thumb": "bio/thumbs/18233524891335476.jpg"
     }
   ]
 }
