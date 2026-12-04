@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-04T04:08:24+00:00",
+  "updatedAt": "2026-12-04T16:19:04+00:00",
   "posts": [
+    {
+      "media_id": "18258548521308344",
+      "date": "2026-12-04",
+      "title": "CXL, Compute Express Link, lets the CPU and attached devices share one memory space.",
+      "link": "https://clawstbets.com/deedee/",
+      "kind": "desk",
+      "permalink": "https://www.instagram.com/reel/DgiHZPkIvN-/",
+      "thumb": "bio/thumbs/18258548521308344.jpg"
+    },
     {
       "media_id": "18105207293063780",
       "date": "2026-12-04",
@@ -99,15 +108,6 @@
       "kind": "desk",
       "permalink": "https://www.instagram.com/reel/DgY9gNTPe8q/",
       "thumb": "bio/thumbs/18121655066048972.jpg"
-    },
-    {
-      "media_id": "18122636777051120",
-      "date": "2026-12-01",
-      "title": "Per TechCrunch and Taiwan News, Gigabyte says the Nvidia sample server reportedly found i…",
-      "link": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
-      "kind": "source",
-      "permalink": "https://www.instagram.com/reel/DgY1kg9xvGV/",
-      "thumb": "bio/thumbs/18122636777051120.jpg"
     }
   ]
 }
