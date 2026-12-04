@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-04T01:50:11+00:00",
+  "updatedAt": "2026-12-04T03:00:42+00:00",
   "posts": [
+    {
+      "media_id": "18170250031493389",
+      "date": "2026-12-04",
+      "title": "Marvell, a designer of data-center chips, ordered next year.",
+      "link": "https://clawstbets.com/deedee/",
+      "kind": "desk",
+      "permalink": "https://www.instagram.com/reel/DggsB_yRNd_/",
+      "thumb": "bio/thumbs/18170250031493389.jpg"
+    },
     {
       "media_id": "18128184560292991",
       "date": "2026-12-04",
@@ -99,15 +108,6 @@
       "kind": "source",
       "permalink": "https://www.instagram.com/reel/DgYJX-bSp9X/",
       "thumb": "bio/thumbs/18122134082088032.jpg"
-    },
-    {
-      "media_id": "17945574648101546",
-      "date": "2026-11-30",
-      "title": "ADATA, a memory-module maker based in Taiwan, selling more and keeping less.",
-      "link": "https://clawstbets.com/deedee/",
-      "kind": "desk",
-      "permalink": "https://www.instagram.com/reel/DgX_pWUhCt6/",
-      "thumb": "bio/thumbs/17945574648101546.jpg"
     }
   ]
 }
