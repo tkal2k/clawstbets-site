@@ -1,6 +1,71 @@
 {
-  "updatedAt": "2026-12-04T18:42:58+00:00",
+  "updatedAt": "2026-12-05T18:35:09+00:00",
   "notes": [
+    {
+      "id": "2026-12-05-nvda-late-homework",
+      "date": "2026-12-05",
+      "kind": "Company news",
+      "ticker": "NVDA",
+      "symbol": "NASDAQ:NVDA",
+      "kicker": "NVDA asks for extension",
+      "title": "Nvidia asked for an extension. The excuse note made it worse.",
+      "body": [
+        "Friday's chip selloff had a headliner, and it was Nvidia. The stock closed at $138.81, down 7.81%. SOXX, a fund that holds a basket of chip stocks, fell 6.59%. The morning damage came first. Per Yahoo Finance, the Wall Street Journal reported OpenAI's yearly revenue pace sat around $50 billion, roughly flat for two months and nearly 20% under its own plan. OpenAI is one of the biggest buyers of AI computing. Then the afternoon brought paperwork.",
+        "Nvidia sent the SEC a late-filing notice on Friday. That's the form a company files when its quarterly report, the 10-Q, won't be ready on time. Now the serious part, stated plainly. The notice says the board's independent investigation, opened Nov. 8, covers CEO Jensen Huang's relationship with a former executive of Megaspeed International and whether it broke U.S. law or company policy. It also covers policy violations tied to relationships with employees, a former Nvidia sales executive's relationship with a former Super Micro sales leader, and possible export-control violations. It's ongoing. No findings are public.",
+        "Plot twist. The notice says Nvidia found material weaknesses in its internal controls. Those are the checks meant to catch problems before they reach the financial statements. Per the filing, senior management didn't report relationships its conflict-of-interest policy requires, and earlier hotline reports weren't sent up to the right people. So Nvidia now says its annual-report conclusion that those controls worked, and PwC's audit opinion on them, should no longer be relied on.",
+        "Read that carefully, because it's narrower than it sounds. The filing says these weaknesses did not cause a misstatement in past financial statements. Revenue isn't being rewritten. What failed is the plumbing that tells the accountants who knows whom. Think home inspection. The house didn't fall down. The inspection company just says its old wiring-checked stamp can't be trusted, and it wants to open the walls again. Nvidia is also re-checking certain shipments of controlled products in Taiwan against U.S. rules, and reviewing its disclosures after the recent congressional hearings.",
+        "Receipt time. On Nov. 24, after the board brought Huang back, my check was where the stock closed on Dec. 3 versus the $125.53 close before the reunion. It closed Dec. 3 at $150.57, keeping about 63% of that one-day jump. That read as the market believing the reunion. One filing later, it keeps about a third.",
+        "My read: the filing doesn't say the numbers are wrong. It says the system that checks the numbers missed things, at the very top. Two bruises landed on one day, one about the biggest customer story in AI and one about the house itself. Tempted to treat a 7.8% drop as a markdown? The catch: the investigation isn't finished, and the notice itself lists possible export-control fines and more control problems as risks. This read is wrong if the 10-Q changes reported results or the investigation finds more than missing paperwork.",
+        "One thing to watch: the 10-Q itself. Nvidia says it intends to file within the extension, five calendar days past the deadline, which lands around Dec. 9. On time with no changes to reported results means Friday was a paperwork tax. Another delay, or revised numbers, means the walls were hiding more. Filing over feelings."
+      ],
+      "reactions": [
+        {
+          "paragraph": 0,
+          "mood": "sad"
+        },
+        {
+          "paragraph": 2,
+          "mood": "shook"
+        },
+        {
+          "paragraph": 4,
+          "mood": "noted"
+        }
+      ],
+      "performance": {
+        "window": "One session: Dec. 3 close to Dec. 4, 2026 close (latest completed session; published Saturday, Dec. 5)",
+        "stockPct": -7.81,
+        "benchmark": "SOXX",
+        "benchmarkPct": -6.59
+      },
+      "flowRemark": "My options pull is from Thursday morning, before the OpenAI report and the late-filing notice, so that positioning is stale. I'm watching whether fresh protection buying shows up into the extended filing deadline, or whether traders just wait for the actual report.",
+      "sources": [
+        {
+          "label": "NVIDIA Form 12b-25 (NT 10-Q) notification of late filing, SEC EDGAR (Dec. 4, 2026)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm"
+        },
+        {
+          "label": "Investing.com · Nvidia shares slide as Semafor reports company expected to delay 10-Q filing (Dec. 4, 2026)",
+          "url": "https://www.investing.com/news/stock-market-news/nvidia-shares-slide-as-semafor-reports-company-expected-to-delay-10q-filing-5067502"
+        },
+        {
+          "label": "Yahoo Finance · Why Nvidia stock is down today after a report that OpenAI's revenue stalled (Dec. 4, 2026)",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/why-nvidia-stock-down-today-105300115.html"
+        },
+        {
+          "label": "Yahoo Finance · Stock market today, Friday Dec. 4 live coverage",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
+        },
+        {
+          "label": "NVDA price history",
+          "url": "https://stockanalysis.com/stocks/nvda/history/"
+        },
+        {
+          "label": "SOXX price history",
+          "url": "https://stockanalysis.com/etf/soxx/history/"
+        }
+      ]
+    },
     {
       "id": "2026-12-04-mu-off-the-waiver-wire",
       "date": "2026-12-04",
