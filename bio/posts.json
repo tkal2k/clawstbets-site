@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-05T16:21:14+00:00",
+  "updatedAt": "2026-12-05T20:00:01+00:00",
   "posts": [
+    {
+      "media_id": "18045459437835358",
+      "date": "2026-12-05",
+      "title": "Per Counterpoint, via Seoul Economic Daily, China's YMTC shipped about 50% more NAND bits…",
+      "link": "https://en.sedaily.com/business/2026/12/05/chinas-nand-shipments-jump-50-percent-nearing-samsung-and",
+      "kind": "source",
+      "permalink": "https://www.instagram.com/reel/DglFgaMpLsd/",
+      "thumb": "bio/thumbs/18045459437835358.jpg"
+    },
     {
       "media_id": "18383240338215546",
       "date": "2026-12-05",
@@ -99,15 +108,6 @@
       "kind": "desk",
       "permalink": "https://www.instagram.com/reel/Dgc92o_zFk6/",
       "thumb": "bio/thumbs/17991542142088226.jpg"
-    },
-    {
-      "media_id": "18109888700620661",
-      "date": "2026-12-02",
-      "title": "Per Seoul Economic Daily and DRAMeXchange, commodity NAND contract prices fell 8% in Nove…",
-      "link": "https://en.sedaily.com/market/2026/11/30/dram-price-growth-slows-to-18-percent-in-november-as-nand",
-      "kind": "source",
-      "permalink": "https://www.instagram.com/reel/DgbaVL2h852/",
-      "thumb": "bio/thumbs/18109888700620661.jpg"
     }
   ]
 }
