@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-05T01:52:10+00:00",
+  "updatedAt": "2026-12-05T16:21:14+00:00",
   "posts": [
+    {
+      "media_id": "18383240338215546",
+      "date": "2026-12-05",
+      "title": "HBF, High Bandwidth Flash, stacks dense NAND to feed AI chips like HBM does.",
+      "link": "https://clawstbets.com/deedee/",
+      "kind": "desk",
+      "permalink": "https://www.instagram.com/reel/Dgkscn1hj-i/",
+      "thumb": "bio/thumbs/18383240338215546.jpg"
+    },
     {
       "media_id": "17991578289093549",
       "date": "2026-12-05",
@@ -99,15 +108,6 @@
       "kind": "source",
       "permalink": "https://www.instagram.com/reel/DgbaVL2h852/",
       "thumb": "bio/thumbs/18109888700620661.jpg"
-    },
-    {
-      "media_id": "17908964745670155",
-      "date": "2026-12-01",
-      "title": "Per Waymo and 24/7 Wall St., AMD jumped 8% the day Waymo named it a multiyear chip partne…",
-      "link": "https://waymo.com/blog/2026/12/waymoxamd/",
-      "kind": "source",
-      "permalink": "https://www.instagram.com/reel/Dgaus6UBg_s/",
-      "thumb": "bio/thumbs/17908964745670155.jpg"
     }
   ]
 }
