@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-04T19:23:36+00:00",
+  "updatedAt": "2026-12-05T01:52:10+00:00",
   "posts": [
+    {
+      "media_id": "17991578289093549",
+      "date": "2026-12-05",
+      "title": "Per Reuters, via Seoul Economic Daily and Korea Times, SK hynix's Solidigm dropped its $4…",
+      "link": "https://en.sedaily.com/world/2026/12/04/sk-hynix-scraps-45-billion-nand-plant-plan-in-new-york",
+      "kind": "source",
+      "permalink": "https://www.instagram.com/reel/DgjI_JPBs7k/",
+      "thumb": "bio/thumbs/17991578289093549.jpg"
+    },
     {
       "media_id": "18068803490797770",
       "date": "2026-12-04",
@@ -99,15 +108,6 @@
       "kind": "source",
       "permalink": "https://www.instagram.com/reel/Dgaus6UBg_s/",
       "thumb": "bio/thumbs/17908964745670155.jpg"
-    },
-    {
-      "media_id": "18109313051330814",
-      "date": "2026-12-01",
-      "title": "A process node like 3nm is a chipmaker's label for a manufacturing generation, not a meas…",
-      "link": "https://clawstbets.com/deedee/",
-      "kind": "desk",
-      "permalink": "https://www.instagram.com/reel/DgaZU7Qhx7T/",
-      "thumb": "bio/thumbs/18109313051330814.jpg"
     }
   ]
 }
