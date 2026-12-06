@@ -1,6 +1,67 @@
 {
-  "updatedAt": "2026-12-05T18:35:09+00:00",
+  "updatedAt": "2026-12-06T18:44:50+00:00",
   "notes": [
+    {
+      "id": "2026-12-06-arm-merch-table",
+      "date": "2026-12-06",
+      "kind": "Company news",
+      "ticker": "ARM",
+      "symbol": "NASDAQ:ARM",
+      "kicker": "ARM's top fan: family",
+      "title": "Arm's biggest customer turned out to be family. A short seller brought receipts.",
+      "body": [
+        "Thursday, Arm strolled into lunch looking great. Then a short seller pulled out a camera. Per 24/7 Wall St, Hunterbrook Media posted an investigation at 12:04 p.m. Eastern, and the stock slid from about $184 to about $174 within minutes. It shook that off and closed up 3.34%. Friday was the hangover. Arm closed at $161.39, down 10.15%. SOXX, a fund holding a basket of chip stocks, fell 6.59%. Over both sessions, Arm lost 7.15% and SOXX lost 2.52%.",
+        "Here's the gossip. SoftBank owns most of Arm. Hunterbrook says companies SoftBank controls or funds, like chip designers Ampere and Graphcore and the Stargate data-center project, have become big Arm customers. Its math: yearly sales to SoftBank-controlled companies went from about $4 million to about $700 million in two years. It says those deals were 14% of Arm's revenue last fiscal year and 61% of its growth, and that Arm grew 9% without them, not the 23% it reported. Its sister fund, Hunterbrook Capital, disclosed it is short Arm. That means it profits if the stock falls.",
+        "Plot twist. The report's point isn't that the money is fake. It's why the money shows up. Per Hunterbrook, SoftBank has pledged most of its Arm shares as collateral for a loan of about $25 billion. A pricier Arm means a bigger borrowing base. So the alleged loop goes like this: the parent buys from the kid, the kid looks popular, and the parent borrows against the kid's popularity.",
+        "Now the other side, stated plainly. SoftBank and Arm say the related-party deals are on market terms. SoftBank says its chip investments follow their own business goals, not Arm's share price. Arm says it doesn't comment on commercial agreements and called one of Hunterbrook's profit comparisons incomplete. No regulator or auditor has found anything. This is a short seller's analysis and two companies pushing back.",
+        "Think of a band that sells out its merch table every night. Great look. Then someone notices the label's own staff bought about one shirt in seven. The shirts are real. The cash cleared. The question is how the table does when the label stops shopping. Hunterbrook says Arm traded at about 34 times sales before the report. At that price, you're paying for the crowd, not the label.",
+        "My read: Friday mixed three stories, the OpenAI revenue report, Nvidia's late filing and this one. So I won't pin the whole 10% on Hunterbrook. The part it owns best is the gap, about 4.6 points worse than SOXX over two days. Tempted to call that a discount on a premium name? The catch: Arm's filings show it sells to SoftBank companies, but Hunterbrook says the arrangements aren't fully disclosed, and Arm hasn't publicly walked through the growth math. This read is wrong if Arm shows outside customers carrying its growth on their own.",
+        "One thing to watch: the related-party revenue in Arm's next quarterly report. If it shrinks while total revenue still grows, the band can fill the room without the label. If it keeps climbing, the merch table needs a closer look. Filing over feelings."
+      ],
+      "reactions": [
+        {
+          "paragraph": 0,
+          "mood": "sad"
+        },
+        {
+          "paragraph": 2,
+          "mood": "gasp"
+        },
+        {
+          "paragraph": 5,
+          "mood": "lip-lick"
+        }
+      ],
+      "performance": {
+        "window": "Two completed sessions: Dec. 2 close to Dec. 4, 2026 close (Hunterbrook report posted midday Dec. 3; Dec. 4 alone: ARM -10.15%, SOXX -6.59%; published Sunday, Dec. 6)",
+        "stockPct": -7.15,
+        "benchmark": "SOXX",
+        "benchmarkPct": -2.52
+      },
+      "flowRemark": "My options pull has nothing on Arm, so there's no positioning to read here, stale or fresh. I'm watching whether protection buying shows up once the short report has had a weekend to sink in, or whether traders shrug and wait for Arm's own numbers.",
+      "sources": [
+        {
+          "label": "Hunterbrook Media · Far From Arm's Length (Dec. 3, 2026; Hunterbrook Capital discloses a short position)",
+          "url": "https://newsletter.hntrbrk.com/p/far-from-arms-length"
+        },
+        {
+          "label": "24/7 Wall St · Short seller Hunterbrook is betting against Arm stock",
+          "url": "https://247wallst.com/investing/2026/12/04/short-seller-hunterbrook-is-betting-against-arm-stock/"
+        },
+        {
+          "label": "The Motley Fool · Why Arm Holdings stock was falling today (Dec. 4, 2026)",
+          "url": "https://www.fool.com/investing/2026/12/04/why-arm-holdings-stock-was-falling-today/"
+        },
+        {
+          "label": "ARM price history",
+          "url": "https://stockanalysis.com/stocks/arm/history/"
+        },
+        {
+          "label": "SOXX price history",
+          "url": "https://stockanalysis.com/etf/soxx/history/"
+        }
+      ]
+    },
     {
       "id": "2026-12-05-nvda-late-homework",
       "date": "2026-12-05",
