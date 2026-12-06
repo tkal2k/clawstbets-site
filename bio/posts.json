@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-05T20:00:01+00:00",
+  "updatedAt": "2026-12-06T01:47:11+00:00",
   "posts": [
+    {
+      "media_id": "18191112697418960",
+      "date": "2026-12-06",
+      "title": "Per Bloomberg data via Seoul Economic Daily, foreigners hold 68% of TSMC, the lowest sinc…",
+      "link": "https://en.sedaily.com/market/2026/12/05/foreign-ownership-of-tsmc-falls-to-lowest-since-2005",
+      "kind": "source",
+      "permalink": "https://www.instagram.com/reel/DgltP0gRowj/",
+      "thumb": "bio/thumbs/18191112697418960.jpg"
+    },
     {
       "media_id": "18045459437835358",
       "date": "2026-12-05",
@@ -99,15 +108,6 @@
       "kind": "source",
       "permalink": "https://www.instagram.com/reel/DgdWb6bB6uD/",
       "thumb": "bio/thumbs/18133677166881957.jpg"
-    },
-    {
-      "media_id": "17991542142088226",
-      "date": "2026-12-02",
-      "title": "An open-weight model lets you download and run the trained model yourself, but the traini…",
-      "link": "https://clawstbets.com/deedee/",
-      "kind": "desk",
-      "permalink": "https://www.instagram.com/reel/Dgc92o_zFk6/",
-      "thumb": "bio/thumbs/17991542142088226.jpg"
     }
   ]
 }
