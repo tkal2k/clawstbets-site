@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-06T16:23:34+00:00",
+  "updatedAt": "2026-12-06T19:27:59+00:00",
   "posts": [
+    {
+      "media_id": "18005314788018699",
+      "date": "2026-12-06",
+      "title": "Per CEO Sanjay Mehrotra (via Seoul Economic Daily and TrendForce), Micron is pretty much …",
+      "link": "https://en.sedaily.com/world/2026/12/06/micron-exits-mobile-nand-bets-all-on-ai-servers",
+      "kind": "source",
+      "permalink": "https://www.instagram.com/reel/Dgnmo-ZOFlf/",
+      "thumb": "bio/thumbs/18005314788018699.jpg"
+    },
     {
       "media_id": "18135546514747227",
       "date": "2026-12-06",
@@ -99,15 +108,6 @@
       "kind": "desk",
       "permalink": "https://www.instagram.com/reel/DgfixrOgd3d/",
       "thumb": "bio/thumbs/18143688214714456.jpg"
-    },
-    {
-      "media_id": "18671631415032532",
-      "date": "2026-12-02",
-      "title": "Per DeepSeek's own DeepInfer Q&A and Caixin, its open-sourced code runs V4.1 Flash on Hua…",
-      "link": "https://www.caixinglobal.com/2026-12-02/deepseek-opens-a-way-to-run-its-ai-models-on-huawei-chips-102510945.html",
-      "kind": "source",
-      "permalink": "https://www.instagram.com/reel/DgdrALFPJ25/",
-      "thumb": "bio/thumbs/18671631415032532.jpg"
     }
   ]
 }
