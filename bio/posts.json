@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-06T19:27:59+00:00",
+  "updatedAt": "2026-12-07T01:46:16+00:00",
   "posts": [
+    {
+      "media_id": "18122674826002089",
+      "date": "2026-12-07",
+      "title": "Per Bloomberg and WSJ reporting via Seoul Economic Daily, OpenAI now treats revenue, not …",
+      "link": "https://en.sedaily.com/world/2026/12/07/openai-orders-staff-to-prioritize-near-term-revenue-after",
+      "kind": "source",
+      "permalink": "https://www.instagram.com/reel/DgoR7wVv1tA/",
+      "thumb": "bio/thumbs/18122674826002089.jpg"
+    },
     {
       "media_id": "18005314788018699",
       "date": "2026-12-06",
@@ -99,15 +108,6 @@
       "kind": "source",
       "permalink": "https://www.instagram.com/reel/Dggj93VyZJ3/",
       "thumb": "bio/thumbs/18128184560292991.jpg"
-    },
-    {
-      "media_id": "18143688214714456",
-      "date": "2026-12-03",
-      "title": "Export controls mean some buyers need a government license, and blocked buyers go on the …",
-      "link": "https://clawstbets.com/deedee/",
-      "kind": "desk",
-      "permalink": "https://www.instagram.com/reel/DgfixrOgd3d/",
-      "thumb": "bio/thumbs/18143688214714456.jpg"
     }
   ]
 }
