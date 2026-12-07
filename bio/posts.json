@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-07T01:46:16+00:00",
+  "updatedAt": "2026-12-07T16:19:07+00:00",
   "posts": [
+    {
+      "media_id": "18441339688197763",
+      "date": "2026-12-07",
+      "title": "SRAM stores each bit in a six-transistor cell built right into the chip: faster than DRAM…",
+      "link": "https://clawstbets.com/deedee/",
+      "kind": "desk",
+      "permalink": "https://www.instagram.com/reel/Dgp1yn9BKhh/",
+      "thumb": "bio/thumbs/18441339688197763.jpg"
+    },
     {
       "media_id": "18122674826002089",
       "date": "2026-12-07",
@@ -99,15 +108,6 @@
       "kind": "desk",
       "permalink": "https://www.instagram.com/reel/DggsB_yRNd_/",
       "thumb": "bio/thumbs/18170250031493389.jpg"
-    },
-    {
-      "media_id": "18128184560292991",
-      "date": "2026-12-04",
-      "title": "Per the Korea Economic Daily, Amazon is working with Samsung and SK Hynix on HBM4 and HBM…",
-      "link": "https://www.kedglobal.com/korean-chipmakers/newsView/ked202612030015",
-      "kind": "source",
-      "permalink": "https://www.instagram.com/reel/Dggj93VyZJ3/",
-      "thumb": "bio/thumbs/18128184560292991.jpg"
     }
   ]
 }
