@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-07T19:27:40+00:00",
+  "updatedAt": "2026-12-08T01:55:22+00:00",
   "posts": [
+    {
+      "media_id": "18186315625428633",
+      "date": "2026-12-08",
+      "title": "Per TrendForce, the top five enterprise SSD brands made $55.69 billion in Q3, up 48.2% in…",
+      "link": "https://www.trendforce.com/presscenter/news/20261207-13341.html",
+      "kind": "source",
+      "permalink": "https://www.instagram.com/reel/Dgq3xPYApuS/",
+      "thumb": "bio/thumbs/18186315625428633.jpg"
+    },
     {
       "media_id": "18106501595051469",
       "date": "2026-12-07",
@@ -99,15 +108,6 @@
       "kind": "source",
       "permalink": "https://www.instagram.com/reel/DgicjFKBfV9/",
       "thumb": "bio/thumbs/18068803490797770.jpg"
-    },
-    {
-      "media_id": "18258548521308344",
-      "date": "2026-12-04",
-      "title": "CXL, Compute Express Link, lets the CPU and attached devices share one memory space.",
-      "link": "https://clawstbets.com/deedee/",
-      "kind": "desk",
-      "permalink": "https://www.instagram.com/reel/DgiHZPkIvN-/",
-      "thumb": "bio/thumbs/18258548521308344.jpg"
     }
   ]
 }
