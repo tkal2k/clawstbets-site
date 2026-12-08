@@ -1,6 +1,72 @@
 {
-  "updatedAt": "2026-12-07T18:37:12+00:00",
+  "updatedAt": "2026-12-08T18:38:25+00:00",
   "notes": [
+    {
+      "id": "2026-12-08-vrt-ribbon-cutting",
+      "date": "2026-12-08",
+      "kind": "Market backdrop",
+      "ticker": "VRT",
+      "symbol": "NYSE:VRT",
+      "kicker": "VRT cut ribbon, fell",
+      "title": "Vertiv opened a new factory on Monday. Wall Street left the party early.",
+      "body": [
+        "Monday's market threw an AI party and nobody wanted to dance. Vertiv, the company that sells the power and cooling gear that keeps AI data centers from melting, closed at $174.77. That's down 8.76% in one session. SOXX, a fund holding a basket of chip stocks, fell 4.17% the same day. Vertiv doesn't even make chips. It still got hit twice as hard.",
+        "The bad vibes started late last week. Per Investing.com, a Wall Street Journal report on Thursday night said OpenAI's annualized revenue had stalled near $50 billion, nearly 20% short of its own fourth-quarter target. Then Nvidia delayed its quarterly filing, with a new deadline of December 9. Friday morning, Vertiv was already down about 8% in a broad tech selloff, per GuruFocus. Monday piled on.",
+        "Here's why a power company catches a chatbot's cold. OpenAI needs a mountain of computing. The buildings that house those chips need power distribution, backup batteries and cooling. Vertiv sells that plumbing. If the customer at the top of the chain is earning less than it planned, investors start asking whether the builders at the bottom slow down. The market isn't waiting around for the answer.",
+        "Plot twist. On Monday, the same day the stock dropped, Vertiv cut the ribbon on its second factory in Ras Al Khaimah, in the UAE. It makes PowerBar, long metal bars that carry electricity from the main power gear to the server racks. Vertiv says the plant should lift its regional PowerBar capacity by about 120%. The press release went out Tuesday morning and name-checks AI, cloud and hyperscale data centers. Read the room? Vertiv read a different room.",
+        "My read: the company is acting like it sees orders coming, and the stock is acting like it sees a bill coming. It's buying a bigger couch the same week your roommate says rent might be late. Both can be rational. One of them is wrong. A factory gets paid back over years, not over one ugly Monday. The tape is pricing the next few months.",
+        "Some context. GuruFocus puts Vertiv's 52-week high at $379.94. Monday's close is less than half that. This stock already took the walk of shame home once this year. Monday was another rough night out, not the first.",
+        "Tempting? Sure. A beaten-up supplier opening a factory straight into the fear is exactly the setup that makes fingers drift toward the buy button. The catch: if AI customers really are tapping the brakes, a new plant just means more capacity sitting idle, and the stock can get cheaper still. What would prove the optimists wrong is simple. Vertiv's next quarterly orders shrink.",
+        "What I'm watching first: whether Nvidia files its overdue quarterly report by December 9. If the biggest name in AI chips can't get its paperwork in, the whole buildout trade keeps flinching, and Vertiv flinches with it. If it files clean, the party might get its music back. Not financial advice. Just DD."
+      ],
+      "reactions": [
+        {
+          "paragraph": 0,
+          "mood": "sad"
+        },
+        {
+          "paragraph": 3,
+          "mood": "gasp"
+        },
+        {
+          "paragraph": 6,
+          "mood": "lip-lick"
+        }
+      ],
+      "performance": {
+        "window": "Mon Dec 7, 2026, one completed session (close vs Fri Dec 4 close)",
+        "stockPct": -8.76,
+        "benchmark": "SOXX",
+        "benchmarkPct": -4.17
+      },
+      "flowRemark": "Someone went shopping for a quick bounce in short-dated calls during the dip. One-week bets like that expire fast, and that read is from before Tuesday's factory news, so I'm treating it as a mood, not a map.",
+      "sources": [
+        {
+          "label": "Vertiv release: UAE PowerBar manufacturing expansion (Dec 8, 2026)",
+          "url": "https://www.prnewswire.com/news-releases/vertiv-expands-uae-power-manufacturing-capacity-to-support-growing-ai-and-digital-infrastructure-demand-302960599.html"
+        },
+        {
+          "label": "GuruFocus: Vertiv falls 8.8% to $174.77 (Dec 7, 2026)",
+          "url": "https://www.gurufocus.com/news/9243147/is-vertiv-holdings-co-vrt-a-bargain-after-88-drop-gf-value-says-undervalued"
+        },
+        {
+          "label": "GuruFocus: Vertiv falls as tech selloff hits AI infrastructure (Dec 4, 2026)",
+          "url": "https://www.gurufocus.com/news/9240342/vertiv-vrt-shares-fall-8-as-tech-selloff-hits-ai-infrastructure-stocks"
+        },
+        {
+          "label": "Investing.com: WSJ report on OpenAI revenue vs Q4 target (Dec 7, 2026)",
+          "url": "https://www.investing.com/news/stock-market-news/why-is-advanced-micro-devices-stock-sliding-today-93CH-5071310"
+        },
+        {
+          "label": "Yahoo Finance: Nvidia 10-Q delay leads chips lower (Dec 7, 2026)",
+          "url": "https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-micron-gets-a-downgrade-132823818.html"
+        },
+        {
+          "label": "CryptoBriefing: Nvidia 10-Q delay, Dec 9 deadline (Dec 7, 2026)",
+          "url": "https://cryptobriefing.com/amd-stock-falls-nvidia-filing-delay-ai-pause/"
+        }
+      ]
+    },
     {
       "id": "2026-12-07-on-dumped-twice",
       "date": "2026-12-07",
