@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-08T16:20:33+00:00",
+  "updatedAt": "2026-12-08T19:26:38+00:00",
   "posts": [
+    {
+      "media_id": "18142230058728464",
+      "date": "2026-12-08",
+      "title": "Per StockAnalysis and Thurrott, the EU named AWS and Azure the first cloud gatekeepers un…",
+      "link": "https://stockanalysis.com/news/eu-designates-aws-azure-cloud-gatekeepers/",
+      "kind": "source",
+      "permalink": "https://www.instagram.com/reel/DgswE2-uwuN/",
+      "thumb": "bio/thumbs/18142230058728464.jpg"
+    },
     {
       "media_id": "18126022712283187",
       "date": "2026-12-08",
@@ -99,15 +108,6 @@
       "kind": "source",
       "permalink": "https://www.instagram.com/reel/DglFgaMpLsd/",
       "thumb": "bio/thumbs/18045459437835358.jpg"
-    },
-    {
-      "media_id": "18383240338215546",
-      "date": "2026-12-05",
-      "title": "HBF, High Bandwidth Flash, stacks dense NAND to feed AI chips like HBM does.",
-      "link": "https://clawstbets.com/deedee/",
-      "kind": "desk",
-      "permalink": "https://www.instagram.com/reel/Dgkscn1hj-i/",
-      "thumb": "bio/thumbs/18383240338215546.jpg"
     }
   ]
 }
