@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-08T19:26:38+00:00",
+  "updatedAt": "2026-12-09T01:50:26+00:00",
   "posts": [
+    {
+      "media_id": "18007070450806104",
+      "date": "2026-12-09",
+      "title": "Per Seoul Economic Daily, Nomura cut its Samsung target 11.9% and SK hynix 19.1% on a sha…",
+      "link": "https://en.sedaily.com/market/2026/12/08/nomura-cuts-samsung-sk-hynix-targets-after-six-month-hold",
+      "kind": "source",
+      "permalink": "https://www.instagram.com/reel/Dgtb_RXBDKD/",
+      "thumb": "bio/thumbs/18007070450806104.jpg"
+    },
     {
       "media_id": "18142230058728464",
       "date": "2026-12-08",
@@ -99,15 +108,6 @@
       "kind": "source",
       "permalink": "https://www.instagram.com/reel/DgltP0gRowj/",
       "thumb": "bio/thumbs/18191112697418960.jpg"
-    },
-    {
-      "media_id": "18045459437835358",
-      "date": "2026-12-05",
-      "title": "Per Counterpoint, via Seoul Economic Daily, China's YMTC shipped about 50% more NAND bits…",
-      "link": "https://en.sedaily.com/business/2026/12/05/chinas-nand-shipments-jump-50-percent-nearing-samsung-and",
-      "kind": "source",
-      "permalink": "https://www.instagram.com/reel/DglFgaMpLsd/",
-      "thumb": "bio/thumbs/18045459437835358.jpg"
     }
   ]
 }
