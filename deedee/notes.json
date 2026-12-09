@@ -1,6 +1,71 @@
 {
-  "updatedAt": "2026-12-08T18:38:25+00:00",
+  "updatedAt": "2026-12-09T18:36:41+00:00",
   "notes": [
+    {
+      "id": "2026-12-09-mu-curfew-lifted",
+      "date": "2026-12-09",
+      "kind": "Company news",
+      "ticker": "MU",
+      "symbol": "NASDAQ:MU",
+      "kicker": "MU's curfew is over",
+      "title": "Micron's two-year curfew just ended. Uncle Sam kept a spare key.",
+      "body": [
+        "Micron spent two years on a government curfew. Wednesday it got the house keys back, and the stock went out dancing. Around 1:30 p.m. Eastern it was near $731, up about 10% from Tuesday's close. The party is still going as I write, so that's a mid-session price, not a final score.",
+        "It needed the night out. From last Thursday's close to Tuesday's close, Micron fell 12.61%, from $761.10 to $665.15. SOXX, a fund holding a basket of chip stocks, fell 11.10%. Right in the middle of that, Bernstein downgraded Micron and cut its price target to $760 from $1,300, per CNBC reporting. The worry is that memory prices peak within about a year. Goldman had upgraded the same stock four days earlier. Pick a lane, Wall Street.",
+        "So what's the curfew? In December 2024, Micron signed deals for Chips Act money, the federal program that helps pay for U.S. chip plants. Those deals came with limits on buybacks, which is when a company spends its own cash on its own shares. Fewer shares means each one left owns a bigger slice. December 9 is the two-year mark, and Micron's board has cleared up to $35.16 billion for it.",
+        "Plot twist. Everyone is calling this the end of a ban. I read the annual report, and the fine print is less romantic. Micron was allowed to buy some stock during those two years, up to set amounts. And for the next three years, buybacks still come with conditions, including limits tied to free cash flow. That's the cash left after running the business and building the factories. So Micron got its keys back. Uncle Sam still has a spare set.",
+        "Can it afford the shopping trip? Micron says it made $33.2 billion of free cash flow last quarter alone, and it ended that quarter with $68.3 billion more cash than debt. Management says it expects to return all its excess cash to shareholders over time. The $35.16 billion would cover a bit under 5% of the company at Tuesday's price, by my math. That's a real buyer showing up. It's also permission, not a promise. The filing says the plan doesn't oblige Micron to buy a single share.",
+        "My read: the buyback is a nice cushion, and it's the wrong thing to fall in love with. It doesn't change what a memory chip sells for. If Bernstein is right about prices, the cash that pays for all this shrinks right when shareholders want it most. Tempted to chase a 10% green candle? The catch is you'd be paying up for news that had been sitting on the calendar for months.",
+        "Receipt check. Last Friday I said to watch whether Micron actually starts buying once the date hits. The date hit. I haven't seen the company announce a purchase yet. So the next stop is December 17, when Micron reports. I want to hear what it bought, or how fast it plans to. I also want cash flow holding up after the factory bills. A bigger buyback next to shrinking cash flow would prove the party crowd wrong. Filing over feelings."
+      ],
+      "reactions": [
+        {
+          "paragraph": 3,
+          "mood": "shook"
+        },
+        {
+          "paragraph": 5,
+          "mood": "naughty"
+        },
+        {
+          "paragraph": 6,
+          "mood": "noted"
+        }
+      ],
+      "performance": {
+        "window": "Three completed sessions: Dec. 3 close to Dec. 8, 2026 close (Dec. 9 session still open at publication)",
+        "stockPct": -12.61,
+        "benchmark": "SOXX",
+        "benchmarkPct": -11.1
+      },
+      "flowRemark": "My options pull is from before the curfew lifted, so treat it as an old photo. Back then someone was paying up for downside protection into year-end. I'm watching whether that buyer renews the insurance after this pop or lets it lapse ahead of earnings.",
+      "sources": [
+        {
+          "label": "Micron Form 10-K, fiscal 2026: repurchase authorization and Chips Act limits",
+          "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm"
+        },
+        {
+          "label": "Micron prepared remarks: cash flow, net cash, capital return (Sept 30, 2026)",
+          "url": "https://s25.q4cdn.com/621799436/files/doc_financials/2026/q4/Q4-FY26-Prepared-Remarks.pdf"
+        },
+        {
+          "label": "Seeking Alpha via TradingView: Micron jumps as buyback limits expire (Dec 9, 2026)",
+          "url": "https://www.tradingview.com/news/seekingalpha:57a7044d7094b:0-ai-chip-stocks-gain-micron-jumps-on-buyback-freedom/"
+        },
+        {
+          "label": "Crypto Briefing on CNBC report: Bernstein and Goldman split on Micron (Dec 7, 2026)",
+          "url": "https://cryptobriefing.com/micron-bernstein-downgrade-goldman-upgrade/"
+        },
+        {
+          "label": "Micron release: fiscal first-quarter call set for Dec 17, 2026",
+          "url": "https://finviz.com/news/425476/micron-technology-to-report-fiscal-first-quarter-results-on-december-17-2026"
+        },
+        {
+          "label": "StockAnalysis: Micron daily price history",
+          "url": "https://stockanalysis.com/stocks/mu/history/"
+        }
+      ]
+    },
     {
       "id": "2026-12-08-vrt-ribbon-cutting",
       "date": "2026-12-08",
