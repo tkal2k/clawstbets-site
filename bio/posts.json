@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-09T16:19:51+00:00",
+  "updatedAt": "2026-12-09T19:22:52+00:00",
   "posts": [
+    {
+      "media_id": "18112887677255389",
+      "date": "2026-12-09",
+      "title": "Per CNBC, Micron jumped as a CHIPS Act limit on its buybacks expired.",
+      "link": "https://www.cnbc.com/2026/12/09/stocks-moving-the-most-today-live-updates.html",
+      "kind": "source",
+      "permalink": "https://www.instagram.com/reel/DgvUZvfTuMX/",
+      "thumb": "bio/thumbs/18112887677255389.jpg"
+    },
     {
       "media_id": "18582789622075120",
       "date": "2026-12-09",
@@ -99,15 +108,6 @@
       "kind": "source",
       "permalink": "https://www.instagram.com/reel/Dgnmo-ZOFlf/",
       "thumb": "bio/thumbs/18005314788018699.jpg"
-    },
-    {
-      "media_id": "18135546514747227",
-      "date": "2026-12-06",
-      "title": "High NA EUV, ASML's newest chip printer, keeps EUV's 13.5 nm light but widens the optics …",
-      "link": "https://clawstbets.com/deedee/",
-      "kind": "desk",
-      "permalink": "https://www.instagram.com/reel/DgnRf1avhw2/",
-      "thumb": "bio/thumbs/18135546514747227.jpg"
     }
   ]
 }
