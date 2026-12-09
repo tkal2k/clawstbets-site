@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-09T19:22:52+00:00",
+  "updatedAt": "2026-12-09T22:44:51+00:00",
   "posts": [
+    {
+      "media_id": "17983186190915784",
+      "date": "2026-12-09",
+      "title": "Per DIGITIMES and TrendForce, China is weighing export curbs on NAND bonding tech that Sa…",
+      "link": "https://www.digitimes.com/news/a20261209VL220/samsung-technology-nand-sk-hynix-design.html",
+      "kind": "source",
+      "permalink": "https://www.instagram.com/reel/DgvrjbtNkkq/",
+      "thumb": "bio/thumbs/17983186190915784.jpg"
+    },
     {
       "media_id": "18112887677255389",
       "date": "2026-12-09",
@@ -99,15 +108,6 @@
       "kind": "source",
       "permalink": "https://www.instagram.com/reel/DgoR7wVv1tA/",
       "thumb": "bio/thumbs/18122674826002089.jpg"
-    },
-    {
-      "media_id": "18005314788018699",
-      "date": "2026-12-06",
-      "title": "Per CEO Sanjay Mehrotra (via Seoul Economic Daily and TrendForce), Micron is pretty much …",
-      "link": "https://en.sedaily.com/world/2026/12/06/micron-exits-mobile-nand-bets-all-on-ai-servers",
-      "kind": "source",
-      "permalink": "https://www.instagram.com/reel/Dgnmo-ZOFlf/",
-      "thumb": "bio/thumbs/18005314788018699.jpg"
     }
   ]
 }
