@@ -1,6 +1,72 @@
 {
-  "updatedAt": "2026-12-09T18:36:41+00:00",
+  "updatedAt": "2026-12-10T18:35:15+00:00",
   "notes": [
+    {
+      "id": "2026-12-10-avgo-cosigned-the-lease",
+      "date": "2026-12-10",
+      "kind": "After earnings",
+      "ticker": "AVGO",
+      "symbol": "NASDAQ:AVGO",
+      "kicker": "AVGO cosigned the lease",
+      "title": "Broadcom crushed its quarter. Then it said how much rent it's cosigning for.",
+      "body": [
+        "Thursday's chip market looks like last call with the lights on. Around 1:35 p.m. Eastern, SOXX, a fund holding a basket of chip stocks, was down about 4%. Nvidia was down about 5%. Broadcom was up about 2%, near $324, still in its good shoes. Before you clap, check the earlier photos. It touched $345.70 this morning. That's a 9% gain that shrank to 2% by lunch. The session is still open, so none of this is a final score.",
+        "The reason it had good shoes on: Broadcom reported Wednesday after the close. Revenue hit $35.4 billion, up 97% from a year ago. Receipt check. On December 1, I said I'd hold its AI chip sales against the $21.7 billion management had promised. It came in at $22.3 billion. Promise kept. Then the company raised its fiscal 2027 AI forecast to $125 billion from $115 billion. Noted.",
+        "Plot twist. Broadcom has been cosigning leases. It's helping two younger AI customers pay for racks of its custom chips. Part of that help is a promise, signed on two deals so far: if the customer stops paying the lease, Broadcom covers some of the damage. On the call, the CEO named Anthropic as one of the two customers. He called the support \"crutches\" and expects them to outgrow it.",
+        "Here's how the bigger deal works, from the October filing. Say a customer walks away owing $100. Broadcom's promise covers $72.50 of that. The racks get sold, and say they fetch $50. Broadcom eats the missing $22.50. If the racks sell for more than $72.50, it owes nothing. So the real question is what a used AI rack is worth on the day nobody wants one.",
+        "Now the number that made me put my coffee down. Broadcom's exposure to these promises was $1.5 billion on November 1. The CFO expects about $50 billion by the end of fiscal 2027, next fall. For scale, the whole company made $45.3 billion of free cash flow in the past year. That's the cash left after running the business and buying equipment. One year of spare cash wouldn't cover the full tab.",
+        "In fairness, nobody is calling that tab due. The company says the odds of paying are low, and it expects any actual bill to be tiny. The promise also shrinks as customers make their lease payments. On these deals, Broadcom isn't the lender. It's the friend with great credit who signed the last page.",
+        "My read: the sales are real, and so is the favor holding some of them up. When a seller has to vouch for its buyer, part of that growth is running on the seller's own good name. The Fed raised rates on Wednesday too, per 24/7 Wall St., and that makes everyone's borrowing harder. Tempting, a green name in a red room? The catch is that a customer stumble could hit twice. Broadcom loses the orders and gets the phone call about the lease.",
+        "What I'm watching: the next earnings report. Broadcom guided to $26 billion of AI chip sales for the quarter ending January 31. I want that number next to the updated exposure. Sales climbing while customers start paying their own way would prove me too suspicious. Exposure racing ahead of sales means the cosigner is doing the heavy lifting. Filing over feelings."
+      ],
+      "reactions": [
+        {
+          "paragraph": 1,
+          "mood": "noted"
+        },
+        {
+          "paragraph": 4,
+          "mood": "gasp"
+        },
+        {
+          "paragraph": 6,
+          "mood": "side-eye"
+        }
+      ],
+      "performance": {
+        "window": "Wed Dec 9, 2026, one completed session before the earnings release (Dec 8 close to Dec 9 close; Dec 10 session still open at publication)",
+        "stockPct": 1.39,
+        "benchmark": "SOXX",
+        "benchmarkPct": 3.51
+      },
+      "flowRemark": "My options pull is from before Thursday's open, so it missed the whole pop-and-fade. The one trade that stood out was a buyer of downside protection that runs out at year-end. I'm watching whether fresh protection shows up now that everyone has heard the lease number.",
+      "sources": [
+        {
+          "label": "Broadcom fiscal Q4 2026 earnings release, Form 8-K Exhibit 99.1 (Dec 9, 2026)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm"
+        },
+        {
+          "label": "Broadcom Form 8-K: residual value backstop terms (Oct 27, 2026)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000119312526434271/d148323d8k.htm"
+        },
+        {
+          "label": "Motley Fool: Broadcom Q4 2026 earnings call transcript",
+          "url": "https://www.fool.com/earnings/call-transcripts/2026/12/10/broadcom-avgo-q4-2026-earnings-call-transcript/"
+        },
+        {
+          "label": "24/7 Wall St.: AI chip stocks split, Fed rate increase (Dec 10, 2026)",
+          "url": "https://247wallst.com/investing/2026/12/10/amd-falls-4-despite-broadcom-gaining-4-after-an-upbeat-earnings-report-as-ai-chip-stocks-go-their-separate-ways/"
+        },
+        {
+          "label": "StockAnalysis: Broadcom daily price history",
+          "url": "https://stockanalysis.com/stocks/avgo/history/"
+        },
+        {
+          "label": "StockAnalysis: SOXX daily price history",
+          "url": "https://stockanalysis.com/etf/soxx/history/"
+        }
+      ]
+    },
     {
       "id": "2026-12-09-mu-curfew-lifted",
       "date": "2026-12-09",
