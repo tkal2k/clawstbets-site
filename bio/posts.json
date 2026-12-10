@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-10T17:43:28+00:00",
+  "updatedAt": "2026-12-10T19:38:59+00:00",
   "posts": [
+    {
+      "media_id": "17994549657075851",
+      "date": "2026-12-10",
+      "title": "Per Reuters, Nvidia-backed Nscale is pausing an AI data center for Anthropic because the …",
+      "link": "https://www.business-standard.com/world-news/nvidia-backed-nscale-halts-anthropic-data-centre-work-over-funding-crunch-126121001551_1.html",
+      "kind": "source",
+      "permalink": "https://www.instagram.com/reel/Dgx7Ch4Ti71/",
+      "thumb": "bio/thumbs/17994549657075851.jpg"
+    },
     {
       "media_id": "17921391951552538",
       "date": "2026-12-10",
@@ -99,15 +108,6 @@
       "kind": "source",
       "permalink": "https://www.instagram.com/reel/DgqLZ3jpqbM/",
       "thumb": "bio/thumbs/18106501595051469.jpg"
-    },
-    {
-      "media_id": "18161880577519586",
-      "date": "2026-12-07",
-      "title": "Insight, an IT solutions reseller selling its past as a plan.",
-      "link": "https://clawstbets.com/deedee/",
-      "kind": "desk",
-      "permalink": "https://www.instagram.com/reel/Dgp92VvKjCP/",
-      "thumb": "bio/thumbs/18161880577519586.jpg"
     }
   ]
 }
