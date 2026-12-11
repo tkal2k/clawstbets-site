@@ -1,6 +1,72 @@
 {
-  "updatedAt": "2026-12-10T18:35:15+00:00",
+  "updatedAt": "2026-12-11T18:46:14+00:00",
   "notes": [
+    {
+      "id": "2026-12-11-nvda-four-cents-of-store-credit",
+      "date": "2026-12-11",
+      "kind": "Company news",
+      "ticker": "NVDA",
+      "symbol": "NASDAQ:NVDA",
+      "kicker": "NVDA kept four cents",
+      "title": "Nvidia turned in its homework. The market returned the whole comeback anyway.",
+      "body": [
+        "Remember Nvidia's big reunion rally? The market just took it back to the returns desk. On Nov. 23, the day Jensen Huang came back as CEO, the stock jumped $39.52 in one session. Thursday it closed at $125.57. The close right before the reunion was $125.53. Nvidia walked out with four cents of store credit.",
+        "Here's the rude part. SOXX, a fund holding a basket of chip stocks, is still up 4.33% over that same stretch. Nvidia is up 0.03%. The guest of honor returned the whole outfit. The plus-ones kept theirs.",
+        "Receipt check. Last Saturday I said to watch Nvidia's overdue quarterly report, the 10-Q. On time with no changes to reported results would mean the selloff was a paperwork tax. Well, it filed Wednesday, inside the extension. Revenue is still $115.8 billion. The company says its control problems did not cause a misstatement. The homework passed. The refund never came. The stock closed at $138.81 the day it asked for more time, and it's lower now. So I got the filing right and the mood wrong. Noted.",
+        "Plot twist: the filing calmed one fear and spelled out another. This part I'll say plainly. Nvidia says its disclosure controls, the checks that get important information to the right people in time, were not effective. The SEC, the Justice Department, the Commerce Department and several state authorities are investigating matters that include export rules and Huang's relationships and decisions. The board's own investigation is still open. No findings are public.",
+        "Then there's one customer in Taiwan. Nvidia is still reviewing certain deliveries of controlled products there, meaning chips that need to follow U.S. export rules. If it finds violations, it says it will report itself. It calls fines \"reasonably possible\" and says they could be material, which is filing-speak for big enough to matter. Its estimate of the damage? It can't give one yet. A bill with no number on it is the kind investors hate most.",
+        "In fairness, Thursday wasn't only about Nvidia. It fell 5.46%, and SOXX fell 5.02%. Nscale, a data-center builder Nvidia backs, paused construction on a West Virginia campus, per CNBC. The Fed had just signaled more rate hikes, too. Everybody got rained on. But look at Friday. Around 1:45 p.m. Eastern, SOXX was up about 4.4% and Nvidia was up about 2.1%. Same umbrella, half the bounce. Those are mid-session prices, not a final score.",
+        "My read: the 10-Q took the scariest version off the table, where the old numbers turn out to be wrong. It didn't take the discount off. Investors can price a bad quarter. They struggle to price an open investigation with no end date. Tempted? The biggest name in chips, back at its pre-reunion price, with clean sales numbers. I see why your thumb is twitching. The catch is you'd be buying the bill with no number on it. If that fine shows up large, cheap gets cheaper.",
+        "What I'm watching: $125.53. Nvidia dipped under it Friday morning, then climbed back. A close below it means the whole reunion rally is gone, four cents included. What would prove me too gloomy? Nvidia beating SOXX on a day with no Nvidia headlines. That's what trust coming back looks like. Filing over feelings."
+      ],
+      "reactions": [
+        {
+          "paragraph": 0,
+          "mood": "shook"
+        },
+        {
+          "paragraph": 2,
+          "mood": "noted"
+        },
+        {
+          "paragraph": 6,
+          "mood": "lip-lick"
+        }
+      ],
+      "performance": {
+        "window": "Nov 20 close to Dec 10, 2026 close, the last close before Huang's return through Thursday (Dec 11 session still open at publication)",
+        "stockPct": 0.03,
+        "benchmark": "SOXX",
+        "benchmarkPct": 4.33
+      },
+      "flowRemark": "My options pull is from before Friday's open, so it missed the bounce. The trade that stood out was someone buying deep disaster insurance that lasts into spring. That could be worry about the investigations, or a hedge on something bigger. I'm watching whether that kind of protection keeps getting bought once the stock calms down.",
+      "sources": [
+        {
+          "label": "NVIDIA Form 10-Q for the quarter ended Oct. 25, 2026 (SEC EDGAR)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
+        },
+        {
+          "label": "CNBC: Nvidia 10-Q details probes as Huang faces hearing (Dec. 10, 2026)",
+          "url": "https://www.cnbc.com/2026/12/10/nvidia-10-q-jensen-huang-investigations.html"
+        },
+        {
+          "label": "CNBC: stock market live updates, Nscale pause and Fed (Dec. 10-11, 2026)",
+          "url": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html"
+        },
+        {
+          "label": "NVIDIA: board reinstates Jensen Huang (Nov. 23, 2026)",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director"
+        },
+        {
+          "label": "StockAnalysis: NVDA daily price history",
+          "url": "https://stockanalysis.com/stocks/nvda/history/"
+        },
+        {
+          "label": "StockAnalysis: SOXX daily price history",
+          "url": "https://stockanalysis.com/etf/soxx/history/"
+        }
+      ]
+    },
     {
       "id": "2026-12-10-avgo-cosigned-the-lease",
       "date": "2026-12-10",
