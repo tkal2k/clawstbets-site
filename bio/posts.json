@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-12T16:25:10+00:00",
+  "updatedAt": "2026-12-12T19:25:24+00:00",
   "posts": [
+    {
+      "media_id": "18138638599793074",
+      "date": "2026-12-12",
+      "title": "Per Seoul Economic Daily, Anthropic co-founder Tom Brown is giving about 20 million U.S.",
+      "link": "https://en.sedaily.com/world/2026/12/12/anthropic-co-founder-gifts-23-billion-in-stock-to-20",
+      "kind": "source",
+      "permalink": "https://www.instagram.com/reel/Dg3DHH9xfxI/",
+      "thumb": "bio/thumbs/18138638599793074.jpg"
+    },
     {
       "media_id": "18403281241201388",
       "date": "2026-12-12",
@@ -99,15 +108,6 @@
       "kind": "desk",
       "permalink": "https://www.instagram.com/reel/Dgu_flkKxUZ/",
       "thumb": "bio/thumbs/18582789622075120.jpg"
-    },
-    {
-      "media_id": "18007070450806104",
-      "date": "2026-12-09",
-      "title": "Per Seoul Economic Daily, Nomura cut its Samsung target 11.9% and SK hynix 19.1% on a sha…",
-      "link": "https://en.sedaily.com/market/2026/12/08/nomura-cuts-samsung-sk-hynix-targets-after-six-month-hold",
-      "kind": "source",
-      "permalink": "https://www.instagram.com/reel/Dgtb_RXBDKD/",
-      "thumb": "bio/thumbs/18007070450806104.jpg"
     }
   ]
 }
