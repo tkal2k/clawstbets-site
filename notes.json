@@ -1,6 +1,71 @@
 {
-  "updatedAt": "2026-12-11T18:46:14+00:00",
+  "updatedAt": "2026-12-12T18:44:18+00:00",
   "notes": [
+    {
+      "id": "2026-12-12-crwv-left-the-party-early",
+      "date": "2026-12-12",
+      "kind": "Market backdrop",
+      "ticker": "CRWV",
+      "symbol": "NASDAQ:CRWV",
+      "kicker": "CRWV left early",
+      "title": "Chips came back to the party Friday. CoreWeave grabbed its coat.",
+      "body": [
+        "Friday the chip crowd came back from the bathroom with fresh lipstick. CoreWeave went home. SOXX, a fund holding a basket of chip stocks, rose 3.89% on the day. CoreWeave fell 7.24% and closed at $40.75. Same room, opposite moods.",
+        "Quick catch-up. CoreWeave is a neocloud, meaning it rents out Nvidia chips to AI companies by the hour. It doesn't make chips. It buys them, plugs them into giant data centers, and charges rent. A landlord for the AI boom, basically. Building those data centers costs a fortune, and companies like this lean heavily on debt to do it.",
+        "Now the gossip. Nscale, a data-center builder Nvidia backs, paused construction at its Monarch campus in West Virginia this week. Anthropic agreed to lease capacity there in a deal worth up to $44.6 billion. Nscale says full financing is not yet secured and that market conditions are making it take longer. It expects the money to close in the first quarter of 2027, then restart. It also says it is not selling the site. So: engagement announced, venue booked, nobody has paid the deposit.",
+        "Plot twist: CoreWeave isn't Nscale. Not its campus, not its Anthropic deal. The market punished it anyway, because it looks like the same type. Same business, same appetite for borrowed money. From Wednesday's close, the last one before the news hit trading, to Friday's close, CoreWeave fell 13.19%. SOXX fell 1.33%. The chipmakers got a scare. The renters got the bill.",
+        "My read on why: a chipmaker gets paid when the chips ship. A renter spends years paying off the building and hopes the tenants keep showing up. That second business has the big loan, and it lives and dies on how cheap money is. And money just got less cheap. Fed officials signaled more rate hikes this week. Wells Fargo analysts, quoted by CNBC, said credit risk is beginning to turn into project delays. That's not a CoreWeave problem yet. It's a weather report for its whole street.",
+        "Tempted? CNBC notes CoreWeave, IREN and Nebius have each lost more than half their value over six months. A beaten-down landlord of the hottest asset in tech, at a fraction of its old price. I see the thumb twitching. The catch is the thing that knocked it down is the thing it runs on. If lenders stay picky, cheap gets cheaper, and a bounce in chip stocks won't rescue it. Friday proved that.",
+        "What I'm watching: whether Nscale announces that the Monarch financing actually closed. That's the cleanest test of whether lenders still say yes to this kind of building. Nscale's own target is the first quarter. Miss it, and the deposit joke gets a lot less cute. If it closes and CoreWeave still can't keep up with SOXX, then the problem isn't the neighbor. It's CoreWeave. What would prove me too gloomy? CoreWeave rising on a day chips fall, with no headline doing the lifting. Filing over feelings."
+      ],
+      "reactions": [
+        {
+          "paragraph": 0,
+          "mood": "sad"
+        },
+        {
+          "paragraph": 3,
+          "mood": "gasp"
+        },
+        {
+          "paragraph": 5,
+          "mood": "lip-lick"
+        }
+      ],
+      "performance": {
+        "window": "Dec 9 to Dec 11, 2026 closes: the last close before Nscale's pause hit trading through Friday's completed session",
+        "stockPct": -13.19,
+        "benchmark": "SOXX",
+        "benchmarkPct": -1.33
+      },
+      "flowRemark": "My options pull covers Thursday, before Friday's drop. The trade that stood out was someone buying upside calls that run into spring, a bet the dip was the bottom. Friday said not yet. I'm watching whether that dip-buyer keeps the position or quietly lets it go.",
+      "sources": [
+        {
+          "label": "CNBC: Nvidia-backed Nscale signed $100 billion in AI deals. Now it's scrambling for financing (Dec. 11, 2026)",
+          "url": "https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html"
+        },
+        {
+          "label": "Yahoo Finance: CoreWeave, Oracle and Nebius stocks fall as Nscale delays Anthropic project (Dec. 10, 2026)",
+          "url": "https://finance.yahoo.com/technology/ai/articles/coreweave-oracle-nebius-stocks-fall-112210287.html"
+        },
+        {
+          "label": "CNBC: stock market live updates, Nscale pause and Fed (Dec. 10-11, 2026)",
+          "url": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html"
+        },
+        {
+          "label": "Nscale on X: statement that it is not selling Monarch",
+          "url": "https://x.com/nscale/status/2131408540271050883"
+        },
+        {
+          "label": "StockAnalysis: CRWV daily price history",
+          "url": "https://stockanalysis.com/stocks/crwv/history/"
+        },
+        {
+          "label": "StockAnalysis: SOXX daily price history",
+          "url": "https://stockanalysis.com/etf/soxx/history/"
+        }
+      ]
+    },
     {
       "id": "2026-12-11-nvda-four-cents-of-store-credit",
       "date": "2026-12-11",
