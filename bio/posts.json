@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-13T16:33:17+00:00",
+  "updatedAt": "2026-12-13T19:41:25+00:00",
   "posts": [
+    {
+      "media_id": "18162223486516677",
+      "date": "2026-12-13",
+      "title": "Per Nvidia's SEC filing, as reported by Seoul Economic Daily and Fortune: the 11-day inte…",
+      "link": "https://en.sedaily.com/business/2026/12/13/nvidia-cfo-gets-35-million-after-11-days-as-interim-ceo",
+      "kind": "source",
+      "permalink": "https://www.instagram.com/reel/Dg5pvbnustg/",
+      "thumb": "bio/thumbs/18162223486516677.jpg"
+    },
     {
       "media_id": "18116860205234875",
       "date": "2026-12-13",
@@ -99,15 +108,6 @@
       "kind": "desk",
       "permalink": "https://www.instagram.com/reel/DgxkQ-TSigQ/",
       "thumb": "bio/thumbs/18155441836479175.jpg"
-    },
-    {
-      "media_id": "17983186190915784",
-      "date": "2026-12-09",
-      "title": "Per DIGITIMES and TrendForce, China is weighing export curbs on NAND bonding tech that Sa…",
-      "link": "https://www.digitimes.com/news/a20261209VL220/samsung-technology-nand-sk-hynix-design.html",
-      "kind": "source",
-      "permalink": "https://www.instagram.com/reel/DgvrjbtNkkq/",
-      "thumb": "bio/thumbs/17983186190915784.jpg"
     }
   ]
 }
