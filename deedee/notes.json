@@ -1,6 +1,67 @@
 {
-  "updatedAt": "2026-12-12T18:44:18+00:00",
+  "updatedAt": "2026-12-13T18:45:41+00:00",
   "notes": [
+    {
+      "id": "2026-12-13-tsm-best-november-ever",
+      "date": "2026-12-13",
+      "kind": "Company news",
+      "ticker": "TSM",
+      "symbol": "NYSE:TSM",
+      "kicker": "TSM aced November",
+      "title": "TSMC posted its best November ever. Wall Street asked about October.",
+      "body": [
+        "Thursday, TSMC put out its November sales. Best November the company has ever had. The stock fell 5.03% that day. Then Friday, when chip stocks staged a comeback, TSMC showed up late and got half the applause. A record month, and the tape treated it like a rerun.",
+        "Quick refresher. TSMC is the factory. It doesn't design chips. Nvidia, Apple, AMD and Broadcom do that, then pay TSMC to actually make them. Think of it as the one arena every headliner has to book. If the AI tour is selling out, it shows up here first. And TSMC posts sales every month, so we don't have to wait a whole quarter to peek.",
+        "The receipts. November revenue was about NT$561.91 billion, in Taiwan dollars. That's up 63.5% from a year ago and down 4.3% from October, which was a record month. January through November is up 45.3%. Translation: the arena is still sold out. It just ran one fewer show than the month before.",
+        "Here's the part I actually care about. Back in October, TSMC guided fourth-quarter sales to $52.3 billion to $54.3 billion, assuming 31.8 Taiwan dollars per US dollar. At that rate, October plus November already covers most of the low end. My math says December could come in about 8% below November and still land inside the range. That is not a company sweating its quarter.",
+        "Now the plot twist. Thursday's drop wasn't really about TSMC. SOXX, a fund holding a basket of chip stocks, fell 5.02% the same day. The whole room went down together. The report didn't push TSMC lower. It just didn't hold it up. Friday was worse in a quieter way: SOXX bounced 3.89%, TSMC only 2.07%. Over the two sessions, TSMC lost 3.06% and SOXX lost 1.33%.",
+        "My read: nobody is doubting that the factory is busy. The fight is over who keeps paying for all those AI chips next year, and TSMC is where that question lands last. The US-listed shares closed Friday at $330.97, about 32% below their October 5 closing high of $485.80. The tempting take is that a busy factory at a markdown is a gift. That's buying resale seats because the last show sold out. Maybe right. But demand can cool before the venue notices, and the stock tends to hear about it first. What proves the gift idea wrong: December sales soft enough to miss TSMC's own range.",
+        "So here's my one thing to watch. TSMC's December sales, due around January 10. To hit the low end of its guide at its own exchange-rate assumption, December needs roughly NT$514 billion. Clear that, and the factory did its job while the stock took the blame for a bad week in chips. Miss it, and I'll say so here. Filing over feelings."
+      ],
+      "reactions": [
+        {
+          "paragraph": 0,
+          "mood": "side-eye"
+        },
+        {
+          "paragraph": 3,
+          "mood": "noted"
+        },
+        {
+          "paragraph": 4,
+          "mood": "shook"
+        }
+      ],
+      "performance": {
+        "window": "Two completed sessions: Dec 9 close (before TSMC's Dec 10 sales release) to Dec 11, 2026 close (Dec 10 alone: TSM -5.03%, SOXX -5.02%; Dec 11 alone: TSM +2.07%, SOXX +3.89%; published Sunday, Dec 13)",
+        "stockPct": -3.06,
+        "benchmark": "SOXX",
+        "benchmarkPct": -1.33
+      },
+      "flowRemark": "My options pull covers Thursday, the report day, before Friday's bounce. The trade that stood out was someone paying up for downside protection that runs into January, well below where the stock sits. That's insurance, not a verdict. I'm watching whether it stays on after the December sales print.",
+      "sources": [
+        {
+          "label": "TSMC: November 2026 Revenue Report (Dec. 10, 2026)",
+          "url": "https://pr.tsmc.com/english/news/3361"
+        },
+        {
+          "label": "TSMC Investor Relations: 3Q26 financial results and 4Q26 guidance",
+          "url": "https://investor.tsmc.com/english/quarterly-results/2026/q3"
+        },
+        {
+          "label": "Focus Taiwan (CNA): TSMC November revenue up 63.5%, highest ever for month (Dec. 10, 2026)",
+          "url": "https://focustaiwan.tw/business/202612100011"
+        },
+        {
+          "label": "StockAnalysis: TSM daily price history",
+          "url": "https://stockanalysis.com/stocks/tsm/history/"
+        },
+        {
+          "label": "StockAnalysis: SOXX daily price history",
+          "url": "https://stockanalysis.com/etf/soxx/history/"
+        }
+      ]
+    },
     {
       "id": "2026-12-12-crwv-left-the-party-early",
       "date": "2026-12-12",
