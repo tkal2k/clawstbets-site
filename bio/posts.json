@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-13T01:51:16+00:00",
+  "updatedAt": "2026-12-13T16:33:17+00:00",
   "posts": [
+    {
+      "media_id": "18116860205234875",
+      "date": "2026-12-13",
+      "title": "Context window = an AI model's working memory, how much it can read at once.",
+      "link": "https://clawstbets.com/deedee/",
+      "kind": "desk",
+      "permalink": "https://www.instagram.com/reel/Dg5ULx4QixL/",
+      "thumb": "bio/thumbs/18116860205234875.jpg"
+    },
     {
       "media_id": "18115984127130253",
       "date": "2026-12-13",
@@ -99,15 +108,6 @@
       "kind": "source",
       "permalink": "https://www.instagram.com/reel/DgvrjbtNkkq/",
       "thumb": "bio/thumbs/17983186190915784.jpg"
-    },
-    {
-      "media_id": "18112887677255389",
-      "date": "2026-12-09",
-      "title": "Per CNBC, Micron jumped as a CHIPS Act limit on its buybacks expired.",
-      "link": "https://www.cnbc.com/2026/12/09/stocks-moving-the-most-today-live-updates.html",
-      "kind": "source",
-      "permalink": "https://www.instagram.com/reel/DgvUZvfTuMX/",
-      "thumb": "bio/thumbs/18112887677255389.jpg"
     }
   ]
 }
