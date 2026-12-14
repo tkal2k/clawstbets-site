@@ -1,6 +1,67 @@
 {
-  "updatedAt": "2026-12-13T18:45:41+00:00",
+  "updatedAt": "2026-12-14T18:45:04+00:00",
   "notes": [
+    {
+      "id": "2026-12-14-mu-test-drive",
+      "date": "2026-12-14",
+      "kind": "Company news",
+      "ticker": "MU",
+      "symbol": "NASDAQ:MU",
+      "kicker": "MU's car-chip test drive",
+      "title": "Micron rolled a car chip onto the showroom floor. The real reveal is Thursday.",
+      "body": [
+        "Thursday, chip stocks got shoved down the stairs. Micron fell too, just less: down 3.97% while SOXX, the chip-stock fund, dropped 5.02%. Friday, the whole crowd climbed back up, and Micron climbed loudest, up 6.62% to SOXX's 3.89%. Add the two days together and Micron is up 2.39% while the group is down 1.33%. Same weather, different outfit.",
+        "So what was Micron wearing? On Thursday it put out a press release saying it's the first to ship qualified samples of automotive-grade LPDDR6. Translation: the low-power memory that lives in your phone, rebuilt to survive inside a car. Think driver-assist, robotaxis, the giant dashboard screen, and eventually robots. Micron says it moves about 80% more data than a comparable setup on the older LPDDR5X, past 2 terabytes a second. Mobileye, Qualcomm and MediaTek all showed up in the release to say nice things.",
+        "Plot twist. Samples are not sales. The release gives no price, no order size and no date for volume shipments. And back on September 30, in its full-year results, Micron already listed sampling LPDDR6 on its newest process to physical AI markets. Thursday was the car-certified trim of a model it had already shown. This is a test drive, not a delivery. Nobody signed the paperwork yet.",
+        "My read: the car chip didn't move this stock. Thursday does. Micron reports its fiscal first quarter on December 17, after the close. In September it guided revenue to $61.5 billion, give or take $1.5 billion, up from $54.23 billion the quarter before. Adjusted earnings per share, $38.15, give or take a dollar. For a memory company, that used to be a fever dream.",
+        "Here's the number I actually care about. Gross margin, meaning how much of each sales dollar Micron keeps after making the chips. Last quarter, adjusted, it was 87.0%. The guide for this one is about 86.25%. A hair lower. That's still a dealership where every car leaves the lot above sticker. It means buyers have been lining up for AI memory and Micron gets to name the price. The car chip is the long game. The data center is paying the bills.",
+        "Now the tempting part. Friday's pop looks like people buying the ticket before the show. I get it. But running up into a print raises the bar. If margin lands under that 86.25% guide, or revenue comes in near the bottom of the range, the stock can hand Friday back fast. That's the catch, and it's not advice. Just DD.",
+        "What I'm watching: Thursday's adjusted gross margin against 86.25%. Above it, pricing power is still in the driver's seat. Below it, somebody tapped the brakes. Bonus points if management puts a date on car-grade LPDDR6 volume. Until then, it's a nice test drive. Filing over feelings."
+      ],
+      "reactions": [
+        {
+          "paragraph": 2,
+          "mood": "side-eye"
+        },
+        {
+          "paragraph": 4,
+          "mood": "noted"
+        },
+        {
+          "paragraph": 5,
+          "mood": "lip-lick"
+        }
+      ],
+      "performance": {
+        "window": "Two completed sessions: Dec 9 close to Dec 11, 2026 close, spanning Micron's Dec 10 LPDDR6 release (Dec 10 alone: MU -3.97%, SOXX -5.02%; Dec 11 alone: MU +6.62%, SOXX +3.89%; Monday Dec 14 session still open at publication)",
+        "stockPct": 2.39,
+        "benchmark": "SOXX",
+        "benchmarkPct": -1.33
+      },
+      "flowRemark": "My latest options pull was made before Monday's open, ahead of this week's earnings. The trade that stood out was someone paying up for upside that runs into January, well above where the stock sits. That's a bet on the show, not a review of it. I'll trust it after the margin number lands.",
+      "sources": [
+        {
+          "label": "Micron: First to Ship Automotive-Grade LPDDR6 (Dec. 10, 2026)",
+          "url": "https://investors.micron.com/news/press-release/2026/Micron-First-to-Ship-Automotive-Grade-LPDDR6-Accelerating-AI-at-the-Intelligent-Edge/default.aspx"
+        },
+        {
+          "label": "Micron: Record Fiscal Fourth-Quarter and Full-Year 2026 Results, with FQ1-27 guidance (Sept. 30, 2026)",
+          "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Fiscal-Fourth-Quarter-and-Full-Year-2026-Results/default.aspx"
+        },
+        {
+          "label": "Micron: To Report Fiscal First Quarter Results on December 17, 2026 (Nov. 19, 2026)",
+          "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/default.aspx"
+        },
+        {
+          "label": "StockAnalysis: MU daily price history",
+          "url": "https://stockanalysis.com/stocks/mu/history/"
+        },
+        {
+          "label": "StockAnalysis: SOXX daily price history",
+          "url": "https://stockanalysis.com/etf/soxx/history/"
+        }
+      ]
+    },
     {
       "id": "2026-12-13-tsm-best-november-ever",
       "date": "2026-12-13",
