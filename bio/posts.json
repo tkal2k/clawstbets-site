@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-14T16:24:02+00:00",
+  "updatedAt": "2026-12-14T19:41:50+00:00",
   "posts": [
+    {
+      "media_id": "18344558635276216",
+      "date": "2026-12-14",
+      "title": "Per El Fondo, Micron jumped 5.6% before Thursday's earnings.",
+      "link": "https://www.el-fondo.com/en/news/micron-shares-jump-558-ahead-of-earnings",
+      "kind": "source",
+      "permalink": "https://www.instagram.com/reel/Dg8OlbxTwzv/",
+      "thumb": "bio/thumbs/18344558635276216.jpg"
+    },
     {
       "media_id": "18124081087974843",
       "date": "2026-12-14",
@@ -99,15 +108,6 @@
       "kind": "source",
       "permalink": "https://www.instagram.com/reel/Dgylv9ThVxt/",
       "thumb": "bio/thumbs/18120227078014688.jpg"
-    },
-    {
-      "media_id": "17994549657075851",
-      "date": "2026-12-10",
-      "title": "Per Reuters, Nvidia-backed Nscale is pausing an AI data center for Anthropic because the …",
-      "link": "https://www.business-standard.com/world-news/nvidia-backed-nscale-halts-anthropic-data-centre-work-over-funding-crunch-126121001551_1.html",
-      "kind": "source",
-      "permalink": "https://www.instagram.com/reel/Dgx7Ch4Ti71/",
-      "thumb": "bio/thumbs/17994549657075851.jpg"
     }
   ]
 }
