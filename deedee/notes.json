@@ -1,6 +1,67 @@
 {
-  "updatedAt": "2026-12-14T18:45:04+00:00",
+  "updatedAt": "2026-12-15T18:44:34+00:00",
   "notes": [
+    {
+      "id": "2026-12-15-orcl-gift-card",
+      "date": "2026-12-15",
+      "kind": "After earnings",
+      "ticker": "ORCL",
+      "symbol": "NYSE:ORCL",
+      "kicker": "ORCL spent the deposit",
+      "title": "Oracle crashed the chip selloff with a monster quarter. Then it showed the receipts.",
+      "body": [
+        "Monday was a bad party for chips. SOXX, the chip-stock fund, fell 3.28%. Oracle showed up anyway, finished the day up 1.46% at $98.60, and waited for its report after the bell. By Tuesday morning it was trading around $108 to $110, roughly ten percent above that close. The headliner made everybody forget the chips.",
+        "The headline numbers earn the attention. Revenue hit $22.1 billion, up 38% from a year ago. Cloud infrastructure, the part where Oracle rents out data center muscle for AI, jumped 146% to $10.0 billion. Oracle says it handed capacity to customers early, including a gigawatt-scale AI campus in Abilene, Texas that it finished ahead of schedule. It also signed $42 billion of new cloud contracts with Google, Meta and others during the quarter.",
+        "Plot twist. Last quarter, customers handed Oracle $11.4 billion up front for capacity they hadn't used yet. This quarter that line was $504 million. Think of a gift card. In the summer, the customers loaded it. This fall, Oracle got to count some of it as revenue, but almost nobody loaded new money. So operating cash flow came in at $6.4 billion, and after paying for buildings and chips, free cash flow was negative $24.4 billion. Free cash flow is cash in, minus the build.",
+        "Second twist. The backlog, meaning contracts signed but not yet billed, went from $664 billion in September to $638 billion now. That's down $26 billion in a quarter where Oracle says it signed $42 billion of new deals. The release doesn't walk through what came off the pile. A backlog that shrinks while the sales pitch says booming is a detail I want explained out loud, not left for the footnotes.",
+        "Oracle's answer is the funding plan. It raised $20 billion from new stock and bonds this quarter, selling the shares at $116 each, and says it is fully funded through fiscal 2030. It expects about $110 billion of upfront cash to be covered by customer prepayments, customer-supplied hardware and vendor financing. It guided free cash flow for the second half of this fiscal year to about negative $5 billion, and says cash turns positive in the second half of fiscal 2028. Small detail: the people who bought those $116 shares were still underwater on Tuesday morning.",
+        "My read. The revenue is real. The cash is a patchwork: some prepaid by customers, some financed by suppliers, some raised from shareholders. That works while everyone keeps being generous. The tempting trade is obvious: AI cloud is booming, chase the pop. The catch is just as obvious. If prepayments don't come back and the building keeps running hot, Oracle needs money again, and new shares water down the ones you own.",
+        "What I'm watching: free cash flow in the quarter that ends in February. If that one quarter alone lands well below negative $5 billion, the whole second-half promise is spent before the half is over. If it holds near the guide, the gift card got reloaded and I was too cynical. Not financial advice. Just DD."
+      ],
+      "reactions": [
+        {
+          "paragraph": 2,
+          "mood": "side-eye"
+        },
+        {
+          "paragraph": 3,
+          "mood": "shook"
+        },
+        {
+          "paragraph": 5,
+          "mood": "lip-lick"
+        }
+      ],
+      "performance": {
+        "window": "Mon Dec 14, 2026, one completed session (Dec 11 close to Dec 14 close), before Oracle's after-hours Q2 report; Tuesday's post-report trading is in the story, not this window",
+        "stockPct": 1.46,
+        "benchmark": "SOXX",
+        "benchmarkPct": -3.28
+      },
+      "flowRemark": "My options pull came in after the report but before Tuesday's open. The trade that stood out was someone paying up for calls that expire this Friday, a quick bet that the pop keeps going, even though the rest of the day's money leaned cautious. Bets on a fuse that short melt fast if the stock stalls this week.",
+      "sources": [
+        {
+          "label": "Oracle: Strong Q2 Results, beating revenue guidance by nearly $1 billion (Dec. 14, 2026)",
+          "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/default.aspx"
+        },
+        {
+          "label": "Oracle: Q1 FY27 results, RPO of $664 billion (Sept. 10, 2026)",
+          "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Announces-Q1-Results-Driven-by-Triple-Digit-Growth-in-Cloud-Infrastructure-Revenues/default.aspx"
+        },
+        {
+          "label": "Oracle: Pricing of $20 Billion of Common Stock and Senior Notes",
+          "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Announces-Pricing-of-20-Billion-of-Common-Stock-and-Senior-Notes/default.aspx"
+        },
+        {
+          "label": "StockAnalysis: ORCL daily price history",
+          "url": "https://stockanalysis.com/stocks/orcl/history/"
+        },
+        {
+          "label": "StockAnalysis: SOXX daily price history",
+          "url": "https://stockanalysis.com/etf/soxx/history/"
+        }
+      ]
+    },
     {
       "id": "2026-12-14-mu-test-drive",
       "date": "2026-12-14",
