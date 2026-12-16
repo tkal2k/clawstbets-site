@@ -130,6 +130,13 @@ async function clawMachinePage(request, env) {
     .map(([k, m]) => `<p><b>${esc(k.toUpperCase())}</b> · ${esc(m.state)}${m.summary ? ` — ${esc(clip(m.summary, 600))}` : ""}</p>`).join("");
 
   const set = html => ({ element(el) { el.setInnerContent(html, { html: true }); } });
+  const leans = (board.performance || {}).leans || {};
+  const leansLine = ["nba", "mlb", "wnba"].filter(k => leans[k] && leans[k].record).map(k => {
+    const l = leans[k];
+    const roi = typeof l.roiPct === "number" ? `, ${l.roiPct >= 0 ? "+" : "−"}${Math.abs(l.roiPct).toFixed(1)}% at a flat $100` : "";
+    const hit = typeof l.hitPct === "number" ? `${l.hitPct.toFixed(1)}%` : "";
+    return `${k.toUpperCase()} ${esc(l.record)}${hit || roi ? ` (${hit}${roi})` : ""}`;
+  }).join(" · ");
   const frozenTitle = `The Claw Machine — model board snapshot (frozen ${whenLong}) · ClawStBets`;
   const frozenDesc = `ClawStBets' model board as of ${whenLong}: model probability vs. the de-vigged market for that slate. Frozen, not current; the graded record is on the ledger. Entertainment & education only.`;
   const meta = value => ({ element(el) { el.setAttribute("content", value); } });
@@ -147,7 +154,7 @@ async function clawMachinePage(request, env) {
     .on("#slateLabel", set(frozen ? `Slate of ${esc(whenLong)} · frozen` : "Today's slate"))
     .on("#detail", set(notes ? `<div class="eyebrow">Model notes${whenLong ? " · " + esc(whenLong) : ""}</div>${notes}` : ""))
     .on("#pstats", frozen ? set(`<div><div class="k">Live record</div><div class="v">${ledger}</div></div>`) : {})
-    .on("#perfCap", frozen ? set(`This board stopped updating on ${esc(whenLong)}, so it shows no track-record figures. Every graded bet, with the current totals, is on the ${ledger}.`) : {})
+    .on("#perfCap", !frozen && leansLine ? set(`Unsized leans: ${leansLine}. The ledger is the graded record of staked bets.`) : frozen ? set(`This board stopped updating on ${esc(whenLong)}, so it shows no track-record figures. Every graded bet, with the current totals, is on the ${ledger}.`) : {})
     .on("#guards", frozen ? set(`<div class="guard"><p><span>Board frozen since ${esc(whenLong)}</span><b>—</b></p></div>`) : {})
     .on("#guardFoot", frozen ? { element(el) { el.setAttribute("style", "display:none"); } } : {})
     .transform(page);

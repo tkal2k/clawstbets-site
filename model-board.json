@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T02:27:11.462Z",
+  "generatedAt": "2026-12-16T02:54:25.941Z",
   "source": "live",
   "dataRoot": "",
   "meta": {
@@ -41,15 +41,26 @@
       "ticketWinPct": 35.1
     },
     "leans": {
+      "nba": {
+        "record": "203-103",
+        "hitPct": 66.3,
+        "days": 50,
+        "roiPct": -5,
+        "priced": 306
+      },
       "mlb": {
         "record": "242-215",
         "hitPct": 53,
-        "days": 91
+        "days": 91,
+        "roiPct": 0.4,
+        "priced": 457
       },
       "wnba": {
         "record": "131-52",
         "hitPct": 71.6,
-        "days": 70
+        "days": 70,
+        "roiPct": -9.3,
+        "priced": 145
       }
     }
   },
