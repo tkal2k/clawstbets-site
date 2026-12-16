@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-16T19:30:32+00:00",
+  "updatedAt": "2026-12-16T20:36:22+00:00",
   "posts": [
+    {
+      "media_id": "18105380582700433",
+      "date": "2026-12-16",
+      "title": "Jabil, a contract electronics maker, running on its suppliers' tab.",
+      "link": "https://clawstbets.com/deedee/",
+      "kind": "desk",
+      "permalink": "https://www.instagram.com/reel/DhBeZMhtEiT/",
+      "thumb": "bio/thumbs/18105380582700433.jpg"
+    },
     {
       "media_id": "17898434796621438",
       "date": "2026-12-16",
@@ -99,15 +108,6 @@
       "kind": "source",
       "permalink": "https://www.instagram.com/reel/Dg6TzWginUY/",
       "thumb": "bio/thumbs/17954470851360411.jpg"
-    },
-    {
-      "media_id": "18162223486516677",
-      "date": "2026-12-13",
-      "title": "Per Nvidia's SEC filing, as reported by Seoul Economic Daily and Fortune: the 11-day inte…",
-      "link": "https://en.sedaily.com/business/2026/12/13/nvidia-cfo-gets-35-million-after-11-days-as-interim-ceo",
-      "kind": "source",
-      "permalink": "https://www.instagram.com/reel/Dg5pvbnustg/",
-      "thumb": "bio/thumbs/18162223486516677.jpg"
     }
   ]
 }
