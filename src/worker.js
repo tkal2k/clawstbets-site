@@ -105,7 +105,9 @@ async function clawMachinePage(request, env) {
   const odds = n => (n == null ? "—" : n > 0 ? `+${n}` : `${n}`);
   const pct = n => (typeof n === "number" ? `${n.toFixed(1)}%` : "—");
   const frozen = DAY.test(board.frozenSince || "") ? board.frozenSince : "";
-  const when = frozen || (board.generatedAt || "").slice(0, 10);
+  // The board's own day in Pacific time (generatedAt is UTC; an evening PT run is already "tomorrow" in UTC).
+  const ptDay = iso => { const d = new Date(iso || ""); return Number.isNaN(d.getTime()) ? "" : d.toLocaleDateString("en-CA", { timeZone: "America/Los_Angeles" }); };
+  const when = frozen || ptDay(board.generatedAt);
   const whenLong = DAY.test(when) ? longDate(when) : "";
   const ledger = '<a href="/ledger" style="color:var(--gold)">ledger</a>';
 
