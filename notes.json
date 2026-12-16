@@ -1,6 +1,67 @@
 {
-  "updatedAt": "2026-12-15T18:44:34+00:00",
+  "updatedAt": "2026-12-16T18:47:04+00:00",
   "notes": [
+    {
+      "id": "2026-12-16-nvda-heard-it-secondhand",
+      "date": "2026-12-16",
+      "kind": "Company news",
+      "ticker": "NVDA",
+      "symbol": "NASDAQ:NVDA",
+      "kicker": "NVDA heard it secondhand",
+      "title": "Nvidia hit its lowest close since May 2025. Then Beijing spilled what Trump said at dinner.",
+      "body": [
+        "Tuesday was a rough night out for Nvidia. The stock fell 3.56% to about $119, its lowest close since May 2025 and roughly half its October 6 record close of $239.24. SOXX, the chip-stock fund, slipped only 0.74%. So this wasn't the whole chip crowd getting thrown out. It was Nvidia, specifically, walking home alone.",
+        "The gossip had layers. Reuters reported that Nvidia told Chinese customers it was pausing shipments of several AI chips it is actually allowed to sell there under US rules. Bank of America kept its Buy rating but cut its price target to $180 from $280, and handed its top chip-pick spot to Broadcom. Staying a Buy while losing the top spot is the analyst version of \"let's stay friends.\"",
+        "Then came dinner. Tuesday night, after the G20, President Trump and Xi Jinping ate privately in Florida. By Wednesday morning, China's state news agency Xinhua said Trump told Xi the US was willing to export more chips to China, and that the two agreed to cooperate on chips. That was the whole menu. No chip names. No word on whether export rules change. When CNBC asked, the White House didn't immediately respond. This is a date you only heard about from one side. One friend says it went great and you're basically moving in. The other friend hasn't texted back.",
+        "Plot twist. Wednesday morning the chip fund ripped, up about 5% by late morning. Nvidia, the company everybody pictures when they hear chips and China in one sentence, was up less than 2%. The headline was about Nvidia's most complicated ex, and Nvidia looked the least excited to hear it.",
+        "My read: that gap makes sense. A vague promise to export more chips lifts everyone's mood. For Nvidia it runs into something more specific. By Reuters' account, Nvidia is the one pausing shipments of chips it can already sell. Until somebody says which chips and under which license, a dinner toast isn't revenue. And a promise reported by one government is not a rule change by the other.",
+        "The temptation is obvious. The stock is half off its high, and China just smiled across the table. The catch is that nothing has been signed and Washington hasn't confirmed a word. If the US version comes back vaguer, or says nothing changed, this bounce was just a nice dinner with no second date.",
+        "What I'm watching: a White House or Commerce Department statement that names chips or changes export licenses. If one lands and covers chips Nvidia sells, the dinner mattered. If it doesn't come, or Nvidia's China shipments stay paused, Tuesday's close near $119 is the line I'll keep checking. Not financial advice. Just DD."
+      ],
+      "reactions": [
+        {
+          "paragraph": 0,
+          "mood": "sad"
+        },
+        {
+          "paragraph": 2,
+          "mood": "side-eye"
+        },
+        {
+          "paragraph": 3,
+          "mood": "gasp"
+        }
+      ],
+      "performance": {
+        "window": "Tue Dec 15, 2026, one completed session (Dec 14 close to Dec 15 close; SOXX went ex-dividend that day, price return shown). Wednesday's trading after the Xinhua readout is in the story, not this window",
+        "stockPct": -3.56,
+        "benchmark": "SOXX",
+        "benchmarkPct": -0.74
+      },
+      "flowRemark": "My options pull is from Tuesday's session, before the dinner headline. The trade that stood out was someone paying up for puts that expire next week, a bet that the slide keeps going. It was placed before Beijing's readout, so it may already be stale. I want fresh positioning after Wednesday before reading anything into it.",
+      "sources": [
+        {
+          "label": "CNBC: Trump tells Xi U.S. is willing to export more chips to China, Xinhua says (Dec 16, 2026)",
+          "url": "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html"
+        },
+        {
+          "label": "Motley Fool: Stock market today, Dec 15, 2026 (Nvidia close and Reuters shipment report)",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/15/stock-market-today-dec-15-why-nvidia-stock-plunged-today-as-amd-and-broadcom-bucked-the-semiconductor-sell-off/"
+        },
+        {
+          "label": "Yahoo Finance / Stocktwits: BofA 2027 chip picks and Nvidia target cut",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nvda-avgo-mu-amd-jump-074436172.html"
+        },
+        {
+          "label": "Nasdaq: NVDA historical prices",
+          "url": "https://www.nasdaq.com/market-activity/stocks/nvda/historical"
+        },
+        {
+          "label": "Nasdaq: SOXX historical prices",
+          "url": "https://www.nasdaq.com/market-activity/etf/soxx/historical"
+        }
+      ]
+    },
     {
       "id": "2026-12-15-orcl-gift-card",
       "date": "2026-12-15",
