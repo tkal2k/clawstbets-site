@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-15T21:09:59+00:00",
+  "updatedAt": "2026-12-16T01:51:33+00:00",
   "posts": [
+    {
+      "media_id": "18133214950850626",
+      "date": "2026-12-16",
+      "title": "Per the Financial Times, Nvidia gave Amazon 364 days and Meta 90 days to pay for GPUs, st…",
+      "link": "https://www.trendforce.com/news/2026/12/15/news-nvidia-reportedly-gives-amazon-up-to-a-year-meta-90-days-to-pay-for-gpus-as-ai-funding-pressures-mount/",
+      "kind": "source",
+      "permalink": "https://www.instagram.com/reel/Dg_dsUYTboh/",
+      "thumb": "bio/thumbs/18133214950850626.jpg"
+    },
     {
       "media_id": "18102869678449023",
       "date": "2026-12-15",
@@ -99,15 +108,6 @@
       "kind": "source",
       "permalink": "https://www.instagram.com/reel/Dg3vRsLKvGE/",
       "thumb": "bio/thumbs/18115984127130253.jpg"
-    },
-    {
-      "media_id": "18138638599793074",
-      "date": "2026-12-12",
-      "title": "Per Seoul Economic Daily, Anthropic co-founder Tom Brown is giving about 20 million U.S.",
-      "link": "https://en.sedaily.com/world/2026/12/12/anthropic-co-founder-gifts-23-billion-in-stock-to-20",
-      "kind": "source",
-      "permalink": "https://www.instagram.com/reel/Dg3DHH9xfxI/",
-      "thumb": "bio/thumbs/18138638599793074.jpg"
     }
   ]
 }
