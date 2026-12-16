@@ -7,6 +7,7 @@
 //   /<page>.md          Markdown copy of any page for AI agents (src/md.js)
 //   /the-claw-machine   board table server-rendered from model-board.json, so bots see it too
 //   /                   home page plus the ledger curve under the track-record tiles
+//   /ledger             ledger page plus the same curve under its headline tiles
 //   /dd/t/<media_id>.jpg grid thumbnails, proxied from the deedee-data branch (bio/thumbs/)
 // Everything else is a static asset and never runs this code (see run_worker_first).
 import { htmlToMarkdown, htmlPathFor, mdPathFor, agentName } from "./md.js";
@@ -74,6 +75,7 @@ async function route(request, env) {
     if (pathname === "/dd") return bioPage(request, env);
     if (pathname === "/the-claw-machine") return clawMachinePage(request, env);
     if (pathname === "/") return homePage(request, env);
+    if (pathname === "/ledger") return ledgerPage(request, env);
     const thumb = THUMB_PATH.exec(pathname);
     if (thumb) return bioThumb(thumb[1]);
     if (BIO_ALIASES.has(pathname)) return Response.redirect(`${SITE}/dd${url.search}`, 301);
@@ -117,7 +119,38 @@ async function homePage(request, env) {
   return res;
 }
 
-function homeCurveFigure(c) {
+// Ledger page: same curve, same guard. The record sync writes ledger.html weekly and checks its
+// <body> data-rp-snapshot / data-rp-net; the curve goes under the headline tiles only when it ends
+// on that data-rp-net, and the inserted figure carries no data-rp-* attributes.
+async function ledgerPage(request, env) {
+  const url = new URL(request.url);
+  const page = await env.ASSETS.fetch(request);
+  if (page.status !== 200 || !(page.headers.get("Content-Type") || "").includes("text/html")) return page;
+  let curve = null;
+  try {
+    const r = await env.ASSETS.fetch(new Request(new URL("/model-board.json", url)));
+    if (r.ok) curve = ((await r.json()).performance || {}).ledgerCurve || null;
+  } catch { /* plain page */ }
+  if (!curve || !Array.isArray(curve.points) || curve.points.length < 2 || typeof curve.net !== "number") return page;
+
+  let pageNet = null, done = false;
+  const out = new HTMLRewriter()
+    .on("body", { element(el) { pageNet = el.getAttribute("data-rp-net"); } })
+    .on("div.wrap > div.grid3", {
+      element(el) {
+        if (done || pageNet !== curve.net.toFixed(2)) return;   // different snapshot: leave the page as published
+        done = true;
+        el.after(homeCurveFigure(curve, true), { html: true });
+      },
+    })
+    .transform(page);
+  const res = new Response(out.body, out);
+  res.headers.delete("Content-Length");
+  res.headers.delete("ETag");
+  return res;
+}
+
+function homeCurveFigure(c, onLedger = false) {
   const money = n => `${n < 0 ? "−" : "+"}$${Math.abs(n).toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
   const pts = c.points.map(p => [String(p[0]), +p[1]]);
   const v = pts.map(p => p[1]);
@@ -138,7 +171,7 @@ function homeCurveFigure(c) {
       <polyline points="${line}" fill="none" stroke="${color}" stroke-width="2" vector-effect="non-scaling-stroke"/>
     </svg>
     <div style="${mono};display:flex;justify-content:space-between"><span>${esc(short(c.first))}</span> <span>${esc(short(c.last))}</span></div>
-    <figcaption style="color:var(--mut);font-size:13px;margin-top:8px">High ${money(hi[1])} (${esc(short(hi[0]))}) · low ${money(lo[1])} (${esc(short(lo[0]))}) · dashed line = $0. Every point is the running net of the graded rows on the <a href="/ledger" style="color:var(--gold)">full public ledger</a>.</figcaption>
+    <figcaption style="color:var(--mut);font-size:13px;margin-top:8px">High ${money(hi[1])} (${esc(short(hi[0]))}) · low ${money(lo[1])} (${esc(short(lo[0]))}) · dashed line = $0. ${onLedger ? "Every point is the running net of the staked rows listed below." : `Every point is the running net of the graded rows on the <a href="/ledger" style="color:var(--gold)">full public ledger</a>${c.asOf ? ` (published ${esc(longDate(c.asOf))})` : ""}.`}</figcaption>
   </figure>`;
 }
 

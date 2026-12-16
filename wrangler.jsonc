@@ -8,7 +8,7 @@
   "assets": {
     "directory": ".",
     "binding": "ASSETS",
-    "run_worker_first": ["/api/*", "/.netlify/*", "/deedee/", "/deedee/20*", "/deedee/feed.xml", "/sitemap.xml", "/llms.txt", "/dd", "/dd/", "/dd/t/*", "/links", "/links/", "/bio", "/bio/", "/deedee/links", "/*.md", "/the-claw-machine", "/"]
+    "run_worker_first": ["/api/*", "/.netlify/*", "/deedee/", "/deedee/20*", "/deedee/feed.xml", "/sitemap.xml", "/llms.txt", "/dd", "/dd/", "/dd/t/*", "/links", "/links/", "/bio", "/bio/", "/deedee/links", "/*.md", "/the-claw-machine", "/", "/ledger"]
   },
   "d1_databases": [
     {
