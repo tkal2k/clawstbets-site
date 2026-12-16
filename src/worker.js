@@ -6,6 +6,7 @@
 //   /dd                 DeeDee's link-in-bio page (latest issue first, then a tap-a-post grid); /links and /bio redirect here
 //   /<page>.md          Markdown copy of any page for AI agents (src/md.js)
 //   /the-claw-machine   board table server-rendered from model-board.json, so bots see it too
+//   /                   home page plus the ledger curve under the track-record tiles
 //   /dd/t/<media_id>.jpg grid thumbnails, proxied from the deedee-data branch (bio/thumbs/)
 // Everything else is a static asset and never runs this code (see run_worker_first).
 import { htmlToMarkdown, htmlPathFor, mdPathFor, agentName } from "./md.js";
@@ -72,6 +73,7 @@ async function route(request, env) {
     if (pathname === "/deedee/") return deskPage(request, env, null);
     if (pathname === "/dd") return bioPage(request, env);
     if (pathname === "/the-claw-machine") return clawMachinePage(request, env);
+    if (pathname === "/") return homePage(request, env);
     const thumb = THUMB_PATH.exec(pathname);
     if (thumb) return bioThumb(thumb[1]);
     if (BIO_ALIASES.has(pathname)) return Response.redirect(`${SITE}/dd${url.search}`, 301);
@@ -81,6 +83,63 @@ async function route(request, env) {
       return deskPage(request, env, issue[1]);
     }
     return env.ASSETS.fetch(request);
+}
+
+// Home page: the record sync owns the TRACK RECORD block (it splices it in weekly and smoke-checks
+// its data-rp-* attributes). This adds the bankroll curve under the three headline tiles at serve
+// time, drawn from model-board.json's performance.ledgerCurve, ONLY when that curve ends on the
+// block's own data-rp-net: a curve from a different snapshot is never shown beside the tiles. The
+// inserted figure carries no data-rp-* attributes, so the sync's live checks read the block as before.
+async function homePage(request, env) {
+  const url = new URL(request.url);
+  const page = await env.ASSETS.fetch(request);
+  if (page.status !== 200 || !(page.headers.get("Content-Type") || "").includes("text/html")) return page;
+  let curve = null;
+  try {
+    const r = await env.ASSETS.fetch(new Request(new URL("/model-board.json", url)));
+    if (r.ok) curve = ((await r.json()).performance || {}).ledgerCurve || null;
+  } catch { /* plain page */ }
+  if (!curve || !Array.isArray(curve.points) || curve.points.length < 2 || typeof curve.net !== "number") return page;
+
+  let blockNet = null;
+  const out = new HTMLRewriter()
+    .on("section#record", { element(el) { blockNet = el.getAttribute("data-rp-net"); } })
+    .on("section#record > div.grid3", {
+      element(el) {
+        if (blockNet !== curve.net.toFixed(2)) return;   // different snapshot: leave the page as published
+        el.after(homeCurveFigure(curve), { html: true });
+      },
+    })
+    .transform(page);
+  const res = new Response(out.body, out);
+  res.headers.delete("Content-Length");
+  res.headers.delete("ETag");
+  return res;
+}
+
+function homeCurveFigure(c) {
+  const money = n => `${n < 0 ? "−" : "+"}$${Math.abs(n).toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
+  const pts = c.points.map(p => [String(p[0]), +p[1]]);
+  const v = pts.map(p => p[1]);
+  const mn = Math.min(0, ...v), mx = Math.max(0, ...v), sp = (mx - mn) || 1;
+  const y = n => (44 - (n - mn) / sp * 40).toFixed(2);
+  const hi = pts.reduce((a, p) => (p[1] > a[1] ? p : a)), lo = pts.reduce((a, p) => (p[1] < a[1] ? p : a));
+  const last = v[v.length - 1];
+  const color = last < 0 ? "var(--red)" : "var(--grn)";
+  const line = pts.map((p, i) => `${(i / (pts.length - 1) * 100).toFixed(2)},${y(p[1])}`).join(" ");
+  const short = iso => longDate(iso).replace(/, \d{4}$/, "");
+  const label = `All-books net by graded day, ${longDate(c.first)} to ${longDate(c.last)}: high ${money(hi[1])} on ${longDate(hi[0])}, low ${money(lo[1])} on ${longDate(lo[0])}, ends ${money(last)}.`;
+  const mono = "font-family:var(--mono);font-size:10px;color:var(--mut);text-transform:uppercase;letter-spacing:.05em";
+  return `
+  <figure class="rp-curve" style="margin:0 0 22px;padding:14px 16px 12px;border:1px solid var(--line);border-radius:12px;background:var(--panel)">
+    <div style="${mono};display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap"><span>Bankroll curve · all books, by graded day</span> <span>now <b style="color:${color}">${money(last)}</b></span></div>
+    <svg viewBox="0 0 100 48" preserveAspectRatio="none" role="img" aria-label="${esc(label)}" style="display:block;width:100%;height:120px;margin:8px 0 4px">
+      <line x1="0" x2="100" y1="${y(0)}" y2="${y(0)}" stroke="var(--dim)" stroke-width="1" stroke-dasharray="2 2" vector-effect="non-scaling-stroke"/>
+      <polyline points="${line}" fill="none" stroke="${color}" stroke-width="2" vector-effect="non-scaling-stroke"/>
+    </svg>
+    <div style="${mono};display:flex;justify-content:space-between"><span>${esc(short(c.first))}</span> <span>${esc(short(c.last))}</span></div>
+    <figcaption style="color:var(--mut);font-size:13px;margin-top:8px">High ${money(hi[1])} (${esc(short(hi[0]))}) · low ${money(lo[1])} (${esc(short(lo[0]))}) · dashed line = $0. Every point is the running net of the graded rows on the <a href="/ledger" style="color:var(--gold)">full public ledger</a>.</figcaption>
+  </figure>`;
 }
 
 // The Claw Machine draws its board in the browser from model-board.json, so crawlers saw only
