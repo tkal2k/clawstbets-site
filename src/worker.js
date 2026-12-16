@@ -137,6 +137,26 @@ async function clawMachinePage(request, env) {
     const hit = typeof l.hitPct === "number" ? `${l.hitPct.toFixed(1)}%` : "";
     return `${k.toUpperCase()} ${esc(l.record)}${hit || roi ? ` (${hit}${roi})` : ""}`;
   }).join(" · ");
+  // Real bankroll curve (performance.ledgerCurve): the same panel the page script draws, so bots get it too.
+  const curve = !frozen ? (board.performance || {}).ledgerCurve : null;
+  const cents = n => `${n < 0 ? "−" : "+"}$${Math.abs(n).toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
+  let curvePanel = null;
+  if (curve && Array.isArray(curve.points) && curve.points.length > 1) {
+    const v = curve.points.map(p => +p[1]);
+    const mn = Math.min(0, ...v), mx = Math.max(0, ...v), sp = (mx - mn) || 1;
+    const y = n => (44 - (n - mn) / sp * 40).toFixed(2);
+    const last = v[v.length - 1], neg = last < 0 ? "neg" : "";
+    const pts = v.map((n, i) => `${(i / (v.length - 1) * 100).toFixed(2)},${y(n)}`).join(" ");
+    const label = `All-books net by graded day, ${curve.first} to ${curve.last}: ends ${cents(last)}, high ${cents(mx)}, low ${cents(mn)}`;
+    const staked = `$${Math.round(curve.staked).toLocaleString("en-US")}`;
+    curvePanel = {
+      stats: [["Net P/L", cents(curve.net), curve.net < 0 ? "neg" : "pos"], ["ROI", `${curve.roiPct}%`, ""],
+        ["Record", `${curve.won}-${curve.lost}-${curve.push}`, ""], ["Staked", staked, ""]]
+        .map(x => `<div><div class="k">${x[0]}</div><div class="v ${x[2]}">${esc(x[1])}</div></div>`).join(""),
+      svg: `<svg viewBox="0 0 100 48" preserveAspectRatio="none" role="img" aria-label="${esc(label)}"><line class="zero" x1="0" x2="100" y1="${y(0)}" y2="${y(0)}"/><polyline class="${neg}" points="${pts}"/><circle class="${neg}" cx="100" cy="${y(last)}" r="2.2"/></svg>`,
+      cap: `Every graded staked bet, all books, ${esc(longDate(curve.first))} to ${esc(longDate(curve.last))}: ${cents(curve.net)} on ${staked} staked. Same rows as the ${ledger} (published ${esc(longDate(curve.asOf))}); dashed line = $0.`,
+    };
+  }
   const frozenTitle = `The Claw Machine — model board snapshot (frozen ${whenLong}) · ClawStBets`;
   const frozenDesc = `ClawStBets' model board as of ${whenLong}: model probability vs. the de-vigged market for that slate. Frozen, not current; the graded record is on the ledger. Entertainment & education only.`;
   const meta = value => ({ element(el) { el.setAttribute("content", value); } });
@@ -153,8 +173,10 @@ async function clawMachinePage(request, env) {
     .on("#rows", set(rows))
     .on("#slateLabel", set(frozen ? `Slate of ${esc(whenLong)} · frozen` : "Today's slate"))
     .on("#detail", set(notes ? `<div class="eyebrow">Model notes${whenLong ? " · " + esc(whenLong) : ""}</div>${notes}` : ""))
-    .on("#pstats", frozen ? set(`<div><div class="k">Live record</div><div class="v">${ledger}</div></div>`) : {})
-    .on("#perfCap", !frozen && leansLine ? set(`Unsized leans: ${leansLine}. The ledger is the graded record of staked bets.`) : frozen ? set(`This board stopped updating on ${esc(whenLong)}, so it shows no track-record figures. Every graded bet, with the current totals, is on the ${ledger}.`) : {})
+    .on("#trackLabel", curvePanel ? set("Track record · all books") : {})
+    .on("#bigchart", curvePanel ? set(curvePanel.svg) : {})
+    .on("#pstats", curvePanel ? set(curvePanel.stats) : frozen ? set(`<div><div class="k">Live record</div><div class="v">${ledger}</div></div>`) : {})
+    .on("#perfCap", !frozen && (curvePanel || leansLine) ? set(`${curvePanel ? curvePanel.cap : ""}${leansLine ? ` Unsized leans: ${leansLine}.` : ""}`.trim()) : frozen ? set(`This board stopped updating on ${esc(whenLong)}, so it shows no track-record figures. Every graded bet, with the current totals, is on the ${ledger}.`) : {})
     .on("#guards", frozen ? set(`<div class="guard"><p><span>Board frozen since ${esc(whenLong)}</span><b>—</b></p></div>`) : {})
     .on("#guardFoot", frozen ? { element(el) { el.setAttribute("style", "display:none"); } } : {})
     .transform(page);
