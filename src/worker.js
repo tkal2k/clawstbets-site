@@ -4,8 +4,11 @@
 //   /deedee/, /deedee/<issue-id>   desk pages with the issue server-rendered for search and AI crawlers
 //   /sitemap.xml, /llms.txt, /deedee/feed.xml   generated from the live desk feed
 //   /dd                 DeeDee's link-in-bio page (latest issue first, then a tap-a-post grid); /links and /bio redirect here
+//   /<page>.md          Markdown copy of any page for AI agents (src/md.js)
 //   /dd/t/<media_id>.jpg grid thumbnails, proxied from the deedee-data branch (bio/thumbs/)
 // Everything else is a static asset and never runs this code (see run_worker_first).
+import { htmlToMarkdown, htmlPathFor, mdPathFor, agentName } from "./md.js";
+
 const SITE = "https://clawstbets.com";
 const NOTES_SOURCE = "https://raw.githubusercontent.com/tkal2k/clawstbets-site/refs/heads/deedee-data/notes.json";
 const NOTES_PATHS = new Set(["/api/deedee-notes", "/.netlify/functions/deedee-notes"]);
@@ -48,6 +51,15 @@ const PAGES = [
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
+    // Markdown copy of any page for AI agents: /ledger.md, /index.md, /deedee/<issue>.md (src/md.js)
+    const mdTarget = htmlPathFor(url.pathname);
+    if (mdTarget) return markdownPage(request, env, mdTarget);
+    return route(request, env);
+  },
+};
+
+async function route(request, env) {
+    const url = new URL(request.url);
     const { pathname } = url;
     if (NOTES_PATHS.has(pathname)) return notesResponse(request);
     if (pathname === "/api/track") return track(request, env);
@@ -67,8 +79,33 @@ export default {
       return deskPage(request, env, issue[1]);
     }
     return env.ASSETS.fetch(request);
-  },
-};
+}
+
+// Builds the Markdown from the exact HTML a visitor gets (static page or server-rendered desk issue).
+async function markdownPage(request, env, htmlPath) {
+  const headers = new Headers({ Accept: "text/html" });
+  let target = new URL(htmlPath, request.url);
+  let res = await route(new Request(target, { headers }), env);
+  const loc = res.headers.get("Location");
+  if (res.status >= 300 && res.status < 400 && loc) {   // e.g. /ledger.html -> /ledger
+    target = new URL(loc, target);
+    if (target.origin !== new URL(request.url).origin) target = new URL(target.pathname, request.url);
+    res = await route(new Request(target, { headers }), env);
+  }
+  if (res.status !== 200 || !(res.headers.get("Content-Type") || "").includes("text/html")) return notFound();
+  const canonical = SITE + target.pathname;
+  const md = htmlToMarkdown(await res.text(), { url: canonical });
+  console.log(JSON.stringify({ md: target.pathname, agent: agentName(request.headers.get("User-Agent")) }));
+  return new Response(request.method === "HEAD" ? null : md, {
+    headers: {
+      "Content-Type": "text/markdown; charset=utf-8",
+      "Link": `<${canonical}>; rel="canonical"`,   // same words as the HTML; search engines keep the HTML
+      "Cache-Control": "public, max-age=900",
+      "Access-Control-Allow-Origin": "*",
+      "X-Content-Type-Options": "nosniff",
+    },
+  });
+}
 
 // ---------- feed ----------
 async function loadFeed(env, url) {
@@ -236,11 +273,13 @@ async function llms(env, url) {
     "",
     "Every staked play on the sports side is graded against the closing line and listed on the public ledger. DeeDee is a fictional illustrated analyst; her desk links primary sources (company releases, filings, price history) for every issue.",
     "",
+    "Every page has a plain Markdown copy with the same text: add .md to its address (/ledger.md, /deedee/<issue>.md; the home page is /index.md).",
+    "",
     "## Main pages",
-    ...PAGES.filter(p => p.note).map(p => `- [${p.title}](${SITE}${p.path}): ${p.note}`),
+    ...PAGES.filter(p => p.note).map(p => `- [${p.title}](${SITE}${p.path}) ([Markdown](${SITE}${mdPathFor(p.path)})): ${p.note}`),
     "",
     "## DeeDee's Daily DD: recent issues",
-    ...notes.slice(0, 30).map(n => `- [${n.title}](${SITE}/deedee/${n.id}): ${n.date} · ${n.ticker} · ${clip(n.body[0], 160)}`),
+    ...notes.slice(0, 30).map(n => `- [${n.title}](${SITE}/deedee/${n.id}) ([Markdown](${SITE}/deedee/${n.id}.md)): ${n.date} · ${n.ticker} · ${clip(n.body[0], 160)}`),
     "",
     "## Machine-readable",
     `- [Sitemap](${SITE}/sitemap.xml)`,

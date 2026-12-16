@@ -2,12 +2,13 @@
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "clawstbets",
   "compatibility_date": "2026-05-28",
-  // Static site served as assets. The Worker only runs for the two dynamic routes.
+  // Static site served as assets. The Worker only runs for the dynamic routes below, plus /*.md
+  // (Markdown copies of every page for AI agents, src/md.js).
   "main": "src/worker.js",
   "assets": {
     "directory": ".",
     "binding": "ASSETS",
-    "run_worker_first": ["/api/*", "/.netlify/*", "/deedee/", "/deedee/20*", "/deedee/feed.xml", "/sitemap.xml", "/llms.txt", "/dd", "/dd/", "/dd/t/*", "/links", "/links/", "/bio", "/bio/", "/deedee/links"]
+    "run_worker_first": ["/api/*", "/.netlify/*", "/deedee/", "/deedee/20*", "/deedee/feed.xml", "/sitemap.xml", "/llms.txt", "/dd", "/dd/", "/dd/t/*", "/links", "/links/", "/bio", "/bio/", "/deedee/links", "/*.md"]
   },
   "d1_databases": [
     {
