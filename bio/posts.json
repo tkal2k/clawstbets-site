@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-16T16:23:53+00:00",
+  "updatedAt": "2026-12-16T19:30:32+00:00",
   "posts": [
+    {
+      "media_id": "17898434796621438",
+      "date": "2026-12-16",
+      "title": "Per Apple and Micron, Apple committed about $8.5 billion to memory from Micron's Virginia…",
+      "link": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+      "kind": "source",
+      "permalink": "https://www.instagram.com/reel/DhBW4LtOnTp/",
+      "thumb": "bio/thumbs/17898434796621438.jpg"
+    },
     {
       "media_id": "18118992983170890",
       "date": "2026-12-16",
@@ -99,15 +108,6 @@
       "kind": "source",
       "permalink": "https://www.instagram.com/reel/Dg5pvbnustg/",
       "thumb": "bio/thumbs/18162223486516677.jpg"
-    },
-    {
-      "media_id": "18116860205234875",
-      "date": "2026-12-13",
-      "title": "Context window = an AI model's working memory, how much it can read at once.",
-      "link": "https://clawstbets.com/deedee/",
-      "kind": "desk",
-      "permalink": "https://www.instagram.com/reel/Dg5ULx4QixL/",
-      "thumb": "bio/thumbs/18116860205234875.jpg"
     }
   ]
 }
