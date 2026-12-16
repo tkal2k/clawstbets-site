@@ -1,2 +1,11 @@
 .wrangler
 node_modules
+
+# 2026-12-15: this folder (Claude-Mac/clawstbets-site) became the working checkout. Hand backups
+# and Finder files stay local.
+*.bak_*
+*.bak
+.DS_Store
+__pycache__/
+*.pyc
+.vinext/

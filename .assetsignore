@@ -11,3 +11,16 @@ package.json
 package-lock.json
 wrangler.jsonc
 README.md
+
+# 2026-12-15: tracked in git but NEVER served on clawstbets.com (the asset directory is the repo root,
+# so anything not listed here is public).
+clawstbets-model-dashboard/
+CLOUDFLARE-MOVE-PLAN.md
+ChatGPT Image*
+IMG_1944.PNG
+clawbot icon lobster.png
+clawbot_icon.png
+clawstreetbets_whop_banner_3000x640.jpg
+*.bak_*
+*.bak
+.DS_Store
