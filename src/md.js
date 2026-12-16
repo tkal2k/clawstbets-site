@@ -103,7 +103,11 @@ export function htmlToMarkdown(html, opts) {
       if (skipDepth) continue;
       let t = decode(text ?? "<");
       if (!pre) t = t.replace(/\s+/g, " ");
-      if (!pre && /^[ ]*$/.test(t) && !/[^\s]$/.test(top().buf)) { if (t && top().buf && !/\s$/.test(top().buf)) emit(" "); continue; }
+      if (!pre && /^[ ]*$/.test(t)) {   // whitespace between tags: one space, never doubled
+        const cur = table && table.cell !== null ? table.cell : top().buf;
+        if (t && cur && !/\s$/.test(cur)) emit(" ");
+        continue;
+      }
       emit(pre ? t : t.replace(/([*_`\[\]])/g, "\\$1"));
       continue;
     }

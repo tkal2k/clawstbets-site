@@ -5,6 +5,7 @@
 //   /sitemap.xml, /llms.txt, /deedee/feed.xml   generated from the live desk feed
 //   /dd                 DeeDee's link-in-bio page (latest issue first, then a tap-a-post grid); /links and /bio redirect here
 //   /<page>.md          Markdown copy of any page for AI agents (src/md.js)
+//   /the-claw-machine   board table server-rendered from model-board.json, so bots see it too
 //   /dd/t/<media_id>.jpg grid thumbnails, proxied from the deedee-data branch (bio/thumbs/)
 // Everything else is a static asset and never runs this code (see run_worker_first).
 import { htmlToMarkdown, htmlPathFor, mdPathFor, agentName } from "./md.js";
@@ -37,7 +38,7 @@ const ALLOWED_ORIGINS = new Set([SITE, "https://www.clawstbets.com"]);
 const PAGES = [
   { path: "/", title: "ClawStBets: free daily leans and a graded public record", note: "Free daily sports leans, a public graded record, and a paid card only when the edge clears. Every staked play is graded against the closing line." },
   { path: "/ledger", title: "Full public ledger", note: "Every graded staked bet, row by row, with the unsized leans listed separately." },
-  { path: "/the-claw-machine", title: "The Claw Machine: live model board", note: "Model probability vs the de-vigged market for each play, graded against the close." },
+  { path: "/the-claw-machine", title: "The Claw Machine: model board", note: "Model probability vs the de-vigged market for each play. A dated snapshot frozen since Aug 21, 2026, not current; the ledger is the live graded record." },
   { path: "/nfl-postmortem", title: "NFL post-mortem", note: "Weekly NFL pick'em and The Spread Sheet graded against the NFL.com experts." },
   { path: "/deedee/", title: "DeeDee's Daily DD", note: "Daily AI and chip-stock commentary from DeeDee, ClawStreetBets' fictional goth analyst: one stock, one story, the move against SOXX and the next thing to watch." },
   { path: "/dd", title: "DeeDee's links", note: "Today's DeeDee's Daily DD issue, past issues, and DeeDee's TikTok, YouTube and X." },
@@ -70,6 +71,7 @@ async function route(request, env) {
     if (pathname === "/deedee/feed.xml") return rss(env, url);
     if (pathname === "/deedee/") return deskPage(request, env, null);
     if (pathname === "/dd") return bioPage(request, env);
+    if (pathname === "/the-claw-machine") return clawMachinePage(request, env);
     const thumb = THUMB_PATH.exec(pathname);
     if (thumb) return bioThumb(thumb[1]);
     if (BIO_ALIASES.has(pathname)) return Response.redirect(`${SITE}/dd${url.search}`, 301);
@@ -79,6 +81,79 @@ async function route(request, env) {
       return deskPage(request, env, issue[1]);
     }
     return env.ASSETS.fetch(request);
+}
+
+// The Claw Machine draws its board in the browser from model-board.json, so crawlers saw only
+// "Connecting…". Render the same table, feed line and cards on the server; the page script still
+// re-renders on load for people. A frozenSince date (the bake stopped 2026-08-21) is shown as a
+// dated snapshot with no track-record figures; the ledger is the live record.
+async function clawMachinePage(request, env) {
+  const url = new URL(request.url);
+  const page = await env.ASSETS.fetch(new Request(new URL("/the-claw-machine", url)));
+  if (page.status !== 200 || !(page.headers.get("Content-Type") || "").includes("text/html")) return page;
+  let board = null;
+  try {
+    const r = await env.ASSETS.fetch(new Request(new URL("/model-board.json", url)));
+    if (r.ok) board = await r.json();
+  } catch { /* fall back to the plain page */ }
+  if (!board || !Array.isArray(board.picks)) return page;
+
+  const picks = board.picks.filter(p => p && p.away && p.home);
+  const edgeOf = p => (p.edge != null ? +p.edge : +(p.modelProb - p.marketProb).toFixed(1));
+  const gradeOf = p => p.grade || (p.confidence >= 80 ? "A" : p.confidence >= 70 ? "B+" : p.confidence >= 60 ? "B" : "PASS");
+  const gcls = g => (g === "A" ? "a" : g === "B+" ? "bp" : g === "WATCH" ? "watch" : g === "PASS" ? "pass" : "");
+  const odds = n => (n == null ? "—" : n > 0 ? `+${n}` : `${n}`);
+  const pct = n => (typeof n === "number" ? `${n.toFixed(1)}%` : "—");
+  const frozen = DAY.test(board.frozenSince || "") ? board.frozenSince : "";
+  const when = frozen || (board.generatedAt || "").slice(0, 10);
+  const whenLong = DAY.test(when) ? longDate(when) : "";
+  const ledger = '<a href="/ledger" style="color:var(--gold)">ledger</a>';
+
+  const rows = picks.map(p => {
+    const e = edgeOf(p), g = gradeOf(p), sport = esc(p.sport || "");
+    return `<tr><td><div class="match"><i class="${sport.toLowerCase()}" aria-hidden="true">${sport.slice(0, 1)}</i><span><b>${esc(p.away)} <small>@</small> ${esc(p.home)}</b> <em>${sport}${p.time ? " · " + esc(p.time) : ""}</em></span></div></td><td>${esc(p.market)}</td><td><b>${esc(p.play)}</b></td><td>${odds(p.odds)}</td><td>${pct(p.marketProb)}</td><td><b>${pct(p.modelProb)}</b></td><td><b class="${e >= 0 ? "pos" : "neg"}">${e >= 0 ? "+" : ""}${e.toFixed(1)}</b></td><td><mark class="${gcls(g)}">${esc(g)}</mark></td></tr>`;
+  }).join("");
+  const qualified = picks.filter(p => edgeOf(p) >= 3).length;
+  const avg = (picks.reduce((a, p) => a + edgeOf(p), 0) / (picks.length || 1)).toFixed(1);
+  const cards = [
+    ["Qualified plays", `${qualified}<small> / ${picks.length}</small>`, "", "edge ≥ 3.0 pp"],
+    ["Avg model edge", `${+avg >= 0 ? "+" : ""}${avg}<small> pp</small>`, "gold", "after de-vig"],
+    ...(frozen ? [["Board date", esc(whenLong), "", "frozen · not current"], ["Live record", '<a href="/ledger" style="color:inherit">Ledger</a>', "gold", "every graded bet"]] : []),
+  ].map(c => `<div class="kpi"><div class="l">${c[0]}</div><div class="n ${c[2]}">${c[1]}</div><div class="s">${c[3]}</div></div>`).join("");
+  const feed = frozen
+    ? `<b>Board frozen since ${esc(whenLong)}</b> · not current · the live record is on the ${ledger}`
+    : `<b>Model board</b> · ${esc(whenLong || "date unknown")}`;
+  const notes = Object.entries(board.meta || {})
+    .filter(([, m]) => m && m.state)
+    .map(([k, m]) => `<p><b>${esc(k.toUpperCase())}</b> · ${esc(m.state)}${m.summary ? ` — ${esc(clip(m.summary, 600))}` : ""}</p>`).join("");
+
+  const set = html => ({ element(el) { el.setInnerContent(html, { html: true }); } });
+  const frozenTitle = `The Claw Machine — model board snapshot (frozen ${whenLong}) · ClawStBets`;
+  const frozenDesc = `ClawStBets' model board as of ${whenLong}: model probability vs. the de-vigged market for that slate. Frozen, not current; the graded record is on the ledger. Entertainment & education only.`;
+  const meta = value => ({ element(el) { el.setAttribute("content", value); } });
+  const out = new HTMLRewriter()
+    .on("title", frozen ? { element(el) { el.setInnerContent(frozenTitle); } } : {})
+    .on('meta[name="description"]', frozen ? meta(frozenDesc) : {})
+    .on('meta[property="og:title"]', frozen ? meta(frozenTitle) : {})
+    .on('meta[property="og:description"]', frozen ? meta(frozenDesc) : {})
+    .on('meta[name="twitter:title"]', frozen ? meta(frozenTitle) : {})
+    .on('meta[name="twitter:description"]', frozen ? meta(frozenDesc) : {})
+    .on("#feedDot", frozen ? { element(el) { el.setAttribute("class", "dot demo"); } } : {})
+    .on("#feedText", set(feed))
+    .on("#metrics", set(cards))
+    .on("#rows", set(rows))
+    .on("#slateLabel", set(frozen ? `Slate of ${esc(whenLong)} · frozen` : "Today's slate"))
+    .on("#detail", set(notes ? `<div class="eyebrow">Model notes${whenLong ? " · " + esc(whenLong) : ""}</div>${notes}` : ""))
+    .on("#pstats", frozen ? set(`<div><div class="k">Live record</div><div class="v">${ledger}</div></div>`) : {})
+    .on("#perfCap", frozen ? set(`This board stopped updating on ${esc(whenLong)}, so it shows no track-record figures. Every graded bet, with the current totals, is on the ${ledger}.`) : {})
+    .on("#guards", frozen ? set(`<div class="guard"><p><span>Board frozen since ${esc(whenLong)}</span><b>—</b></p></div>`) : {})
+    .on("#guardFoot", frozen ? { element(el) { el.setAttribute("style", "display:none"); } } : {})
+    .transform(page);
+  const res = new Response(out.body, out);
+  res.headers.delete("Content-Length");
+  res.headers.delete("ETag");
+  res.headers.set("Cache-Control", "public, max-age=300");
+  return res;
 }
 
 // Builds the Markdown from the exact HTML a visitor gets (static page or server-rendered desk issue).
