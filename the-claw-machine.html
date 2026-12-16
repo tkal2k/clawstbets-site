@@ -111,6 +111,7 @@
   .match{display:flex;align-items:center;gap:9px}
   .match i{width:24px;height:24px;border-radius:6px;display:flex;align-items:center;justify-content:center;font-style:normal;font-family:var(--black);font-size:11px;color:#0c0c0c;flex-shrink:0}
   .match i.mlb{background:#5db1ff} .match i.wnba{background:#ff8fc7} .match i.nfl{background:#8fe0a5}
+.match i.nba{background:#ffb35c}
   .match b{font-size:13px} .match small{color:var(--mut)}
   .match em{display:block;font-family:var(--mono);font-size:10px;color:var(--dim);font-style:normal;margin-top:1px}
   td .pos{color:var(--grn)} td .neg{color:var(--red)}
@@ -303,7 +304,7 @@ function spark(vals,cls){
   const cy=42-(vals[vals.length-1]-mn)/sp*34;
   return `<svg viewBox="0 0 100 48" preserveAspectRatio="none"><path d="M0 42H100"/><polyline points="${pts}"/><circle cx="100" cy="${cy}" r="2.2"/></svg>`;
 }
-function sportState(s){const m=S.board.meta||{};return s==="MLB"?m.mlb:s==="WNBA"?m.wnba:s==="NFL"?m.nfl:null;}
+function sportState(s){const m=S.board.meta||{};return s==="MLB"?m.mlb:s==="WNBA"?m.wnba:s==="NFL"?m.nfl:s==="NBA"?m.nba:null;}
 
 function filtered(){
   return S.board.picks.filter(p=>(S.sport==="ALL"||p.sport===S.sport)&&(S.market==="All markets"||p.market===S.market)&&edge(p)>=S.minEdge&&`${p.away} ${p.home} ${p.play}`.toLowerCase().includes(S.query.toLowerCase()));
@@ -319,7 +320,7 @@ function render(){
   const LEDGER='<a href="/ledger" style="color:var(--gold)">ledger</a>';
   // feed
   $("feedDot").className="dot"+(S.running?" working":frozen?" demo":live?"":" demo");
-  $("feedText").innerHTML=frozen?`<b>Board frozen since ${frozenDate}</b> · not current · the live record is on the ${LEDGER}`:S.running?"<b>Recalculating slate…</b>":(live?`<b>Model feed connected</b> · MLB · WNBA · NFL · updated ${relTime(S.board.generatedAt)}`:`<b>Demo data</b> · connect the model feed to go live`);
+  $("feedText").innerHTML=frozen?`<b>Board frozen since ${frozenDate}</b> · not current · the live record is on the ${LEDGER}`:S.running?"<b>Recalculating slate…</b>":(live?`<b>Model feed connected</b> · NBA · NFL · MLB · WNBA · updated ${relTime(S.board.generatedAt)}`:`<b>Demo data</b> · connect the model feed to go live`);
 
   const f=filtered();
   const q=f.filter(p=>edge(p)>=3).length;
@@ -407,7 +408,7 @@ function exportCsv(){
 }
 
 // wire controls
-$("sportTabs").innerHTML=["ALL","MLB","WNBA","NFL"].map(s=>`<button data-s="${s}" class="${s==="ALL"?"active":""}">${s}</button>`).join("");
+$("sportTabs").innerHTML=["ALL","NBA","NFL","MLB","WNBA"].map(s=>`<button data-s="${s}" class="${s==="ALL"?"active":""}">${s}</button>`).join("");
 [...$("sportTabs").children].forEach(bn=>bn.onclick=()=>{S.sport=bn.dataset.s;[...$("sportTabs").children].forEach(x=>x.classList.toggle("active",x===bn));render();});
 $("marketSel").onchange=e=>{S.market=e.target.value;render();};
 $("minEdge").oninput=e=>{S.minEdge=+e.target.value;$("minEdgeLbl").textContent=S.minEdge.toFixed(1)+" pp";render();};
