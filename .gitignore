@@ -9,3 +9,13 @@ node_modules
 __pycache__/
 *.pyc
 .vinext/
+
+# 2026-12-15: THIS REPO IS PUBLIC. Local workspace files stay out of it:
+#  - clawstbets-model-dashboard/ is its own PRIVATE repo (tkal2k/clawstbets-workspace)
+#  - brand/raw images at the root are read by local card renderers; kept on disk only
+clawstbets-model-dashboard/
+ChatGPT Image*
+IMG_1944.PNG
+clawbot icon lobster.png
+clawbot_icon.png
+clawstreetbets_whop_banner_3000x640.jpg
