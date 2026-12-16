@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T03:21:58.359Z",
+  "generatedAt": "2026-12-16T14:00:07.389Z",
   "source": "live",
   "dataRoot": "",
   "meta": {
@@ -42,11 +42,11 @@
     },
     "leans": {
       "nba": {
-        "record": "203-103",
-        "hitPct": 66.3,
-        "days": 50,
-        "roiPct": -5,
-        "priced": 306
+        "record": "204-104",
+        "hitPct": 66.2,
+        "days": 51,
+        "roiPct": -5.1,
+        "priced": 308
       },
       "mlb": {
         "record": "242-215",
