@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T14:00:06.473Z",
+  "generatedAt": "2026-12-17T17:30:06.382Z",
   "source": "live",
   "dataRoot": "",
   "meta": {
@@ -10,10 +10,10 @@
       "summary": ""
     },
     "nba": {
-      "state": "2 bets",
-      "date": "2026-12-16",
-      "count": 13,
-      "summary": "2 bets (Brooklyn +139, Memphis +110) at flat $50 each. Cleveland, San Antonio and Sacramento also cleared the engine and were held to LEAN by the 2-bet daily maximum (all five tied at the 7-point cap; kept the two with the smallest gap between our number and the market)."
+      "state": "1 bet",
+      "date": "2026-12-17",
+      "count": 3,
+      "summary": "1 bet: Denver -178 at a flat $50. Indiana and Philadelphia had small edges that the price did not pay for; Indiana and Dallas had not filed injury reports."
     },
     "mlb": {
       "state": "no current slate — last slate 2026-10-31",
@@ -764,136 +764,25 @@
       "id": 1,
       "sport": "NBA",
       "time": "7:00 PM ET",
-      "away": "Washington Wizards",
-      "home": "Boston Celtics",
-      "market": "Moneyline",
-      "play": "BOS ML",
-      "odds": -543,
-      "marketProb": 81.1,
-      "modelProb": 84.6,
-      "edge": 3.5,
-      "confidence": 68,
-      "grade": "WATCH",
-      "line": [
-        -543,
-        -543,
-        -543,
-        -543,
-        -543,
-        -543
-      ],
-      "read": "injuries: Derrick White Doubtful (rest), Pritchard Probable, Sarr Questionable",
-      "factors": [
-        [
-          "Raw model edge",
-          42,
-          "+3.5 pp"
-        ],
-        [
-          "Shrunk edge",
-          27.2,
-          "+1.7 pp"
-        ]
-      ],
-      "label": "WATCH"
-    },
-    {
-      "id": 2,
-      "sport": "NBA",
-      "time": "7:00 PM ET",
-      "away": "LA Clippers",
-      "home": "Charlotte Hornets",
-      "market": "Moneyline",
-      "play": "LAC ML",
-      "odds": 135,
-      "marketProb": 40.9,
-      "modelProb": 41.9,
-      "edge": 1,
-      "confidence": 55,
-      "grade": "WATCH",
-      "line": [
-        135,
-        135,
-        135,
-        135,
-        135,
-        135
-      ],
-      "read": "No official-report change to the script's injury inputs.",
-      "factors": [
-        [
-          "Raw model edge",
-          12,
-          "+1 pp"
-        ],
-        [
-          "Shrunk edge",
-          8,
-          "+0.5 pp"
-        ]
-      ],
-      "label": "WATCH"
-    },
-    {
-      "id": 3,
-      "sport": "NBA",
-      "time": "7:00 PM ET",
-      "away": "Phoenix Suns",
-      "home": "Detroit Pistons",
-      "market": "Moneyline",
-      "play": "PHX ML",
-      "odds": 168,
-      "marketProb": 35.8,
-      "modelProb": 36.7,
-      "edge": 0.9,
-      "confidence": 55,
-      "grade": "WATCH",
-      "line": [
-        168,
-        168,
-        168,
-        168,
-        168,
-        168
-      ],
-      "read": "injuries: Jalen Duren Questionable (script had him Out), Kennard Doubtful",
-      "factors": [
-        [
-          "Raw model edge",
-          10.8,
-          "+0.9 pp"
-        ],
-        [
-          "Shrunk edge",
-          6.4,
-          "+0.4 pp"
-        ]
-      ],
-      "label": "WATCH"
-    },
-    {
-      "id": 4,
-      "sport": "NBA",
-      "time": "7:00 PM ET",
-      "away": "Golden State Warriors",
+      "away": "Portland Trail Blazers",
       "home": "Indiana Pacers",
       "market": "Moneyline",
       "play": "IND ML",
-      "odds": -162,
-      "marketProb": 59.3,
-      "modelProb": 60.5,
+      "odds": 109,
+      "marketProb": 45.9,
+      "modelProb": 47,
       "edge": 1.1,
       "confidence": 56,
       "grade": "WATCH",
       "line": [
-        -162,
-        -162,
-        -162,
-        -162,
-        -162,
-        -162
+        109,
+        109,
+        109,
+        109,
+        109,
+        109
       ],
-      "read": "injuries: Haliburton and Curry both Questionable",
+      "read": "injuries: Holiday Doubtful (official); Haliburton Doubtful per RotoWire, Indiana report not yet submitted; Indiana on a back-to-back (already in the fair line)",
       "factors": [
         [
           "Raw model edge",
@@ -902,72 +791,72 @@
         ],
         [
           "Shrunk edge",
-          9.6,
-          "+0.6 pp"
+          8,
+          "+0.5 pp"
         ]
       ],
       "label": "WATCH"
     },
     {
-      "id": 5,
+      "id": 2,
       "sport": "NBA",
       "time": "7:00 PM ET",
-      "away": "Cleveland Cavaliers",
-      "home": "Orlando Magic",
-      "market": "Moneyline",
-      "play": "CLE ML",
-      "odds": 144,
-      "marketProb": 39.3,
-      "modelProb": 46.3,
-      "edge": 7,
-      "confidence": 85,
-      "grade": "PASS",
-      "line": [
-        144,
-        144,
-        144,
-        144,
-        144,
-        144
-      ],
-      "read": "No official-report change to the script's injury inputs.; fair_clipped: -9.0pp; CLE cleared the engine but is held to LEAN by the 2-bet daily maximum; Cleveland played last night and had not filed its injury report at 11:15 AM ET",
-      "factors": [
-        [
-          "Raw model edge",
-          84,
-          "+7 pp"
-        ],
-        [
-          "Shrunk edge",
-          56,
-          "+3.5 pp"
-        ]
-      ],
-      "label": "LEAN"
-    },
-    {
-      "id": 6,
-      "sport": "NBA",
-      "time": "7:30 PM ET",
       "away": "Dallas Mavericks",
-      "home": "Brooklyn Nets",
+      "home": "Philadelphia 76ers",
       "market": "Moneyline",
-      "play": "BKN ML",
-      "odds": 139,
-      "marketProb": 40.2,
-      "modelProb": 47.2,
+      "play": "PHI ML",
+      "odds": -299,
+      "marketProb": 72,
+      "modelProb": 76.3,
+      "edge": 4.3,
+      "confidence": 72,
+      "grade": "WATCH",
+      "line": [
+        -299,
+        -299,
+        -299,
+        -299,
+        -299,
+        -299
+      ],
+      "read": "injuries: Brown and Wade Questionable (official); Irving Doubtful per RotoWire, Dallas report not yet submitted; Dallas on a back-to-back (already in the fair line)",
+      "factors": [
+        [
+          "Raw model edge",
+          51.599999999999994,
+          "+4.3 pp"
+        ],
+        [
+          "Shrunk edge",
+          33.6,
+          "+2.1 pp"
+        ]
+      ],
+      "label": "WATCH"
+    },
+    {
+      "id": 3,
+      "sport": "NBA",
+      "time": "9:00 PM ET",
+      "away": "Atlanta Hawks",
+      "home": "Denver Nuggets",
+      "market": "Moneyline",
+      "play": "DEN ML",
+      "odds": -178,
+      "marketProb": 61.5,
+      "modelProb": 68.5,
       "edge": 7,
       "confidence": 85,
       "grade": "A",
       "line": [
-        139,
-        139,
-        139,
-        139,
-        139,
-        139
+        -178,
+        -178,
+        -178,
+        -178,
+        -178,
+        -178
       ],
-      "read": "injuries: Kyrie Irving Questionable, P.J. Washington Doubtful; fair_clipped: +8.4pp",
+      "read": "injuries: Jalen Johnson and McCollum Out (official), already in the fair line; DraftKings moved from DEN -242 to -178 since open; fair_clipped: 7.4pp",
       "factors": [
         [
           "Raw model edge",
@@ -981,265 +870,6 @@
         ]
       ],
       "label": "BET"
-    },
-    {
-      "id": 7,
-      "sport": "NBA",
-      "time": "7:30 PM ET",
-      "away": "San Antonio Spurs",
-      "home": "Toronto Raptors",
-      "market": "Moneyline",
-      "play": "SAS ML",
-      "odds": -104,
-      "marketProb": 48.9,
-      "modelProb": 55.9,
-      "edge": 7,
-      "confidence": 85,
-      "grade": "PASS",
-      "line": [
-        -104,
-        -104,
-        -104,
-        -104,
-        -104,
-        -104
-      ],
-      "read": "injuries: Murray-Boyles Questionable; fair_clipped: -14.5pp; SAS cleared the engine but is held to LEAN by the 2-bet daily maximum; San Antonio played last night and had not filed its injury report at 11:15 AM ET",
-      "factors": [
-        [
-          "Raw model edge",
-          84,
-          "+7 pp"
-        ],
-        [
-          "Shrunk edge",
-          56,
-          "+3.5 pp"
-        ]
-      ],
-      "label": "LEAN"
-    },
-    {
-      "id": 8,
-      "sport": "NBA",
-      "time": "8:00 PM ET",
-      "away": "Utah Jazz",
-      "home": "Chicago Bulls",
-      "market": "Moneyline",
-      "play": "CHI ML",
-      "odds": -112,
-      "marketProb": 50.7,
-      "modelProb": 51.7,
-      "edge": 1,
-      "confidence": 55,
-      "grade": "WATCH",
-      "line": [
-        -112,
-        -112,
-        -112,
-        -112,
-        -112,
-        -112
-      ],
-      "read": "No official-report change to the script's injury inputs.",
-      "factors": [
-        [
-          "Raw model edge",
-          12,
-          "+1 pp"
-        ],
-        [
-          "Shrunk edge",
-          8,
-          "+0.5 pp"
-        ]
-      ],
-      "label": "WATCH"
-    },
-    {
-      "id": 9,
-      "sport": "NBA",
-      "time": "8:00 PM ET",
-      "away": "Miami Heat",
-      "home": "Memphis Grizzlies",
-      "market": "Moneyline",
-      "play": "MEM ML",
-      "odds": 110,
-      "marketProb": 45.7,
-      "modelProb": 52.7,
-      "edge": 7,
-      "confidence": 85,
-      "grade": "A",
-      "line": [
-        110,
-        110,
-        110,
-        110,
-        110,
-        110
-      ],
-      "read": "No official-report change to the script's injury inputs.; fair_clipped: +8.5pp",
-      "factors": [
-        [
-          "Raw model edge",
-          84,
-          "+7 pp"
-        ],
-        [
-          "Shrunk edge",
-          56,
-          "+3.5 pp"
-        ]
-      ],
-      "label": "BET"
-    },
-    {
-      "id": 10,
-      "sport": "NBA",
-      "time": "8:00 PM ET",
-      "away": "New York Knicks",
-      "home": "New Orleans Pelicans",
-      "market": "Moneyline",
-      "play": "NYK ML",
-      "odds": -242,
-      "marketProb": 67.9,
-      "modelProb": 64.8,
-      "edge": -3.1,
-      "confidence": 40,
-      "grade": "PASS",
-      "line": [
-        -242,
-        -242,
-        -242,
-        -242,
-        -242,
-        -242
-      ],
-      "read": "No official-report change to the script's injury inputs.",
-      "factors": [
-        [
-          "Raw model edge",
-          37.2,
-          "-3.1 pp"
-        ],
-        [
-          "Shrunk edge",
-          25.6,
-          "-1.6 pp"
-        ]
-      ],
-      "label": "LEAN"
-    },
-    {
-      "id": 11,
-      "sport": "NBA",
-      "time": "8:00 PM ET",
-      "away": "Sacramento Kings",
-      "home": "Oklahoma City Thunder",
-      "market": "Moneyline",
-      "play": "SAC ML",
-      "odds": 503,
-      "marketProb": 15.9,
-      "modelProb": 22.9,
-      "edge": 7,
-      "confidence": 85,
-      "grade": "PASS",
-      "line": [
-        503,
-        503,
-        503,
-        503,
-        503,
-        503
-      ],
-      "read": "injuries: Hartenstein Questionable; fair_clipped: -11.2pp; SAC cleared the engine but is held to LEAN by the 2-bet daily maximum",
-      "factors": [
-        [
-          "Raw model edge",
-          84,
-          "+7 pp"
-        ],
-        [
-          "Shrunk edge",
-          56,
-          "+3.5 pp"
-        ]
-      ],
-      "label": "LEAN"
-    },
-    {
-      "id": 12,
-      "sport": "NBA",
-      "time": "8:30 PM ET",
-      "away": "Milwaukee Bucks",
-      "home": "Houston Rockets",
-      "market": "Moneyline",
-      "play": "HOU ML",
-      "odds": -920,
-      "marketProb": 86.7,
-      "modelProb": 89.7,
-      "edge": 3,
-      "confidence": 65,
-      "grade": "WATCH",
-      "line": [
-        -920,
-        -920,
-        -920,
-        -920,
-        -920,
-        -920
-      ],
-      "read": "injuries: Sengun Questionable",
-      "factors": [
-        [
-          "Raw model edge",
-          36,
-          "+3 pp"
-        ],
-        [
-          "Shrunk edge",
-          24,
-          "+1.5 pp"
-        ]
-      ],
-      "label": "WATCH"
-    },
-    {
-      "id": 13,
-      "sport": "NBA",
-      "time": "9:30 PM ET",
-      "away": "Los Angeles Lakers",
-      "home": "Minnesota Timberwolves",
-      "market": "Moneyline",
-      "play": "LAL ML",
-      "odds": 130,
-      "marketProb": 41.7,
-      "modelProb": 42.2,
-      "edge": 0.5,
-      "confidence": 53,
-      "grade": "WATCH",
-      "line": [
-        130,
-        130,
-        130,
-        130,
-        130,
-        130
-      ],
-      "read": "injuries: Luka Doncic Questionable",
-      "factors": [
-        [
-          "Raw model edge",
-          8,
-          "+0.5 pp"
-        ],
-        [
-          "Shrunk edge",
-          6,
-          "+0.3 pp"
-        ]
-      ],
-      "label": "WATCH"
     }
   ]
 }
