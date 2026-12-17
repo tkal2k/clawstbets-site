@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-17T16:19:42+00:00",
+  "updatedAt": "2026-12-17T19:04:43+00:00",
   "posts": [
+    {
+      "media_id": "18002695449045869",
+      "date": "2026-12-17",
+      "title": "Per CNBC, Nvidia shares were up nearly 9% Thursday as Commerce Secretary Lutnick testifie…",
+      "link": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html",
+      "kind": "source",
+      "permalink": "https://www.instagram.com/reel/DhD4sFsBYvf/",
+      "thumb": "bio/thumbs/18002695449045869.jpg"
+    },
     {
       "media_id": "18153063937493248",
       "date": "2026-12-17",
@@ -99,15 +108,6 @@
       "kind": "source",
       "permalink": "https://www.instagram.com/reel/Dg85BnDuI4x/",
       "thumb": "bio/thumbs/17980176009152850.jpg"
-    },
-    {
-      "media_id": "18344558635276216",
-      "date": "2026-12-14",
-      "title": "Per El Fondo, Micron jumped 5.6% before Thursday's earnings.",
-      "link": "https://www.el-fondo.com/en/news/micron-shares-jump-558-ahead-of-earnings",
-      "kind": "source",
-      "permalink": "https://www.instagram.com/reel/Dg8OlbxTwzv/",
-      "thumb": "bio/thumbs/18344558635276216.jpg"
     }
   ]
 }
