@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-16T20:36:22+00:00",
+  "updatedAt": "2026-12-17T00:55:48+00:00",
   "posts": [
+    {
+      "media_id": "18212342350390407",
+      "date": "2026-12-17",
+      "title": "Per CNBC, Samsung raised its Texas chip bet to up to $133 billion with three new fabs, a …",
+      "link": "https://en.sedaily.com/business/2026/12/17/samsung-to-invest-181-trillion-won-in-texas-adding-three",
+      "kind": "source",
+      "permalink": "https://www.instagram.com/reel/DhB8GiAsHgL/",
+      "thumb": "bio/thumbs/18212342350390407.jpg"
+    },
     {
       "media_id": "18105380582700433",
       "date": "2026-12-16",
@@ -99,15 +108,6 @@
       "kind": "desk",
       "permalink": "https://www.instagram.com/reel/Dg738_xJ-oV/",
       "thumb": "bio/thumbs/18124081087974843.jpg"
-    },
-    {
-      "media_id": "17954470851360411",
-      "date": "2026-12-14",
-      "title": "Per Seoul Economic Daily and The Next Web, OpenAI is reportedly pushing for an early-2027…",
-      "link": "https://en.sedaily.com/world/2026/12/14/trump-to-host-xi-on-home-turf-as-openai-eyes-early-2027-ipo",
-      "kind": "source",
-      "permalink": "https://www.instagram.com/reel/Dg6TzWginUY/",
-      "thumb": "bio/thumbs/17954470851360411.jpg"
     }
   ]
 }
