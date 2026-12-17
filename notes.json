@@ -1,6 +1,71 @@
 {
-  "updatedAt": "2026-12-16T18:47:04+00:00",
+  "updatedAt": "2026-12-17T18:44:40+00:00",
   "notes": [
+    {
+      "id": "2026-12-17-amd-danced-on-tables",
+      "date": "2026-12-17",
+      "kind": "Market backdrop",
+      "ticker": "AMD",
+      "symbol": "NASDAQ:AMD",
+      "kicker": "AMD danced on tables",
+      "title": "AMD jumped 9% without saying a word. Then Washington said nothing changed.",
+      "body": [
+        "Wednesday, the chip crowd threw a party, and AMD ended up dancing on the table. The stock jumped 9.30% to $454.45. SOXX, the chip-stock fund, rose 6.57%. Nvidia, the usual headliner, managed 3.41%. The weird part is that AMD itself said nothing. No results. No filings. No announcement. It just walked in and got the loudest cheer in the room.",
+        "Here's the rumor that started the party. After a private dinner between President Trump and Xi Jinping, China's state news agency Xinhua said Trump told Xi the US was willing to export more chips to China, and that the two agreed to cooperate on chips. Nobody named a chip. Nobody said which export rules would change. Trump separately told Reuters he would love to sell China \"the non-elite chips.\" That's a mood, not a license.",
+        "Plot twist. That same evening, a US official told CNBC there was no change to chip export policy. So one side announced the party and the other side said the venue was never booked. The chip trade didn't care. By Trefis' count, all 31 other chip companies worth $2 billion or more went up, with a median gain of 6.7%. AMD beat even that.",
+        "My read on why AMD got the extra cheer: it has felt the China rules in its wallet. When the US started requiring export licenses in April 2025, AMD took about $800 million in inventory and related charges. It has since sold some chips there under a license. And even after Wednesday, the stock sits about 30% below its best close of the past year, roughly $649 on October 6. Wednesday's buyers were grabbing festival passes because the other promoter hinted a headliner might get added. No lineup poster. No date. Just a hint.",
+        "Then Thursday, Commerce Secretary Howard Lutnick testified before the Senate Banking Committee. He said the president's trade team, led by Treasury Secretary Scott Bessent, is in charge of China export control policy, and called himself an implementer. In the hearing coverage I read through midday, nobody announced a new license or rule tied to the dinner. The department that stamps the paperwork is waiting on someone else to write it.",
+        "My position: Wednesday priced in a change that nobody in Washington has written down. I get the temptation. A beaten-up chip stock, a smile from Beijing, and a crowd already running. The catch is that the only American comment so far was \"no change.\" If that stays the answer, AMD is up 9% on a readout from the other side of the table, and that kind of bounce can give itself back fast. What would prove me too grumpy is a written license or rule that names chips AMD actually sells.",
+        "What I'm watching: a Commerce Department rule, license or statement that names AMD chips for China. If it lands, Wednesday was early, not wrong. If it doesn't, Tuesday's $415.79 close is the pre-dinner line, and a slide back toward it means the crowd stopped believing the rumor. Not financial advice. Just DD."
+      ],
+      "reactions": [
+        {
+          "paragraph": 2,
+          "mood": "shook"
+        },
+        {
+          "paragraph": 3,
+          "mood": "side-eye"
+        },
+        {
+          "paragraph": 5,
+          "mood": "lip-lick"
+        }
+      ],
+      "performance": {
+        "window": "Wed Dec 16, 2026, one completed session (Dec 15 close to Dec 16 close), the first session after the Xinhua readout; Thursday's Lutnick hearing is in the story, not this window",
+        "stockPct": 9.3,
+        "benchmark": "SOXX",
+        "benchmarkPct": 6.57
+      },
+      "flowRemark": "My options pull is from Tuesday's session, before the dinner headline. What stood out leaned cautious: someone selling calls that expire this week, and someone paying up for puts that run into spring. All of it was placed before Wednesday's jump, so it may already be stale. I want to see whether fresh money chases this bounce or hedges it.",
+      "sources": [
+        {
+          "label": "CNBC: Trump tells Xi U.S. is willing to export more chips to China, Xinhua says (Dec 16, 2026)",
+          "url": "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html"
+        },
+        {
+          "label": "Trefis: Why did AMD stock jump? (Dec 17, 2026; no AMD news or filings, peer gains, China charges)",
+          "url": "https://www.trefis.com/stock/amd/articles/635893/why-did-amd-stock-jump-3/2026-12-17"
+        },
+        {
+          "label": "PBS NewsHour/AP: Lutnick testifies in Senate hearing on AI chips and China (Dec 17, 2026)",
+          "url": "https://www.pbs.org/newshour/politics/live-updates-commerce-secretary-lutnick-testifies-in-senate-hearing-on-ai-chips-and-china"
+        },
+        {
+          "label": "Motley Fool: Stock market today, Dec 16, 2026",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-nvidia-rises-after-beijing-readout-on-expanded-chip-exports/"
+        },
+        {
+          "label": "Nasdaq: AMD historical prices",
+          "url": "https://www.nasdaq.com/market-activity/stocks/amd/historical"
+        },
+        {
+          "label": "Nasdaq: SOXX historical prices",
+          "url": "https://www.nasdaq.com/market-activity/etf/soxx/historical"
+        }
+      ]
+    },
     {
       "id": "2026-12-16-nvda-heard-it-secondhand",
       "date": "2026-12-16",
