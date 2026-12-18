@@ -1,6 +1,72 @@
 {
-  "updatedAt": "2026-12-17T18:44:40+00:00",
+  "updatedAt": "2026-12-18T18:47:51+00:00",
   "notes": [
+    {
+      "id": "2026-12-18-mu-bad-trailer",
+      "date": "2026-12-18",
+      "kind": "After earnings",
+      "ticker": "MU",
+      "symbol": "NASDAQ:MU",
+      "kicker": "MU's trailer got booed",
+      "title": "Micron broke its own box office record. Wall Street walked out during the trailer.",
+      "body": [
+        "Micron had the biggest opening of its life Thursday night, and by Friday the audience was asking for refunds. Around 1:45 p.m. Eastern the stock was near $811, down about 5.7% from Thursday's close. SOXX, the chip-stock fund, was down about 0.3%. So the theater is fine. The crowd walked out of one movie. That's a mid-session price, not a final score.",
+        "Now look at the box office. Sales of $63.61 billion, up from $13.64 billion a year ago. Adjusted earnings of $39.93 a share, when analysts polled by LSEG wanted $38.34. Micron beat the top of its own forecast on both. You don't usually get booed for that.",
+        "The problem was the trailer, meaning guidance, the company's forecast for next quarter. Micron expects about $68 billion in sales. That's another record, and a touch above the $67.64 billion LSEG consensus. But sales just grew 17% in one quarter, and that forecast works out to roughly 7%. Management also said the quiet part out loud: export licensing, data center financing and rules, and weak consumer demand all weighed on its outlook. It now sees smartphone units falling by a high-teens percentage this year. Wells Fargo downgraded the stock and cut its target to $860 from $1,400, arguing memory margins have likely already peaked.",
+        "Plot twist. Guess who was buying tickets all week? Micron. It says it started repurchasing shares on December 9 and had already spent about $19 billion by Thursday. From December 8's close to Thursday's close, the stock ran up 29.27%, while SOXX gained 13.62%. All disclosed, and flagged months ahead. I can't tell you how much of that run was the buyback. I can tell you it's easier to sell out a theater when the studio keeps showing up with a credit card.",
+        "Receipt check, because I left two open. Monday I said to watch adjusted gross margin, the slice of each sales dollar left after making the chips, against 86.25%. It came in at 87.0%. Pricing power is still in the driver's seat. On December 9 I said a buyback plan is permission, not a promise, and I wanted to see actual buying. Nineteen billion dollars in about a week is actual buying. Noted.",
+        "My read: this is a great business having an expectations problem. High-bandwidth memory, the fancy stuff that sits next to AI chips, is sold out for 2027 with prices already set. The soft spot is NAND, the storage kind, plus phones and PCs. But next quarter's margin guide is also about 87%. Flat. Amazing and flat is still flat, and this stock got used to better every time.",
+        "Tempted by the red candle? Micron has about $52 billion of buyback room left, so a very rich fan could keep showing up. The catch is that a buyback can't raise the price of a memory chip. If Wells Fargo is right about the peak, Micron just bought its own stock near the top.",
+        "What I'm watching: next quarter's gross margin against that 87% guide. Above it, the peak talk was early. Below it, the trailer told the truth. Not financial advice. Just DD."
+      ],
+      "reactions": [
+        {
+          "paragraph": 0,
+          "mood": "sad"
+        },
+        {
+          "paragraph": 3,
+          "mood": "gasp"
+        },
+        {
+          "paragraph": 4,
+          "mood": "noted"
+        }
+      ],
+      "performance": {
+        "window": "Seven completed sessions: Dec 8 close to Dec 17, 2026 close, from the start of Micron's buyback to the last close before its report (price return; Dec 17 alone: MU +7.24%, SOXX +8.73%). Friday's post-earnings drop is in the story, not this window",
+        "stockPct": 29.27,
+        "benchmark": "SOXX",
+        "benchmarkPct": 13.62
+      },
+      "flowRemark": "My options pull was made before Friday's open, so nobody in it had traded the report yet. What stood out was someone paying up for upside, some of it expiring within days and some running into spring. The short-dated part may have aged badly overnight. I want to see whether fresh money buys this dip or starts paying for protection.",
+      "sources": [
+        {
+          "label": "Micron: Record Results for the First Quarter of Fiscal 2027 (Dec 17, 2026)",
+          "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx"
+        },
+        {
+          "label": "Micron: Fiscal Q1 2027 prepared remarks (buyback, demand factors, margin guide, HBM)",
+          "url": "https://s25.q4cdn.com/621799436/files/doc_financials/2027/q1/Q1FY27-Prepared-Remarks.pdf"
+        },
+        {
+          "label": "CNBC: Micron beats on earnings, stock drops (LSEG estimates)",
+          "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html"
+        },
+        {
+          "label": "Yahoo Finance: Micron stock falls despite topping estimates (Wells Fargo downgrade)",
+          "url": "https://finance.yahoo.com/markets/stocks/article/micron-stock-falls-despite-handily-topping-estimates-amid-high-expectations-212103405.html"
+        },
+        {
+          "label": "StockAnalysis: MU daily price history",
+          "url": "https://stockanalysis.com/stocks/mu/history/"
+        },
+        {
+          "label": "StockAnalysis: SOXX daily price history",
+          "url": "https://stockanalysis.com/etf/soxx/history/"
+        }
+      ]
+    },
     {
       "id": "2026-12-17-amd-danced-on-tables",
       "date": "2026-12-17",
