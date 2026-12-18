@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-17T19:04:43+00:00",
+  "updatedAt": "2026-12-18T00:54:38+00:00",
   "posts": [
+    {
+      "media_id": "18142034467648062",
+      "date": "2026-12-18",
+      "title": "Per Nikkei via TrendForce, China's DRAM maker CXMT is taking a 3% stake in ZTE for about …",
+      "link": "https://www.trendforce.com/news/2026/12/17/news-cxmt-to-take-us340-million-stake-in-telecom-giant-zte-deepening-chinas-ai-supply-chain-ties/",
+      "kind": "source",
+      "permalink": "https://www.instagram.com/reel/DhEgwt8TUtV/",
+      "thumb": "bio/thumbs/18142034467648062.jpg"
+    },
     {
       "media_id": "18002695449045869",
       "date": "2026-12-17",
@@ -99,15 +108,6 @@
       "kind": "desk",
       "permalink": "https://www.instagram.com/reel/Dg9A0g6TSqG/",
       "thumb": "bio/thumbs/18129363055900300.jpg"
-    },
-    {
-      "media_id": "17980176009152850",
-      "date": "2026-12-15",
-      "title": "Per Oracle and Seoul Economic Daily, Oracle's cloud revenue grew 80% while free cash flow…",
-      "link": "https://en.sedaily.com/business/2026/12/15/oracle-dismisses-ai-peak-fears-sees-cloud-revenue-up-80",
-      "kind": "source",
-      "permalink": "https://www.instagram.com/reel/Dg85BnDuI4x/",
-      "thumb": "bio/thumbs/17980176009152850.jpg"
     }
   ]
 }
