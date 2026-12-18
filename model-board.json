@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T14:00:06.754Z",
+  "generatedAt": "2026-12-18T17:30:07.303Z",
   "source": "live",
   "dataRoot": "",
   "meta": {
@@ -10,10 +10,10 @@
       "summary": ""
     },
     "nba": {
-      "state": "1 bet",
-      "date": "2026-12-17",
-      "count": 3,
-      "summary": "1 bet: Denver -178 at a flat $50. Indiana and Philadelphia had small edges that the price did not pay for; Indiana and Dallas had not filed injury reports."
+      "state": "2 bets",
+      "date": "2026-12-18",
+      "count": 12,
+      "summary": "2 bet(s): GSW -105, CHA +145 at a flat $50."
     },
     "mlb": {
       "state": "no current slate — last slate 2026-10-31",
@@ -764,99 +764,25 @@
       "id": 1,
       "sport": "NBA",
       "time": "7:00 PM ET",
-      "away": "Portland Trail Blazers",
-      "home": "Indiana Pacers",
+      "away": "Oklahoma City Thunder",
+      "home": "Charlotte Hornets",
       "market": "Moneyline",
-      "play": "IND ML",
-      "odds": 109,
-      "marketProb": 45.9,
-      "modelProb": 47,
-      "edge": 1.1,
-      "confidence": 56,
-      "grade": "WATCH",
-      "line": [
-        109,
-        109,
-        109,
-        109,
-        109,
-        109
-      ],
-      "read": "injuries: Holiday Doubtful (official); Haliburton Doubtful per RotoWire, Indiana report not yet submitted; Indiana on a back-to-back (already in the fair line)",
-      "factors": [
-        [
-          "Raw model edge",
-          13.200000000000001,
-          "+1.1 pp"
-        ],
-        [
-          "Shrunk edge",
-          8,
-          "+0.5 pp"
-        ]
-      ],
-      "label": "WATCH"
-    },
-    {
-      "id": 2,
-      "sport": "NBA",
-      "time": "7:00 PM ET",
-      "away": "Dallas Mavericks",
-      "home": "Philadelphia 76ers",
-      "market": "Moneyline",
-      "play": "PHI ML",
-      "odds": -299,
-      "marketProb": 72,
-      "modelProb": 76.3,
-      "edge": 4.3,
-      "confidence": 72,
-      "grade": "WATCH",
-      "line": [
-        -299,
-        -299,
-        -299,
-        -299,
-        -299,
-        -299
-      ],
-      "read": "injuries: Brown and Wade Questionable (official); Irving Doubtful per RotoWire, Dallas report not yet submitted; Dallas on a back-to-back (already in the fair line)",
-      "factors": [
-        [
-          "Raw model edge",
-          51.599999999999994,
-          "+4.3 pp"
-        ],
-        [
-          "Shrunk edge",
-          33.6,
-          "+2.1 pp"
-        ]
-      ],
-      "label": "WATCH"
-    },
-    {
-      "id": 3,
-      "sport": "NBA",
-      "time": "9:00 PM ET",
-      "away": "Atlanta Hawks",
-      "home": "Denver Nuggets",
-      "market": "Moneyline",
-      "play": "DEN ML",
-      "odds": -178,
-      "marketProb": 61.5,
-      "modelProb": 68.5,
+      "play": "CHA ML",
+      "odds": 145,
+      "marketProb": 39.2,
+      "modelProb": 46.2,
       "edge": 7,
       "confidence": 85,
       "grade": "A",
       "line": [
-        -178,
-        -178,
-        -178,
-        -178,
-        -178,
-        -178
+        145,
+        145,
+        145,
+        145,
+        145,
+        145
       ],
-      "read": "injuries: Jalen Johnson and McCollum Out (official), already in the fair line; DraftKings moved from DEN -242 to -178 since open; fair_clipped: 7.4pp",
+      "read": "fair line from ratings + official 11:15 AM ET report read; returned-player credits withheld (not confirmed active); fair_clipped: 19.1",
       "factors": [
         [
           "Raw model edge",
@@ -870,6 +796,413 @@
         ]
       ],
       "label": "BET"
+    },
+    {
+      "id": 2,
+      "sport": "NBA",
+      "time": "7:00 PM ET",
+      "away": "New York Knicks",
+      "home": "Washington Wizards",
+      "market": "Moneyline",
+      "play": "WAS ML",
+      "odds": 204,
+      "marketProb": 31.6,
+      "modelProb": 37.5,
+      "edge": 5.9,
+      "confidence": 80,
+      "grade": "PASS",
+      "line": [
+        204,
+        204,
+        204,
+        204,
+        204,
+        204
+      ],
+      "read": "fair line from ratings + official 11:15 AM ET report read; returned-player credits withheld (not confirmed active)",
+      "factors": [
+        [
+          "Raw model edge",
+          70.80000000000001,
+          "+5.9 pp"
+        ],
+        [
+          "Shrunk edge",
+          48,
+          "+3 pp"
+        ]
+      ],
+      "label": "LEAN"
+    },
+    {
+      "id": 3,
+      "sport": "NBA",
+      "time": "7:00 PM ET",
+      "away": "Golden State Warriors",
+      "home": "Toronto Raptors",
+      "market": "Moneyline",
+      "play": "GSW ML",
+      "odds": -105,
+      "marketProb": 49.2,
+      "modelProb": 56.2,
+      "edge": 7,
+      "confidence": 85,
+      "grade": "A",
+      "line": [
+        -105,
+        -105,
+        -105,
+        -105,
+        -105,
+        -105
+      ],
+      "read": "fair line from ratings + official 11:15 AM ET report read; returned-player credits withheld (not confirmed active); fair_clipped: -13.6",
+      "factors": [
+        [
+          "Raw model edge",
+          84,
+          "+7 pp"
+        ],
+        [
+          "Shrunk edge",
+          56,
+          "+3.5 pp"
+        ]
+      ],
+      "label": "BET"
+    },
+    {
+      "id": 4,
+      "sport": "NBA",
+      "time": "7:30 PM ET",
+      "away": "Utah Jazz",
+      "home": "Boston Celtics",
+      "market": "Moneyline",
+      "play": "BOS ML",
+      "odds": -610,
+      "marketProb": 82.5,
+      "modelProb": 83.3,
+      "edge": 0.8,
+      "confidence": 54,
+      "grade": "WATCH",
+      "line": [
+        -610,
+        -610,
+        -610,
+        -610,
+        -610,
+        -610
+      ],
+      "read": "fair line from ratings + official 11:15 AM ET report read; returned-player credits withheld (not confirmed active)",
+      "factors": [
+        [
+          "Raw model edge",
+          9.600000000000001,
+          "+0.8 pp"
+        ],
+        [
+          "Shrunk edge",
+          6.4,
+          "+0.4 pp"
+        ]
+      ],
+      "label": "WATCH"
+    },
+    {
+      "id": 5,
+      "sport": "NBA",
+      "time": "7:30 PM ET",
+      "away": "Orlando Magic",
+      "home": "Brooklyn Nets",
+      "market": "Moneyline",
+      "play": "BKN ML",
+      "odds": 154,
+      "marketProb": 37.8,
+      "modelProb": 44.8,
+      "edge": 7,
+      "confidence": 85,
+      "grade": "PASS",
+      "line": [
+        154,
+        154,
+        154,
+        154,
+        154,
+        154
+      ],
+      "read": "fair line from ratings + official 11:15 AM ET report read; returned-player credits withheld (not confirmed active); fair_clipped: 18.0",
+      "factors": [
+        [
+          "Raw model edge",
+          84,
+          "+7 pp"
+        ],
+        [
+          "Shrunk edge",
+          56,
+          "+3.5 pp"
+        ]
+      ],
+      "label": "LEAN"
+    },
+    {
+      "id": 6,
+      "sport": "NBA",
+      "time": "7:30 PM ET",
+      "away": "Cleveland Cavaliers",
+      "home": "Detroit Pistons",
+      "market": "Moneyline",
+      "play": "DET ML",
+      "odds": -110,
+      "marketProb": 50.3,
+      "modelProb": 52,
+      "edge": 1.6,
+      "confidence": 58,
+      "grade": "WATCH",
+      "line": [
+        -110,
+        -110,
+        -110,
+        -110,
+        -110,
+        -110
+      ],
+      "read": "fair line from ratings + official 11:15 AM ET report read; returned-player credits withheld (not confirmed active)",
+      "factors": [
+        [
+          "Raw model edge",
+          19.200000000000003,
+          "+1.6 pp"
+        ],
+        [
+          "Shrunk edge",
+          12.8,
+          "+0.8 pp"
+        ]
+      ],
+      "label": "WATCH"
+    },
+    {
+      "id": 7,
+      "sport": "NBA",
+      "time": "8:00 PM ET",
+      "away": "LA Clippers",
+      "home": "Miami Heat",
+      "market": "Moneyline",
+      "play": "LAC ML",
+      "odds": 394,
+      "marketProb": 19.5,
+      "modelProb": 19.5,
+      "edge": 0,
+      "confidence": 50,
+      "grade": "WATCH",
+      "line": [
+        394,
+        394,
+        394,
+        394,
+        394,
+        394
+      ],
+      "read": "fair line from ratings + official 11:15 AM ET report read; returned-player credits withheld (not confirmed active)",
+      "factors": [
+        [
+          "Raw model edge",
+          8,
+          "+0 pp"
+        ],
+        [
+          "Shrunk edge",
+          6,
+          "+0 pp"
+        ]
+      ],
+      "label": "WATCH"
+    },
+    {
+      "id": 8,
+      "sport": "NBA",
+      "time": "8:00 PM ET",
+      "away": "Houston Rockets",
+      "home": "Memphis Grizzlies",
+      "market": "Moneyline",
+      "play": "MEM ML",
+      "odds": 163,
+      "marketProb": 36.5,
+      "modelProb": 40.8,
+      "edge": 4.3,
+      "confidence": 72,
+      "grade": "PASS",
+      "line": [
+        163,
+        163,
+        163,
+        163,
+        163,
+        163
+      ],
+      "read": "fair line from ratings + official 11:15 AM ET report read; returned-player credits withheld (not confirmed active)",
+      "factors": [
+        [
+          "Raw model edge",
+          51.599999999999994,
+          "+4.3 pp"
+        ],
+        [
+          "Shrunk edge",
+          33.6,
+          "+2.1 pp"
+        ]
+      ],
+      "label": "LEAN"
+    },
+    {
+      "id": 9,
+      "sport": "NBA",
+      "time": "8:00 PM ET",
+      "away": "Phoenix Suns",
+      "home": "Milwaukee Bucks",
+      "market": "Moneyline",
+      "play": "MIL ML",
+      "odds": 196,
+      "marketProb": 32.4,
+      "modelProb": 39.4,
+      "edge": 7,
+      "confidence": 85,
+      "grade": "PASS",
+      "line": [
+        196,
+        196,
+        196,
+        196,
+        196,
+        196
+      ],
+      "read": "fair line from ratings + official 11:15 AM ET report read; returned-player credits withheld (not confirmed active); fair_clipped: 7.7",
+      "factors": [
+        [
+          "Raw model edge",
+          84,
+          "+7 pp"
+        ],
+        [
+          "Shrunk edge",
+          56,
+          "+3.5 pp"
+        ]
+      ],
+      "label": "LEAN"
+    },
+    {
+      "id": 10,
+      "sport": "NBA",
+      "time": "8:00 PM ET",
+      "away": "Los Angeles Lakers",
+      "home": "Minnesota Timberwolves",
+      "market": "Moneyline",
+      "play": "LAL ML",
+      "odds": 119,
+      "marketProb": 43.8,
+      "modelProb": 48.7,
+      "edge": 4.9,
+      "confidence": 75,
+      "grade": "PASS",
+      "line": [
+        119,
+        119,
+        119,
+        119,
+        119,
+        119
+      ],
+      "read": "fair line from ratings + official 11:15 AM ET report read; returned-player credits withheld (not confirmed active)",
+      "factors": [
+        [
+          "Raw model edge",
+          58.800000000000004,
+          "+4.9 pp"
+        ],
+        [
+          "Shrunk edge",
+          40,
+          "+2.5 pp"
+        ]
+      ],
+      "label": "LEAN"
+    },
+    {
+      "id": 11,
+      "sport": "NBA",
+      "time": "8:00 PM ET",
+      "away": "Sacramento Kings",
+      "home": "New Orleans Pelicans",
+      "market": "Moneyline",
+      "play": "SAC ML",
+      "odds": 261,
+      "marketProb": 26.6,
+      "modelProb": 28.7,
+      "edge": 2.1,
+      "confidence": 61,
+      "grade": "WATCH",
+      "line": [
+        261,
+        261,
+        261,
+        261,
+        261,
+        261
+      ],
+      "read": "fair line from ratings + official 11:15 AM ET report read; returned-player credits withheld (not confirmed active)",
+      "factors": [
+        [
+          "Raw model edge",
+          25.200000000000003,
+          "+2.1 pp"
+        ],
+        [
+          "Shrunk edge",
+          16,
+          "+1 pp"
+        ]
+      ],
+      "label": "WATCH"
+    },
+    {
+      "id": 12,
+      "sport": "NBA",
+      "time": "8:00 PM ET",
+      "away": "Chicago Bulls",
+      "home": "San Antonio Spurs",
+      "market": "Moneyline",
+      "play": "SAS ML",
+      "odds": -597,
+      "marketProb": 82.3,
+      "modelProb": 84.4,
+      "edge": 2.1,
+      "confidence": 61,
+      "grade": "WATCH",
+      "line": [
+        -597,
+        -597,
+        -597,
+        -597,
+        -597,
+        -597
+      ],
+      "read": "fair line from ratings + official 11:15 AM ET report read; returned-player credits withheld (not confirmed active)",
+      "factors": [
+        [
+          "Raw model edge",
+          25.200000000000003,
+          "+2.1 pp"
+        ],
+        [
+          "Shrunk edge",
+          17.6,
+          "+1.1 pp"
+        ]
+      ],
+      "label": "WATCH"
     }
   ]
 }
