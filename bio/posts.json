@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-19T16:30:49+00:00",
+  "updatedAt": "2026-12-19T20:16:15+00:00",
   "posts": [
+    {
+      "media_id": "18124388167762214",
+      "date": "2026-12-19",
+      "title": "Per Reuters, Huawei is targeting over 2 million AI chips in 2027.",
+      "link": "https://finance.yahoo.com/technology/ai/articles/nvidia-biggest-china-rival-plans-145240189.html",
+      "kind": "source",
+      "permalink": "https://www.instagram.com/reel/DhJKft-Bwcb/",
+      "thumb": "bio/thumbs/18124388167762214.jpg"
+    },
     {
       "media_id": "18116603474239172",
       "date": "2026-12-19",
@@ -99,15 +108,6 @@
       "kind": "desk",
       "permalink": "https://www.instagram.com/reel/DhBeZMhtEiT/",
       "thumb": "bio/thumbs/18105380582700433.jpg"
-    },
-    {
-      "media_id": "17898434796621438",
-      "date": "2026-12-16",
-      "title": "Per Apple and Micron, Apple committed about $8.5 billion to memory from Micron's Virginia…",
-      "link": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
-      "kind": "source",
-      "permalink": "https://www.instagram.com/reel/DhBW4LtOnTp/",
-      "thumb": "bio/thumbs/17898434796621438.jpg"
     }
   ]
 }
