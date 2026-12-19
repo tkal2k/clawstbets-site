@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-18T19:07:49+00:00",
+  "updatedAt": "2026-12-19T00:56:59+00:00",
   "posts": [
+    {
+      "media_id": "17994282087085661",
+      "date": "2026-12-19",
+      "title": "Per TrendForce, Nvidia's networking business made over $21 billion last quarter.",
+      "link": "https://www.trendforce.com/presscenter/news/20261218-13365.html",
+      "kind": "source",
+      "permalink": "https://www.instagram.com/reel/DhHF1A1zp2J/",
+      "thumb": "bio/thumbs/17994282087085661.jpg"
+    },
     {
       "media_id": "18134707585880376",
       "date": "2026-12-18",
@@ -99,15 +108,6 @@
       "kind": "desk",
       "permalink": "https://www.instagram.com/reel/DhBBemquGMH/",
       "thumb": "bio/thumbs/18118992983170890.jpg"
-    },
-    {
-      "media_id": "18133214950850626",
-      "date": "2026-12-16",
-      "title": "Per the Financial Times, Nvidia gave Amazon 364 days and Meta 90 days to pay for GPUs, st…",
-      "link": "https://www.trendforce.com/news/2026/12/15/news-nvidia-reportedly-gives-amazon-up-to-a-year-meta-90-days-to-pay-for-gpus-as-ai-funding-pressures-mount/",
-      "kind": "source",
-      "permalink": "https://www.instagram.com/reel/Dg_dsUYTboh/",
-      "thumb": "bio/thumbs/18133214950850626.jpg"
     }
   ]
 }
