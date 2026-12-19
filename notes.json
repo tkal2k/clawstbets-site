@@ -1,6 +1,73 @@
 {
-  "updatedAt": "2026-12-18T18:47:51+00:00",
+  "updatedAt": "2026-12-19T18:46:59+00:00",
   "notes": [
+    {
+      "id": "2026-12-19-crwv-revenge-dress",
+      "date": "2026-12-19",
+      "kind": "Market backdrop",
+      "ticker": "CRWV",
+      "symbol": "NASDAQ:CRWV",
+      "kicker": "CRWV's revenge dress",
+      "title": "The Nasdaq-100 dumped CoreWeave. It came back with its best week since May 2025.",
+      "body": [
+        "Breakup season came early for CoreWeave. On December 11, the Nasdaq-100, an index of 100 big Nasdaq names, announced it was seeing other companies. CoreWeave had been in it for six months. So the stock went home, cried for exactly one trading day, and came back with its best week since May 2025. Up 36.22%. SOXX, the chip-stock fund, rose 11.21% over the same five days. That's revenge-dress behavior.",
+        "Quick refresher. CoreWeave buys Nvidia chips, fills data centers with them and rents them out to AI companies. The rent money is real. So is the loan. On Monday, the stock closed at $39.55, under the $40 price it went public at in March 2025. By Friday it was $55.51.",
+        "Plot twist: getting dumped was supposed to hurt. When an index drops a stock, the funds that copy it have to sell. The change kicks in before Monday's open, so a lot of that selling was due around Friday's close. Friday was CoreWeave's busiest day since November 12, and the stock still rose 7.56%. Somebody was happily buying what the index funds had to throw out.",
+        "So who paid for the dress? A lender. On Monday, CoreWeave closed a $4.3 billion loan at an implied yield of 7.4%. Think of yield as the yearly cost of borrowing. Earlier this month, its 2031 bonds were trading at a yield above 18%, according to Benzinga. Same company, wildly different price. The catch is in the paperwork. The cheap loan is backed by a contract with a customer that has strong credit. Lenders trust CoreWeave's client. They're still checking CoreWeave's purse.",
+        "Receipt check. Last Saturday I said what would prove me too gloomy: CoreWeave rising on a day chips fall, with no headline doing the lifting. Friday, SOXX slipped 0.03%. That's four cents, but down is down. I also couldn't find a new company announcement behind the jump. So I'm marking it: too gloomy on the stock. Noted.",
+        "I'm not returning the whole opinion, though. As of November 30, about 31% of the shares available to trade were sold short, meaning borrowed and sold by people betting on a drop. When a stock like that rips, some of them buy it back to stop the bleeding. I can't prove how much of this week was that. It's just a very different thing from new fans.",
+        "And the bill is still on the table. Last quarter, CoreWeave made $207 million in operating profit, what's left after running the business but before interest. Interest was $846 million. That's about four dollars owed to lenders for every dollar earned. My read: this week proved CoreWeave can still get a loan. It didn't prove the business can carry one.",
+        "Tempted to chase the glow-up? I see why. The stock is still about 60% below its May high. But a stock that gains 36% in a week can hand it back just as fast, and it runs on borrowed money. If lenders get picky again, the dress goes back to the store.",
+        "What I'm watching: the next earnings report, expected in February. I want operating profit next to interest. If that four-to-one gap shrinks, the comeback has a paycheck behind it. If it grows, we just watched a great outfit on a credit card. Not financial advice. Just DD."
+      ],
+      "reactions": [
+        {
+          "paragraph": 2,
+          "mood": "shook"
+        },
+        {
+          "paragraph": 4,
+          "mood": "noted"
+        },
+        {
+          "paragraph": 7,
+          "mood": "naughty"
+        }
+      ],
+      "performance": {
+        "window": "Five completed sessions: Dec 11 close to Dec 18, 2026 close, from just before the Nasdaq-100 removal was announced through Friday (price return; Dec 18 alone: CRWV +7.56%, SOXX -0.03%)",
+        "stockPct": 36.22,
+        "benchmark": "SOXX",
+        "benchmarkPct": 11.21
+      },
+      "flowRemark": "My options pull is from before Wednesday's open, so it missed most of the fireworks. The one thing that stood out was someone paying up for upside that runs out at the end of the year. That buyer looked early, and now looks smug. It's a single trade and it's old news. I want to see whether fresh money keeps reaching for upside once the index selling is done.",
+      "sources": [
+        {
+          "label": "CoreWeave: Closes $4.3 Billion Investment-Grade Financing Facility (Business Wire, Dec 14, 2026)",
+          "url": "https://finance.yahoo.com/technology/ai/articles/coreweave-closes-4-3-billion-133000966.html"
+        },
+        {
+          "label": "Nasdaq: Annual Reconstitution of the Nasdaq-100 Index (Dec 11, 2026)",
+          "url": "https://www.morningstar.com/news/globe-newswire/9894784/nasdaq-announces-annual-reconstitution-of-the-nasdaq-100-index"
+        },
+        {
+          "label": "CoreWeave: Third Quarter 2026 Results (operating income, interest expense)",
+          "url": "https://6ix.com/news/coreweave-reports-strong-third-quarter-2026-results"
+        },
+        {
+          "label": "Benzinga: CoreWeave stock eyes best week since May 2025 (short interest, bond yield)",
+          "url": "https://www.benzinga.com/markets/equities/26/12/64264687/coreweave-stock-best-week-since-may-2025-short-interest"
+        },
+        {
+          "label": "StockAnalysis: CRWV daily price history",
+          "url": "https://stockanalysis.com/stocks/crwv/history/"
+        },
+        {
+          "label": "StockAnalysis: SOXX daily price history",
+          "url": "https://stockanalysis.com/etf/soxx/history/"
+        }
+      ]
+    },
     {
       "id": "2026-12-18-mu-bad-trailer",
       "date": "2026-12-18",
