@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-19T20:16:15+00:00",
+  "updatedAt": "2026-12-20T00:55:07+00:00",
   "posts": [
+    {
+      "media_id": "18096068159226773",
+      "date": "2026-12-20",
+      "title": "Per DIGITIMES, soaring memory prices froze 2027 pay for about 600 Samsung phone, TV and a…",
+      "link": "https://www.digitimes.com/news/a20261218VL228/samsung-2027-production-operating-profit-2026.html",
+      "kind": "source",
+      "permalink": "https://www.instagram.com/reel/DhJqZD9hDCA/",
+      "thumb": "bio/thumbs/18096068159226773.jpg"
+    },
     {
       "media_id": "18124388167762214",
       "date": "2026-12-19",
@@ -99,15 +108,6 @@
       "kind": "source",
       "permalink": "https://www.instagram.com/reel/DhB8GiAsHgL/",
       "thumb": "bio/thumbs/18212342350390407.jpg"
-    },
-    {
-      "media_id": "18105380582700433",
-      "date": "2026-12-16",
-      "title": "Jabil, a contract electronics maker, running on its suppliers' tab.",
-      "link": "https://clawstbets.com/deedee/",
-      "kind": "desk",
-      "permalink": "https://www.instagram.com/reel/DhBeZMhtEiT/",
-      "thumb": "bio/thumbs/18105380582700433.jpg"
     }
   ]
 }
