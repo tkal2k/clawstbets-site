@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T14:00:07.052Z",
+  "generatedAt": "2026-12-20T17:30:03.433Z",
   "source": "live",
   "dataRoot": "",
   "meta": {
@@ -11,9 +11,9 @@
     },
     "nba": {
       "state": "2 bets",
-      "date": "2026-12-19",
-      "count": 4,
-      "summary": "2 BETs (cap 2): LAL +169, ATL -184; other BET-label sides demoted to LEAN by the cap. Official report not yet filed by CHA, ORL, CHI, LAL at 11:15 AM ET."
+      "date": "2026-12-20",
+      "count": 10,
+      "summary": "2 BETs (cap 2): LAC +168, ATL -106; 4 more BET-label sides (HOU, MEM, BOS, NOP) held to LEAN by the cap. Atlanta's official report is not filed at 11:15 AM ET."
     },
     "mlb": {
       "state": "no current slate — last slate 2026-10-31",
@@ -763,63 +763,211 @@
     {
       "id": 1,
       "sport": "NBA",
-      "time": "6:00 PM ET",
-      "away": "Portland Trail Blazers",
-      "home": "Charlotte Hornets",
+      "time": "3:00 PM ET",
+      "away": "Washington Wizards",
+      "home": "Brooklyn Nets",
       "market": "Moneyline",
-      "play": "POR ML",
-      "odds": -179,
-      "marketProb": 61.6,
-      "modelProb": 57.4,
-      "edge": -4.2,
-      "confidence": 40,
-      "grade": "PASS",
+      "play": "WAS ML",
+      "odds": 125,
+      "marketProb": 42.7,
+      "modelProb": 45.1,
+      "edge": 2.4,
+      "confidence": 62,
+      "grade": "WATCH",
       "line": [
-        -179,
-        -179,
-        -179,
-        -179,
-        -179,
-        -179
+        125,
+        125,
+        125,
+        125,
+        125,
+        125
       ],
-      "read": "Fair line POR 57.4% vs market 61.6%; CHA on a back-to-back but POR missing Lillard/Holiday(Q)/Krejci; Coby White return credit withheld (CHA report not yet filed). No clip.",
+      "read": "Fair line WAS 45.1% vs market 42.7%.",
       "factors": [
         [
           "Raw model edge",
-          50.400000000000006,
-          "-4.2 pp"
+          28.799999999999997,
+          "+2.4 pp"
         ],
         [
           "Shrunk edge",
-          33.6,
-          "-2.1 pp"
+          19.2,
+          "+1.2 pp"
+        ]
+      ],
+      "label": "WATCH"
+    },
+    {
+      "id": 2,
+      "sport": "NBA",
+      "time": "3:30 PM ET",
+      "away": "Houston Rockets",
+      "home": "Toronto Raptors",
+      "market": "Moneyline",
+      "play": "HOU ML",
+      "odds": -303,
+      "marketProb": 72.2,
+      "modelProb": 79.2,
+      "edge": 7,
+      "confidence": 85,
+      "grade": "PASS",
+      "line": [
+        -303,
+        -303,
+        -303,
+        -303,
+        -303,
+        -303
+      ],
+      "read": "Fair line HOU 84.5% vs market 72.2%. fair_clipped: 12.3pp unclipped (home side), clipped to 7pp of market.",
+      "factors": [
+        [
+          "Raw model edge",
+          84,
+          "+7 pp"
+        ],
+        [
+          "Shrunk edge",
+          56,
+          "+3.5 pp"
         ]
       ],
       "label": "LEAN"
     },
     {
-      "id": 2,
+      "id": 3,
+      "sport": "NBA",
+      "time": "4:00 PM ET",
+      "away": "Phoenix Suns",
+      "home": "Memphis Grizzlies",
+      "market": "Moneyline",
+      "play": "MEM ML",
+      "odds": -191,
+      "marketProb": 63.1,
+      "modelProb": 70.1,
+      "edge": 7,
+      "confidence": 85,
+      "grade": "PASS",
+      "line": [
+        -191,
+        -191,
+        -191,
+        -191,
+        -191,
+        -191
+      ],
+      "read": "Fair line PHX 27.1% vs market 37.0%. fair_clipped: 9.8pp unclipped (home side), clipped to 7pp of market.",
+      "factors": [
+        [
+          "Raw model edge",
+          84,
+          "+7 pp"
+        ],
+        [
+          "Shrunk edge",
+          56,
+          "+3.5 pp"
+        ]
+      ],
+      "label": "LEAN"
+    },
+    {
+      "id": 4,
+      "sport": "NBA",
+      "time": "6:00 PM ET",
+      "away": "Utah Jazz",
+      "home": "Cleveland Cavaliers",
+      "market": "Moneyline",
+      "play": "UTA ML",
+      "odds": 233,
+      "marketProb": 28.8,
+      "modelProb": 29,
+      "edge": 0.2,
+      "confidence": 51,
+      "grade": "WATCH",
+      "line": [
+        233,
+        233,
+        233,
+        233,
+        233,
+        233
+      ],
+      "read": "Fair line UTA 29.0% vs market 28.8%.",
+      "factors": [
+        [
+          "Raw model edge",
+          8,
+          "+0.2 pp"
+        ],
+        [
+          "Shrunk edge",
+          6,
+          "+0.1 pp"
+        ]
+      ],
+      "label": "WATCH"
+    },
+    {
+      "id": 5,
+      "sport": "NBA",
+      "time": "6:00 PM ET",
+      "away": "Sacramento Kings",
+      "home": "Miami Heat",
+      "market": "Moneyline",
+      "play": "MIA ML",
+      "odds": -660,
+      "marketProb": 83.4,
+      "modelProb": 87,
+      "edge": 3.6,
+      "confidence": 68,
+      "grade": "WATCH",
+      "line": [
+        -660,
+        -660,
+        -660,
+        -660,
+        -660,
+        -660
+      ],
+      "read": "Fair line SAC 13.0% vs market 16.6%.",
+      "factors": [
+        [
+          "Raw model edge",
+          43.2,
+          "+3.6 pp"
+        ],
+        [
+          "Shrunk edge",
+          28.8,
+          "+1.8 pp"
+        ]
+      ],
+      "label": "WATCH"
+    },
+    {
+      "id": 6,
       "sport": "NBA",
       "time": "7:00 PM ET",
-      "away": "Orlando Magic",
+      "away": "Oklahoma City Thunder",
       "home": "Atlanta Hawks",
       "market": "Moneyline",
       "play": "ATL ML",
-      "odds": -184,
-      "marketProb": 62.2,
-      "modelProb": 69.2,
+      "odds": -106,
+      "marketProb": 49.3,
+      "modelProb": 56.3,
       "edge": 7,
       "confidence": 85,
       "grade": "A",
       "line": [
-        -184,
-        -184,
-        -184,
-        -184,
-        -184,
-        -184
+        -106,
+        -106,
+        -106,
+        -106,
+        -106,
+        -106
       ],
-      "read": "Fair line wants ORL 27.7% vs market 37.8%; clipped to the 7pp cap (fair_clipped: 10.1pp). ORL without Banchero and Wagner and on a back-to-back; ATL without Jalen Johnson. ORL report not yet filed.",
+      "read": "Fair line OKC 30.9% vs market 50.7%. fair_clipped: 19.8pp unclipped (home side), clipped to 7pp of market. Atlanta official report NOT YET SUBMITTED; OKC has six listed out.",
       "factors": [
         [
           "Raw model edge",
@@ -835,65 +983,139 @@
       "label": "BET"
     },
     {
-      "id": 3,
+      "id": 7,
       "sport": "NBA",
-      "time": "8:00 PM ET",
-      "away": "Chicago Bulls",
-      "home": "Dallas Mavericks",
+      "time": "7:00 PM ET",
+      "away": "San Antonio Spurs",
+      "home": "New Orleans Pelicans",
       "market": "Moneyline",
-      "play": "CHI ML",
-      "odds": 190,
-      "marketProb": 33.1,
-      "modelProb": 37.5,
-      "edge": 4.4,
-      "confidence": 72,
+      "play": "NOP ML",
+      "odds": 329,
+      "marketProb": 22.4,
+      "modelProb": 27.2,
+      "edge": 4.8,
+      "confidence": 74,
       "grade": "PASS",
       "line": [
-        190,
-        190,
-        190,
-        190,
-        190,
-        190
+        329,
+        329,
+        329,
+        329,
+        329,
+        329
       ],
-      "read": "Fair line CHI 37.5% vs market 33.1%; Claxton return credit withheld (CHI report not yet filed, DAL missing Irving/Lively/Washington). No clip.",
+      "read": "Fair line SAS 72.8% vs market 77.6%.",
       "factors": [
         [
           "Raw model edge",
-          52.800000000000004,
-          "+4.4 pp"
+          57.599999999999994,
+          "+4.8 pp"
         ],
         [
           "Shrunk edge",
-          35.2,
-          "+2.2 pp"
+          38.4,
+          "+2.4 pp"
         ]
       ],
       "label": "LEAN"
     },
     {
-      "id": 4,
+      "id": 8,
       "sport": "NBA",
-      "time": "9:00 PM ET",
-      "away": "Los Angeles Lakers",
-      "home": "Denver Nuggets",
+      "time": "8:00 PM ET",
+      "away": "Detroit Pistons",
+      "home": "Boston Celtics",
       "market": "Moneyline",
-      "play": "LAL ML",
-      "odds": 169,
-      "marketProb": 35.7,
-      "modelProb": 42.7,
+      "play": "BOS ML",
+      "odds": -310,
+      "marketProb": 72.6,
+      "modelProb": 79.6,
+      "edge": 7,
+      "confidence": 85,
+      "grade": "PASS",
+      "line": [
+        -310,
+        -310,
+        -310,
+        -310,
+        -310,
+        -310
+      ],
+      "read": "Fair line DET 16.8% vs market 27.4%. fair_clipped: 10.6pp unclipped (home side), clipped to 7pp of market.",
+      "factors": [
+        [
+          "Raw model edge",
+          84,
+          "+7 pp"
+        ],
+        [
+          "Shrunk edge",
+          56,
+          "+3.5 pp"
+        ]
+      ],
+      "label": "LEAN"
+    },
+    {
+      "id": 9,
+      "sport": "NBA",
+      "time": "8:00 PM ET",
+      "away": "Golden State Warriors",
+      "home": "Milwaukee Bucks",
+      "market": "Moneyline",
+      "play": "GSW ML",
+      "odds": -188,
+      "marketProb": 62.6,
+      "modelProb": 64.1,
+      "edge": 1.4,
+      "confidence": 57,
+      "grade": "WATCH",
+      "line": [
+        -188,
+        -188,
+        -188,
+        -188,
+        -188,
+        -188
+      ],
+      "read": "Fair line GSW 64.0% vs market 62.6%.",
+      "factors": [
+        [
+          "Raw model edge",
+          16.799999999999997,
+          "+1.4 pp"
+        ],
+        [
+          "Shrunk edge",
+          11.2,
+          "+0.7 pp"
+        ]
+      ],
+      "label": "WATCH"
+    },
+    {
+      "id": 10,
+      "sport": "NBA",
+      "time": "10:00 PM ET",
+      "away": "Indiana Pacers",
+      "home": "LA Clippers",
+      "market": "Moneyline",
+      "play": "LAC ML",
+      "odds": 168,
+      "marketProb": 35.8,
+      "modelProb": 42.8,
       "edge": 7,
       "confidence": 85,
       "grade": "A",
       "line": [
-        169,
-        169,
-        169,
-        169,
-        169,
-        169
+        168,
+        168,
+        168,
+        168,
+        168,
+        168
       ],
-      "read": "Fair line wants LAL 45.4% vs market 35.7%; clipped to the 7pp cap (fair_clipped: 9.7pp). Sexton return credit withheld; DEN has Dunn/Hachimura/Jones Jr. Questionable (trade pending). LAL report not yet filed; LAL on a back-to-back.",
+      "read": "Fair line IND 45.9% vs market 64.2%. fair_clipped: 18.3pp unclipped (home side), clipped to 7pp of market.",
       "factors": [
         [
           "Raw model edge",
