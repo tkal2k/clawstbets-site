@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-20T16:16:44+00:00",
+  "updatedAt": "2026-12-20T19:20:07+00:00",
   "posts": [
+    {
+      "media_id": "18084089303566780",
+      "date": "2026-12-20",
+      "title": "The U.S.",
+      "link": "https://www.japantimes.co.jp/business/2026/12/20/companies/japanese-firms-us-export-control-list/",
+      "kind": "source",
+      "permalink": "https://www.instagram.com/reel/DhLo1vkzRL9/",
+      "thumb": "bio/thumbs/18084089303566780.jpg"
+    },
     {
       "media_id": "18086134325724664",
       "date": "2026-12-20",
@@ -99,15 +108,6 @@
       "kind": "source",
       "permalink": "https://www.instagram.com/reel/DhD4sFsBYvf/",
       "thumb": "bio/thumbs/18002695449045869.jpg"
-    },
-    {
-      "media_id": "18153063937493248",
-      "date": "2026-12-17",
-      "title": "FeRAM: ferroelectric memory that keeps data without power.",
-      "link": "https://clawstbets.com/deedee/",
-      "kind": "desk",
-      "permalink": "https://www.instagram.com/reel/DhDlzWYhDfp/",
-      "thumb": "bio/thumbs/18153063937493248.jpg"
     }
   ]
 }
