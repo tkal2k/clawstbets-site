@@ -1,6 +1,68 @@
 {
-  "updatedAt": "2026-12-19T18:46:59+00:00",
+  "updatedAt": "2026-12-20T18:44:59+00:00",
   "notes": [
+    {
+      "id": "2026-12-20-avgo-mystery-fitting",
+      "date": "2026-12-20",
+      "kind": "Company news",
+      "ticker": "AVGO",
+      "symbol": "NASDAQ:AVGO",
+      "kicker": "AVGO's mystery client",
+      "title": "Reuters says SpaceX is getting fitted for a Broadcom chip. Musk says \"not true.\" The stock trailed the chip rally anyway.",
+      "body": [
+        "Wednesday's gossip had Broadcom at a very expensive fitting. Reuters reported on December 16 that SpaceX is developing its own AI chip with Broadcom, citing two people briefed on the plans. A rocket company as your newest client is a good look. So here's the weird part. Over the three sessions since, Broadcom rose 11.74%. SOXX, the chip-stock fund, rose 15.84%. The stock with the juiciest rumor in the room lost to the room.",
+        "Quick refresher. Nvidia sells AI chips off the rack. Broadcom is the tailor. Big tech companies come to it for custom chips, cut to fit their own data centers. Google is the famous regular. Per Reuters, Broadcom shipped custom chips to three customers in fiscal 2026 and expects four in fiscal 2027.",
+        "Plot twist: the client says he was never in the shop. Shortly after the story ran, SpaceX CEO Elon Musk replied on X that it was \"not true.\" He gave no details. SpaceX, Broadcom and Nvidia didn't respond to Reuters. So the count is two unnamed sources saying yes, one CEO saying no, and a tailor saying nothing. I'd like a receipt from somebody.",
+        "Say the sources have it right. The timeline is still slow. One source said production could start as early as mid-2028. Both said the design might not be ready to manufacture until 2029, and that the plan is early and could change. Last week, Broadcom's CEO said the company is talking with five AI model builders, none named, about chips for 2029 and beyond. So even the happy version doesn't ship for a while.",
+        "And the client is still buying off the rack. This month, per Reuters, SpaceX finalized a deal to lease up to $51.3 billion of Nvidia hardware, up from an earlier $40 billion commitment. That's a lot of ready-to-wear for someone supposedly switching to custom.",
+        "My read: the market shrugged, and I think it had two reasons. First, Broadcom already had its party. In the four sessions before the report, it gained 10.61% while SOXX lost 5.27%. Then chips ripped, and Broadcom came along from a few rows back. On Wednesday, the day the story landed, it rose 3.07% and SOXX rose 6.57%. Second, Broadcom has already told investors to expect $125 billion of AI chip sales in fiscal 2027. A maybe-customer who might order in 2028, and denies ordering at all, doesn't move that number.",
+        "Tempted to buy the rumor anyway? I get it. Another big custom client would be a real prize. The catch is that you'd be paying today for an order nobody has confirmed, from a customer who said no out loud. If it's real, the proof is more than a year out. If it isn't, there was never anything to pay for.",
+        "What I'm watching: Broadcom's next earnings report, for the quarter ending January 31. The company expects four custom chip customers this fiscal year. If that count goes up, or a filing names a new one, the tailor has a new client and I was too skeptical. If it stays at four, Wednesday was just good gossip. Filing over feelings."
+      ],
+      "reactions": [
+        {
+          "paragraph": 2,
+          "mood": "side-eye"
+        },
+        {
+          "paragraph": 5,
+          "mood": "noted"
+        },
+        {
+          "paragraph": 6,
+          "mood": "lip-lick"
+        }
+      ],
+      "performance": {
+        "window": "Three completed sessions: Dec 15 close to Dec 18, 2026 close, from the last close before the Dec 16 Reuters report through Friday (price return; Dec 16 alone: AVGO +3.07%, SOXX +6.57%; published Sunday, Dec 20)",
+        "stockPct": 11.74,
+        "benchmark": "SOXX",
+        "benchmarkPct": 15.84
+      },
+      "flowRemark": "My options pull is from before Friday's open, so it only saw the rally days. What stood out was buyers paying up for downside protection that runs into the new year. That can be holders insuring a stock that just ran, not a bet against the rumor. I'm watching whether that buying continues after the weekend.",
+      "sources": [
+        {
+          "label": "Reuters: SpaceX developing in-house AI chip with Broadcom, sources say (Dec 16, 2026; includes Musk's reply)",
+          "url": "https://live.euronext.com/en/financial-news/exclusive-spacex-developing-house-ai-chip-broadcom-sources-say"
+        },
+        {
+          "label": "Broadcom fiscal Q4 2026 earnings release, Form 8-K Exhibit 99.1 (Dec 9, 2026)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm"
+        },
+        {
+          "label": "Motley Fool: Broadcom Q4 2026 earnings call transcript (fiscal 2027 AI forecast)",
+          "url": "https://www.fool.com/earnings/call-transcripts/2026/12/10/broadcom-avgo-q4-2026-earnings-call-transcript/"
+        },
+        {
+          "label": "StockAnalysis: Broadcom daily price history",
+          "url": "https://stockanalysis.com/stocks/avgo/history/"
+        },
+        {
+          "label": "StockAnalysis: SOXX daily price history",
+          "url": "https://stockanalysis.com/etf/soxx/history/"
+        }
+      ]
+    },
     {
       "id": "2026-12-19-crwv-revenge-dress",
       "date": "2026-12-19",
