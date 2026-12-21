@@ -1,6 +1,72 @@
 {
-  "updatedAt": "2026-12-20T18:44:59+00:00",
+  "updatedAt": "2026-12-21T18:48:29+00:00",
   "notes": [
+    {
+      "id": "2026-12-21-amat-no-contact-pact",
+      "date": "2026-12-21",
+      "kind": "Market backdrop",
+      "ticker": "AMAT",
+      "symbol": "NASDAQ:AMAT",
+      "kicker": "AMAT's no-contact pact",
+      "title": "Washington wrote a bill to protect Applied Materials from cheating rivals. The stock took it personally.",
+      "body": [
+        "Applied Materials walked into Monday to find Washington had drafted a no-contact order for the whole friend group. The ex is China. Around 1:45 p.m. Eastern, Applied was down 4.65%, near $313. SOXX, the chip-stock fund, was down 1.98%. The strange part is that this bill was pitched as a favor to companies like Applied.",
+        "Quick intro. Applied makes the machines that make chips. The U.S. already limits what it can sell to China. Its foreign rivals play by their own governments' rules. Applied complained about that in this month's annual report, in very polite lawyer. It said U.S. export rules have had a \"disparate impact on companies in different jurisdictions.\" Translation: we stopped texting him, and our friends are still going to dinner.",
+        "Enter the Senate. Early Sunday it passed a chip export package without a single objection. One section goes after chipmaking tools. It gives allied countries 150 days to match U.S. limits. If they don't, Washington applies its own rules to their machines. When senators introduced the original version in April, the sales pitch was a level playing field for American companies.",
+        "Plot twist: the pact covers Applied too. The Senate text orders new countrywide controls on American-made tools the government lists as chokepoints, meaning gear China can't build well enough itself. Selling those into China would need a license, and the default answer is no. Servicing them there would need a license too. Some plants owned by non-Chinese companies are carved out. The text names certain deposition and etch tools, which add and remove the thin layers on a chip. That's Applied's neighborhood.",
+        "And the ex still pays for a lot of dinners. China was 27% of Applied's sales last fiscal year, or $9.33 billion. That share fell from 30% the year before, but the dollars went up 9%. That's not no contact. That's \"we're just being friendly.\"",
+        "My read: the fair-fight part helps Applied later, maybe. The lost-sales part is easier to picture now. ASML, the Dutch toolmaker this bill leans on hardest, was down only 2.7% at the same hour. If investors were buying the level-playing-field story, I'd expect that the other way around. One caveat: nobody knows how much of that $9.33 billion is at risk. The list of tools doesn't exist yet, and some of them are restricted already.",
+        "Also, Applied was already lagging. Last week it rose 5.93% while SOXX rose 11.21%. So the dip looks tempting, and I see you looking. The catch is you'd be betting on a list that Washington hasn't written. If the list comes out broad, cheap gets cheaper.",
+        "What I'm watching: the House vote, set for around 4 p.m. Eastern today. It needs two-thirds. If it fails, this pact goes back in the drafts. If it passes, it heads to the president, and the date that matters is 90 days after signing, when the tool list is due. If that list barely touches what Applied sells, Monday was an overreaction and I'll say so. Filing over feelings."
+      ],
+      "reactions": [
+        {
+          "paragraph": 1,
+          "mood": "laugh"
+        },
+        {
+          "paragraph": 3,
+          "mood": "gasp"
+        },
+        {
+          "paragraph": 6,
+          "mood": "naughty"
+        }
+      ],
+      "performance": {
+        "window": "Five completed sessions: Dec 11 close to Dec 18, 2026 close, the last full week before the Senate vote (price return; Monday, Dec 21 was still trading at publication)",
+        "stockPct": 5.93,
+        "benchmark": "SOXX",
+        "benchmarkPct": 11.21
+      },
+      "flowRemark": "My options pull has nothing on Applied, and it was gathered before Monday's open, so it missed the slide anyway. There's no positioning here to brag about or panic over. I'm watching whether traders start paying up for downside protection once the House votes, or whether they treat this as one bad Monday.",
+      "sources": [
+        {
+          "label": "U.S. Senate: S. 6088, Export Controls Modernization Act, text as passed (Section 3, chipmaking equipment)",
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088es/html/BILLS-119s6088es.htm"
+        },
+        {
+          "label": "Senate Foreign Relations Committee: MATCH Act introduction (Apr 8, 2026)",
+          "url": "https://www.foreign.senate.gov/press/rep/release/risch-ricketts-kim-introduce-match-act-level-the-global-playing-field-for-us-tech"
+        },
+        {
+          "label": "Reuters via The Korea Times: House to vote on chip export-control legislation (Dec 21, 2026)",
+          "url": "https://www.koreatimes.co.kr/world/20261222/us-house-to-vote-on-sweeping-chips-export-control-legislation"
+        },
+        {
+          "label": "Applied Materials fiscal 2026 annual report, Form 10-K (China revenue, export-rule risk)",
+          "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026078645/amat-20261025.htm"
+        },
+        {
+          "label": "StockAnalysis: Applied Materials daily price history",
+          "url": "https://stockanalysis.com/stocks/amat/history/"
+        },
+        {
+          "label": "StockAnalysis: SOXX daily price history",
+          "url": "https://stockanalysis.com/etf/soxx/history/"
+        }
+      ]
+    },
     {
       "id": "2026-12-20-avgo-mystery-fitting",
       "date": "2026-12-20",
