@@ -1,6 +1,73 @@
 {
-  "updatedAt": "2026-12-21T18:48:29+00:00",
+  "updatedAt": "2026-12-22T18:44:19+00:00",
   "notes": [
+    {
+      "id": "2026-12-22-nvda-grade-in-the-window",
+      "date": "2026-12-22",
+      "kind": "Company news",
+      "ticker": "NVDA",
+      "symbol": "NASDAQ:NVDA",
+      "kicker": "NVDA's grade got docked",
+      "title": "S&P docked Nvidia's grade for a messy kitchen. It still loved the food.",
+      "body": [
+        "You know the health grade taped in a restaurant window? Nvidia's just got swapped in the middle of the lunch rush. S&P Global Ratings cut its credit grade one notch on Tuesday, to AA- from AA. Around 1:40 p.m. Eastern the stock was down about 4.2%, near $135. Now the weird part. SOXX, the chip-stock fund, was down about 4.9%. The place with the new sticker was having a better day than the block.",
+        "Quick translation. A credit grade isn't a review of the stock. It's a guess at how likely you are to pay back your lenders. AA- is still the fourth-highest grade S&P gives. Nobody is boarding up the windows. But the outlook is negative, which means the inspector left the clipboard on the counter.",
+        "Here's the serious part, plainly. S&P pointed to weak internal controls, gaps in executive oversight and possible export-rule violations. Nvidia is still reviewing some shipments to Taiwan, and federal and state authorities are investigating. Those investigations haven't established any violations. Nvidia says the control problems didn't cause errors in its financial statements.",
+        "And the food? S&P says Nvidia's \"business and financial fundamentals remain strong.\" In late October it had $53.5 billion in cash and marketable debt securities, against $32.4 billion in long-term debt. It can cover its own check.",
+        "Plot twist: read what could get the grade cut again. Proof of broken export rules is on the list, obviously. So is debt climbing too high because Nvidia spent too much on shareholders or on propping up its customers and partners. That second one is the line I'd circle. Nvidia has promised to cover up to $118 billion if certain partners can't pay their bills. About $105 billion of that is for one Ohio data-center campus being built for OpenAI.",
+        "Be fair to that number. It's a ceiling, not a bill. Nvidia hasn't paid a dollar on those guarantees so far, and the Ohio ones only kick in as each lease starts. Still, that's a restaurant putting its card down for the whole party, and some of the party hasn't sat down yet.",
+        "My read: the downgrade was the gossip, not the main event. Nvidia was already down more than 4% before noon. Congress had just sent tougher chip-export limits to the president, and the whole sector got hit. What the downgrade changes is who's keeping score. Nvidia's good name helps its customers get their buildings financed. If that name gets more expensive to lend out, the problem lands on the customers first.",
+        "Tempted because it's falling less than its friends? I noticed too. On Dec. 11 I said beating SOXX on a quiet day would mean trust was coming back. It beat SOXX on Monday, and it's ahead so far today. These are not quiet days, so I'm not stamping that receipt yet. The catch is simple: one bad finding on those shipments and the clipboard comes back out.",
+        "What I'm watching: that $118 billion in Nvidia's next quarterly numbers. If it shrinks or holds while cash stays above debt, S&P was grading old paperwork, and I worried too much. If it grows, Nvidia is picking up more tabs with a lower grade in the window. Filing over feelings."
+      ],
+      "reactions": [
+        {
+          "paragraph": 0,
+          "mood": "shook"
+        },
+        {
+          "paragraph": 5,
+          "mood": "side-eye"
+        },
+        {
+          "paragraph": 7,
+          "mood": "lip-lick"
+        }
+      ],
+      "performance": {
+        "window": "One completed session: Dec 18 close to Dec 21, 2026 close, the day before the downgrade (price return; Tuesday, Dec 22 was still trading at publication)",
+        "stockPct": 0.16,
+        "benchmark": "SOXX",
+        "benchmarkPct": -0.82
+      },
+      "flowRemark": "My options pull is from before Tuesday's open, so it missed the downgrade. What stood out was someone paying up for quick downside protection that runs out around year-end. That's a bet on a bad week, not a bad decade. I'm watching whether anyone starts buying the longer kind now that the outlook is negative.",
+      "sources": [
+        {
+          "label": "Nvidia Form 10-Q for the quarter ended Oct 25, 2026 (guarantees, cash, debt, internal controls)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
+        },
+        {
+          "label": "CNBC: S&P cuts Nvidia's credit rating (Dec 22, 2026)",
+          "url": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html"
+        },
+        {
+          "label": "StockAnalysis: what S&P said and what could trigger another cut (Dec 22, 2026)",
+          "url": "https://stockanalysis.com/news/nvidia-credit-rating-cut-sp-aa-minus/"
+        },
+        {
+          "label": "CNBC: chip stocks fall after the House export-control vote (Dec 22, 2026)",
+          "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html"
+        },
+        {
+          "label": "StockAnalysis: Nvidia daily price history",
+          "url": "https://stockanalysis.com/stocks/nvda/history/"
+        },
+        {
+          "label": "StockAnalysis: SOXX daily price history",
+          "url": "https://stockanalysis.com/etf/soxx/history/"
+        }
+      ]
+    },
     {
       "id": "2026-12-21-amat-no-contact-pact",
       "date": "2026-12-21",
