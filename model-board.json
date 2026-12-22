@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-22T00:53:55.493Z",
+  "generatedAt": "2026-12-22T14:00:07.989Z",
   "source": "live",
   "dataRoot": "",
   "meta": {
     "nfl": {
-      "state": "PASS — REGULAR SEASON — Week 15. Week 14 is complete and graded; all 15 finals are in the lake.",
-      "date": "2026_wk15",
+      "state": "PASS — REGULAR SEASON — Week 16. Week 15 is complete and graded; all 16 finals are in the lake.",
+      "date": "2026_wk16",
       "count": 0,
       "summary": ""
     },
@@ -42,11 +42,11 @@
     },
     "leans": {
       "nba": {
-        "record": "228-113",
-        "hitPct": 66.9,
-        "days": 56,
-        "roiPct": -4,
-        "priced": 341
+        "record": "234-115",
+        "hitPct": 67,
+        "days": 57,
+        "roiPct": -3.8,
+        "priced": 349
       },
       "mlb": {
         "record": "242-215",
@@ -64,17 +64,17 @@
       }
     },
     "ledgerCurve": {
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-22",
       "first": "2026-03-27",
-      "last": "2026-12-14",
-      "net": -537.66,
-      "staked": 16019.62,
+      "last": "2026-12-21",
+      "net": -558.49,
+      "staked": 16569.62,
       "roiPct": -3.4,
-      "won": 153,
-      "lost": 209,
+      "won": 158,
+      "lost": 215,
       "push": 0,
       "voids": 2,
-      "bets": 362,
+      "bets": 373,
       "points": [
         [
           "2026-03-27",
@@ -755,6 +755,30 @@
         [
           "2026-12-14",
           -537.66
+        ],
+        [
+          "2026-12-16",
+          -532.66
+        ],
+        [
+          "2026-12-17",
+          -582.66
+        ],
+        [
+          "2026-12-18",
+          -560.16
+        ],
+        [
+          "2026-12-19",
+          -448.49
+        ],
+        [
+          "2026-12-20",
+          -548.49
+        ],
+        [
+          "2026-12-21",
+          -558.49
         ]
       ]
     }
