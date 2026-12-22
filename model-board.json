@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T17:30:03.433Z",
+  "generatedAt": "2026-12-22T00:53:55.493Z",
   "source": "live",
   "dataRoot": "",
   "meta": {
@@ -11,9 +11,9 @@
     },
     "nba": {
       "state": "2 bets",
-      "date": "2026-12-20",
+      "date": "2026-12-21",
       "count": 10,
-      "summary": "2 BETs (cap 2): LAC +168, ATL -106; 4 more BET-label sides (HOU, MEM, BOS, NOP) held to LEAN by the cap. Atlanta's official report is not filed at 11:15 AM ET."
+      "summary": "2 BETs (cap 2): LAC +320, CLE -125; 2 more BET-label side(s) (SAC, BKN) held to LEAN by the cap. Only one of 10 games had both official injury reports filed at 11:15 AM ET."
     },
     "mlb": {
       "state": "no current slate — last slate 2026-10-31",
@@ -27,7 +27,7 @@
     }
   },
   "performance": {
-    "asOf": "2026-12-20",
+    "asOf": "2026-12-22",
     "mlbBets": {
       "days": 107,
       "tickets": 151,
@@ -42,11 +42,11 @@
     },
     "leans": {
       "nba": {
-        "record": "222-111",
-        "hitPct": 66.7,
-        "days": 55,
-        "roiPct": -4.2,
-        "priced": 333
+        "record": "228-113",
+        "hitPct": 66.9,
+        "days": 56,
+        "roiPct": -4,
+        "priced": 341
       },
       "mlb": {
         "record": "242-215",
@@ -763,36 +763,36 @@
     {
       "id": 1,
       "sport": "NBA",
-      "time": "3:00 PM ET",
-      "away": "Washington Wizards",
-      "home": "Brooklyn Nets",
+      "time": "7:00 PM ET",
+      "away": "Philadelphia 76ers",
+      "home": "Charlotte Hornets",
       "market": "Moneyline",
-      "play": "WAS ML",
-      "odds": 125,
-      "marketProb": 42.7,
-      "modelProb": 45.1,
-      "edge": 2.4,
-      "confidence": 62,
+      "play": "CHA ML",
+      "odds": 104,
+      "marketProb": 47,
+      "modelProb": 50.3,
+      "edge": 3.4,
+      "confidence": 67,
       "grade": "WATCH",
       "line": [
-        125,
-        125,
-        125,
-        125,
-        125,
-        125
+        104,
+        104,
+        104,
+        104,
+        104,
+        104
       ],
-      "read": "Fair line WAS 45.1% vs market 42.7%.",
+      "read": "Embiid Out and Rupert Doubtful on the filed report; both teams filed. Coby White's return credit removed (not named on a primary source as active).",
       "factors": [
         [
           "Raw model edge",
-          28.799999999999997,
-          "+2.4 pp"
+          40.8,
+          "+3.4 pp"
         ],
         [
           "Shrunk edge",
-          19.2,
-          "+1.2 pp"
+          27.2,
+          "+1.7 pp"
         ]
       ],
       "label": "WATCH"
@@ -800,73 +800,73 @@
     {
       "id": 2,
       "sport": "NBA",
-      "time": "3:30 PM ET",
-      "away": "Houston Rockets",
-      "home": "Toronto Raptors",
+      "time": "7:00 PM ET",
+      "away": "New York Knicks",
+      "home": "Cleveland Cavaliers",
       "market": "Moneyline",
-      "play": "HOU ML",
-      "odds": -303,
-      "marketProb": 72.2,
-      "modelProb": 79.2,
-      "edge": 7,
-      "confidence": 85,
-      "grade": "PASS",
+      "play": "CLE ML",
+      "odds": -125,
+      "marketProb": 53.3,
+      "modelProb": 58.8,
+      "edge": 5.6,
+      "confidence": 78,
+      "grade": "A",
       "line": [
-        -303,
-        -303,
-        -303,
-        -303,
-        -303,
-        -303
+        -125,
+        -125,
+        -125,
+        -125,
+        -125,
+        -125
       ],
-      "read": "Fair line HOU 84.5% vs market 72.2%. fair_clipped: 12.3pp unclipped (home side), clipped to 7pp of market.",
+      "read": "Brunson, McBride and Shamet Out for New York; Cleveland played last night and had not filed its report.",
       "factors": [
         [
           "Raw model edge",
-          84,
-          "+7 pp"
+          67.19999999999999,
+          "+5.6 pp"
         ],
         [
           "Shrunk edge",
-          56,
-          "+3.5 pp"
+          44.8,
+          "+2.8 pp"
         ]
       ],
-      "label": "LEAN"
+      "label": "BET"
     },
     {
       "id": 3,
       "sport": "NBA",
-      "time": "4:00 PM ET",
-      "away": "Phoenix Suns",
-      "home": "Memphis Grizzlies",
+      "time": "7:00 PM ET",
+      "away": "Sacramento Kings",
+      "home": "Orlando Magic",
       "market": "Moneyline",
-      "play": "MEM ML",
-      "odds": -191,
-      "marketProb": 63.1,
-      "modelProb": 70.1,
-      "edge": 7,
-      "confidence": 85,
+      "play": "SAC ML",
+      "odds": 406,
+      "marketProb": 19,
+      "modelProb": 24.4,
+      "edge": 5.4,
+      "confidence": 77,
       "grade": "PASS",
       "line": [
-        -191,
-        -191,
-        -191,
-        -191,
-        -191,
-        -191
+        406,
+        406,
+        406,
+        406,
+        406,
+        406
       ],
-      "read": "Fair line PHX 27.1% vs market 37.0%. fair_clipped: 9.8pp unclipped (home side), clipped to 7pp of market.",
+      "read": "Wagner and Banchero Out for Orlando; Sacramento played last night and had not filed. Raynaud return credit removed.",
       "factors": [
         [
           "Raw model edge",
-          84,
-          "+7 pp"
+          64.80000000000001,
+          "+5.4 pp"
         ],
         [
           "Shrunk edge",
-          56,
-          "+3.5 pp"
+          43.2,
+          "+2.7 pp"
         ]
       ],
       "label": "LEAN"
@@ -874,73 +874,73 @@
     {
       "id": 4,
       "sport": "NBA",
-      "time": "6:00 PM ET",
-      "away": "Utah Jazz",
-      "home": "Cleveland Cavaliers",
+      "time": "7:30 PM ET",
+      "away": "Portland Trail Blazers",
+      "home": "Brooklyn Nets",
       "market": "Moneyline",
-      "play": "UTA ML",
-      "odds": 233,
-      "marketProb": 28.8,
-      "modelProb": 29,
-      "edge": 0.2,
-      "confidence": 51,
-      "grade": "WATCH",
+      "play": "BKN ML",
+      "odds": 213,
+      "marketProb": 30.7,
+      "modelProb": 35.7,
+      "edge": 5,
+      "confidence": 75,
+      "grade": "PASS",
       "line": [
-        233,
-        233,
-        233,
-        233,
-        233,
-        233
+        213,
+        213,
+        213,
+        213,
+        213,
+        213
       ],
-      "read": "Fair line UTA 29.0% vs market 28.8%.",
+      "read": "Lillard Out, Holiday Questionable; Brooklyn played last night and had not filed.",
       "factors": [
         [
           "Raw model edge",
-          8,
-          "+0.2 pp"
+          60,
+          "+5 pp"
         ],
         [
           "Shrunk edge",
-          6,
-          "+0.1 pp"
+          40,
+          "+2.5 pp"
         ]
       ],
-      "label": "WATCH"
+      "label": "LEAN"
     },
     {
       "id": 5,
       "sport": "NBA",
-      "time": "6:00 PM ET",
-      "away": "Sacramento Kings",
+      "time": "7:30 PM ET",
+      "away": "Chicago Bulls",
       "home": "Miami Heat",
       "market": "Moneyline",
       "play": "MIA ML",
-      "odds": -660,
-      "marketProb": 83.4,
-      "modelProb": 87,
-      "edge": 3.6,
-      "confidence": 68,
+      "odds": -279,
+      "marketProb": 70.7,
+      "modelProb": 75.1,
+      "edge": 4.3,
+      "confidence": 72,
       "grade": "WATCH",
       "line": [
-        -660,
-        -660,
-        -660,
-        -660,
-        -660,
-        -660
+        -279,
+        -279,
+        -279,
+        -279,
+        -279,
+        -279
       ],
-      "read": "Fair line SAC 13.0% vs market 16.6%.",
+      "read": "Jalen Smith Out for Chicago; Miami had not filed, Wiggins' status unconfirmed.",
       "factors": [
         [
           "Raw model edge",
-          43.2,
-          "+3.6 pp"
+          51.599999999999994,
+          "+4.3 pp"
         ],
         [
           "Shrunk edge",
-          28.8,
-          "+1.8 pp"
+          35.2,
+          "+2.2 pp"
         ]
       ],
       "label": "WATCH"
@@ -948,100 +948,137 @@
     {
       "id": 6,
       "sport": "NBA",
-      "time": "7:00 PM ET",
-      "away": "Oklahoma City Thunder",
-      "home": "Atlanta Hawks",
+      "time": "8:00 PM ET",
+      "away": "Phoenix Suns",
+      "home": "Minnesota Timberwolves",
       "market": "Moneyline",
-      "play": "ATL ML",
-      "odds": -106,
-      "marketProb": 49.3,
-      "modelProb": 56.3,
-      "edge": 7,
-      "confidence": 85,
-      "grade": "A",
+      "play": "MIN ML",
+      "odds": -339,
+      "marketProb": 74.2,
+      "modelProb": 74.6,
+      "edge": 0.5,
+      "confidence": 53,
+      "grade": "WATCH",
       "line": [
-        -106,
-        -106,
-        -106,
-        -106,
-        -106,
-        -106
+        -339,
+        -339,
+        -339,
+        -339,
+        -339,
+        -339
       ],
-      "read": "Fair line OKC 30.9% vs market 50.7%. fair_clipped: 19.8pp unclipped (home side), clipped to 7pp of market. Atlanta official report NOT YET SUBMITTED; OKC has six listed out.",
+      "read": "Edwards Out for Minnesota; Phoenix had not filed, so Gillespie's status is from ESPN only.",
       "factors": [
         [
           "Raw model edge",
-          84,
-          "+7 pp"
+          8,
+          "+0.5 pp"
         ],
         [
           "Shrunk edge",
-          56,
-          "+3.5 pp"
+          6,
+          "+0.2 pp"
         ]
       ],
-      "label": "BET"
+      "label": "WATCH"
     },
     {
       "id": 7,
       "sport": "NBA",
-      "time": "7:00 PM ET",
-      "away": "San Antonio Spurs",
+      "time": "8:00 PM ET",
+      "away": "Memphis Grizzlies",
       "home": "New Orleans Pelicans",
       "market": "Moneyline",
       "play": "NOP ML",
-      "odds": 329,
-      "marketProb": 22.4,
-      "modelProb": 27.2,
-      "edge": 4.8,
-      "confidence": 74,
-      "grade": "PASS",
+      "odds": 153,
+      "marketProb": 37.9,
+      "modelProb": 39.7,
+      "edge": 1.7,
+      "confidence": 59,
+      "grade": "WATCH",
       "line": [
-        329,
-        329,
-        329,
-        329,
-        329,
-        329
+        153,
+        153,
+        153,
+        153,
+        153,
+        153
       ],
-      "read": "Fair line SAS 72.8% vs market 77.6%.",
+      "read": "Neither team had filed. Stewart return credit removed.",
       "factors": [
         [
           "Raw model edge",
-          57.599999999999994,
-          "+4.8 pp"
+          20.4,
+          "+1.7 pp"
         ],
         [
           "Shrunk edge",
-          38.4,
-          "+2.4 pp"
+          14.4,
+          "+0.9 pp"
         ]
       ],
-      "label": "LEAN"
+      "label": "WATCH"
     },
     {
       "id": 8,
       "sport": "NBA",
       "time": "8:00 PM ET",
-      "away": "Detroit Pistons",
-      "home": "Boston Celtics",
+      "away": "Milwaukee Bucks",
+      "home": "San Antonio Spurs",
       "market": "Moneyline",
-      "play": "BOS ML",
-      "odds": -310,
-      "marketProb": 72.6,
-      "modelProb": 79.6,
+      "play": "SAS ML",
+      "odds": -930,
+      "marketProb": 86.7,
+      "modelProb": 93,
+      "edge": 6.3,
+      "confidence": 82,
+      "grade": "WATCH",
+      "line": [
+        -930,
+        -930,
+        -930,
+        -930,
+        -930,
+        -930
+      ],
+      "read": "Neither team had filed; Fox and K. Johnson listed out on ESPN.",
+      "factors": [
+        [
+          "Raw model edge",
+          75.6,
+          "+6.3 pp"
+        ],
+        [
+          "Shrunk edge",
+          49.6,
+          "+3.1 pp"
+        ]
+      ],
+      "label": "WATCH"
+    },
+    {
+      "id": 9,
+      "sport": "NBA",
+      "time": "10:00 PM ET",
+      "away": "Indiana Pacers",
+      "home": "Los Angeles Lakers",
+      "market": "Moneyline",
+      "play": "LAL ML",
+      "odds": -406,
+      "marketProb": 77.1,
+      "modelProb": 84.1,
       "edge": 7,
       "confidence": 85,
-      "grade": "PASS",
+      "grade": "WATCH",
       "line": [
-        -310,
-        -310,
-        -310,
-        -310,
-        -310,
-        -310
+        -406,
+        -406,
+        -406,
+        -406,
+        -406,
+        -406
       ],
-      "read": "Fair line DET 16.8% vs market 27.4%. fair_clipped: 10.6pp unclipped (home side), clipped to 7pp of market.",
+      "read": "Haliburton Out (ESPN); Indiana had not filed. Sexton return credit removed; model capped 7pp from market. fair_clipped: 9.6",
       "factors": [
         [
           "Raw model edge",
@@ -1052,43 +1089,6 @@
           "Shrunk edge",
           56,
           "+3.5 pp"
-        ]
-      ],
-      "label": "LEAN"
-    },
-    {
-      "id": 9,
-      "sport": "NBA",
-      "time": "8:00 PM ET",
-      "away": "Golden State Warriors",
-      "home": "Milwaukee Bucks",
-      "market": "Moneyline",
-      "play": "GSW ML",
-      "odds": -188,
-      "marketProb": 62.6,
-      "modelProb": 64.1,
-      "edge": 1.4,
-      "confidence": 57,
-      "grade": "WATCH",
-      "line": [
-        -188,
-        -188,
-        -188,
-        -188,
-        -188,
-        -188
-      ],
-      "read": "Fair line GSW 64.0% vs market 62.6%.",
-      "factors": [
-        [
-          "Raw model edge",
-          16.799999999999997,
-          "+1.4 pp"
-        ],
-        [
-          "Shrunk edge",
-          11.2,
-          "+0.7 pp"
         ]
       ],
       "label": "WATCH"
@@ -1096,26 +1096,26 @@
     {
       "id": 10,
       "sport": "NBA",
-      "time": "10:00 PM ET",
-      "away": "Indiana Pacers",
+      "time": "10:30 PM ET",
+      "away": "Denver Nuggets",
       "home": "LA Clippers",
       "market": "Moneyline",
       "play": "LAC ML",
-      "odds": 168,
-      "marketProb": 35.8,
-      "modelProb": 42.8,
+      "odds": 320,
+      "marketProb": 22.9,
+      "modelProb": 29.9,
       "edge": 7,
       "confidence": 85,
       "grade": "A",
       "line": [
-        168,
-        168,
-        168,
-        168,
-        168,
-        168
+        320,
+        320,
+        320,
+        320,
+        320,
+        320
       ],
-      "read": "Fair line IND 45.9% vs market 64.2%. fair_clipped: 18.3pp unclipped (home side), clipped to 7pp of market.",
+      "read": "LA had not filed. Ingram and Strus return credits removed; model capped 7pp from market. fair_clipped: 7.2",
       "factors": [
         [
           "Raw model edge",
