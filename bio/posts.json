@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-22T16:27:30+00:00",
+  "updatedAt": "2026-12-22T19:07:29+00:00",
   "posts": [
+    {
+      "media_id": "18003392546827455",
+      "date": "2026-12-22",
+      "title": "Per Yahoo Finance, Nvidia fell more than 4% Tuesday morning after the House passed China …",
+      "link": "https://finance.yahoo.com/markets/article/nvidia-stock-leads-chip-sector-lower-as-house-passes-export-bill-135500219.html",
+      "kind": "source",
+      "permalink": "https://www.instagram.com/reel/DhQw_rIhQOG/",
+      "thumb": "bio/thumbs/18003392546827455.jpg"
+    },
     {
       "media_id": "17920459653501929",
       "date": "2026-12-22",
@@ -99,15 +108,6 @@
       "kind": "desk",
       "permalink": "https://www.instagram.com/reel/DhIwqK_Bc0y/",
       "thumb": "bio/thumbs/18116603474239172.jpg"
-    },
-    {
-      "media_id": "17994282087085661",
-      "date": "2026-12-19",
-      "title": "Per TrendForce, Nvidia's networking business made over $21 billion last quarter.",
-      "link": "https://www.trendforce.com/presscenter/news/20261218-13365.html",
-      "kind": "source",
-      "permalink": "https://www.instagram.com/reel/DhHF1A1zp2J/",
-      "thumb": "bio/thumbs/17994282087085661.jpg"
     }
   ]
 }
