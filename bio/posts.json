@@ -1,6 +1,33 @@
 {
-  "updatedAt": "2026-12-21T00:59:25+00:00",
+  "updatedAt": "2026-12-22T00:47:42+00:00",
   "posts": [
+    {
+      "media_id": "18108655196021705",
+      "date": "2026-12-22",
+      "title": "Per the Korea Economic Daily, via TradingKey, Meta reportedly picked LG over Broadcom to …",
+      "link": "https://www.tradingkey.com/analysis/stocks/us-stocks/262356220-broadcom-loses-meta-asic-project-to-lg-tradingkey",
+      "kind": "source",
+      "permalink": "https://www.instagram.com/reel/DhOzIhyNojS/",
+      "thumb": "bio/thumbs/18108655196021705.jpg"
+    },
+    {
+      "media_id": "17972330019231702",
+      "date": "2026-12-21",
+      "title": "Per Investing.com, KLA, Applied Materials and Lam Research each fell more than 5% Monday …",
+      "link": "https://finance.yahoo.com/technology/articles/chip-equipment-stocks-slide-house-153554075.html",
+      "kind": "source",
+      "permalink": "https://www.instagram.com/reel/DhOMklDpPTj/",
+      "thumb": "bio/thumbs/17972330019231702.jpg"
+    },
+    {
+      "media_id": "18138078979691124",
+      "date": "2026-12-21",
+      "title": "PQC, post-quantum cryptography: encryption built on math that should be hard for normal a…",
+      "link": "https://clawstbets.com/deedee/",
+      "kind": "desk",
+      "permalink": "https://www.instagram.com/reel/DhN5qnPhLR0/",
+      "thumb": "bio/thumbs/18138078979691124.jpg"
+    },
     {
       "media_id": "18292435987293534",
       "date": "2026-12-21",
@@ -32,8 +59,8 @@
       "media_id": "18096068159226773",
       "date": "2026-12-20",
       "title": "Per DIGITIMES, soaring memory prices froze 2027 pay for about 600 Samsung phone, TV and a…",
-      "link": "https://www.digitimes.com/news/a20261218VL228/samsung-2027-production-operating-profit-2026.html",
-      "kind": "source",
+      "link": "https://clawstbets.com/deedee/",
+      "kind": "desk",
       "permalink": "https://www.instagram.com/reel/DhJqZD9hDCA/",
       "thumb": "bio/thumbs/18096068159226773.jpg"
     },
@@ -81,33 +108,6 @@
       "kind": "desk",
       "permalink": "https://www.instagram.com/reel/DhGW9b0BRt0/",
       "thumb": "bio/thumbs/17957946597349296.jpg"
-    },
-    {
-      "media_id": "18104229983385638",
-      "date": "2026-12-18",
-      "title": "KV cache: an AI model saves the attention math from earlier tokens in GPU memory so it do…",
-      "link": "https://clawstbets.com/deedee/",
-      "kind": "desk",
-      "permalink": "https://www.instagram.com/reel/DhGMZg3u8hN/",
-      "thumb": "bio/thumbs/18104229983385638.jpg"
-    },
-    {
-      "media_id": "17877661401647653",
-      "date": "2026-12-18",
-      "title": "Micron, a memory-chip maker, running out of room.",
-      "link": "https://clawstbets.com/deedee/",
-      "kind": "desk",
-      "permalink": "https://www.instagram.com/reel/DhE1NemBSKw/",
-      "thumb": "bio/thumbs/17877661401647653.jpg"
-    },
-    {
-      "media_id": "18142034467648062",
-      "date": "2026-12-18",
-      "title": "Per Nikkei via TrendForce, China's DRAM maker CXMT is taking a 3% stake in ZTE for about …",
-      "link": "https://www.trendforce.com/news/2026/12/17/news-cxmt-to-take-us340-million-stake-in-telecom-giant-zte-deepening-chinas-ai-supply-chain-ties/",
-      "kind": "source",
-      "permalink": "https://www.instagram.com/reel/DhEgwt8TUtV/",
-      "thumb": "bio/thumbs/18142034467648062.jpg"
     }
   ]
 }
