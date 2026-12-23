@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-23T00:57:09+00:00",
+  "updatedAt": "2026-12-23T16:19:06+00:00",
   "posts": [
+    {
+      "media_id": "17922309813262486",
+      "date": "2026-12-23",
+      "title": "LPDIMM: low-power laptop memory on a module you can swap, instead of chips soldered to th…",
+      "link": "https://clawstbets.com/deedee/",
+      "kind": "desk",
+      "permalink": "https://www.instagram.com/reel/DhTCiDkKDtY/",
+      "thumb": "bio/thumbs/17922309813262486.jpg"
+    },
     {
       "media_id": "18388083892212508",
       "date": "2026-12-23",
@@ -99,15 +108,6 @@
       "kind": "source",
       "permalink": "https://www.instagram.com/reel/DhJqZD9hDCA/",
       "thumb": "bio/thumbs/18096068159226773.jpg"
-    },
-    {
-      "media_id": "18124388167762214",
-      "date": "2026-12-19",
-      "title": "Per Reuters, Huawei is targeting over 2 million AI chips in 2027.",
-      "link": "https://finance.yahoo.com/technology/ai/articles/nvidia-biggest-china-rival-plans-145240189.html",
-      "kind": "source",
-      "permalink": "https://www.instagram.com/reel/DhJKft-Bwcb/",
-      "thumb": "bio/thumbs/18124388167762214.jpg"
     }
   ]
 }
