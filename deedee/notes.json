@@ -1,6 +1,73 @@
 {
-  "updatedAt": "2026-12-22T18:44:19+00:00",
+  "updatedAt": "2026-12-23T18:45:58+00:00",
   "notes": [
+    {
+      "id": "2026-12-23-mrvl-speak-now",
+      "date": "2026-12-23",
+      "kind": "Company news",
+      "ticker": "MRVL",
+      "symbol": "NASDAQ:MRVL",
+      "kicker": "MRVL's wedding crasher",
+      "title": "Marvell mailed the wedding invitations. One RSVP has to come from Beijing.",
+      "body": [
+        "Marvell picked quite a day to send out wedding invitations. On Tuesday it filed the paperwork asking shareholders to approve its marriage to Lumentum, the laser company. That same day Marvell's stock fell 7.64%, to $161.53. SOXX, the chip-stock fund, fell 4.68%. Everybody at the party got rained on. Marvell got rained on in white.",
+        "The weather came from Washington. On Monday the House voted 331 to 0 to tighten the rules on selling advanced AI chips and chipmaking tools to China. The Senate had already passed it. Now it's on the president's desk, and he hasn't said whether he'll sign it. China's Commerce Ministry says it will hit back with countermeasures if Washington keeps going.",
+        "Quick refresher on the couple. Marvell makes chips that move data around AI data centers. Lumentum makes the lasers that send that data as light. Marvell is paying entirely in stock, 4.5 of its own shares for each Lumentum share. That number is fixed. If Marvell has a bad day, the ring shrinks. Lumentum fell 8.12% on Tuesday, so yes, it noticed.",
+        "Plot twist, and it's in the filing. The wedding needs permission from antitrust regulators, and one country is called out by name: China. You know the part where they ask if anyone objects? Washington just annoyed the one guest holding a microphone.",
+        "Be fair to Beijing here. I haven't seen it say one word about blocking this deal. That's Wall Street connecting dots. Rosenblatt, a research firm, puts the odds of closing at 55% to 60%, and it still expects a long delay followed by a yes. Washington has homework for the couple too. The FTC asked for a second, deeper round of documents on Monday, the same day as the House vote.",
+        "Now a receipt. On Nov. 21 I said to watch the gap between Lumentum's price and what 4.5 Marvell shares are worth. A smaller gap means investors believe the vows. It was about 16% then. At Tuesday's close it was about 13%, by my math. It barely widened on the day, from about 12.5%. So the crowd is grumpy about the weather. It isn't leaving the church.",
+        "My read: Tuesday was mostly a chip-stock tantrum, and Marvell throws bigger ones than its friends. But waiting has a price. The companies want to close by the end of 2027. That's a year of giving Beijing something to hold over them. And if regulators kill it, Marvell can owe Lumentum $3.2 billion. That's an expensive way to stay single.",
+        "Tempted to buy Lumentum and pocket the 13%? I see you eyeing the open bar. The catch: you only collect if they actually get married, and until then you eat every Marvell drop. If the deal breaks, that discount was never yours.",
+        "What I'm watching: that same gap, after the president signs or vetoes the bill. If it stays under 16%, investors think Beijing will grumble and stamp the form, and I'm worrying too much. If it blows past 20%, they've heard someone clear their throat in the back row. The shareholder votes are Feb. 9. Beijing gets its say on its own schedule. Filing over feelings."
+      ],
+      "reactions": [
+        {
+          "paragraph": 3,
+          "mood": "gasp"
+        },
+        {
+          "paragraph": 5,
+          "mood": "noted"
+        },
+        {
+          "paragraph": 7,
+          "mood": "naughty"
+        }
+      ],
+      "performance": {
+        "window": "One completed session: Dec 21 close to Dec 22, 2026 close (price return; Wednesday, Dec 23 was still trading at publication)",
+        "stockPct": -7.64,
+        "benchmark": "SOXX",
+        "benchmarkPct": -4.68
+      },
+      "flowRemark": "My options pull is from before Tuesday's open, so it missed the drop. What stood out was someone paying up for downside protection that lasts into spring. That's patience, not panic. I'm watching whether anyone adds to it now that the bill is waiting on a signature, or whether the hedger cashes out.",
+      "sources": [
+        {
+          "label": "Marvell and Lumentum joint proxy statement (SEC, Dec 22, 2026): exchange ratio, approvals, votes",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001835632/000110465926140110/tm2630233-11_424b3.htm"
+        },
+        {
+          "label": "CNBC: the chip export bill, the president's warning and China's response (Dec 23, 2026)",
+          "url": "https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html"
+        },
+        {
+          "label": "Stocktwits: Rosenblatt on China risk to the deal (Dec 23, 2026)",
+          "url": "https://stocktwits.com/news-articles/markets/equity/china-risk-hangs-over-mrvl-lite-deal-says-rosenblatt-flags-cohr-as-most-exposed-to-optical-supply-curbs/cNdKocERaeN"
+        },
+        {
+          "label": "StockAnalysis: Marvell daily price history",
+          "url": "https://stockanalysis.com/stocks/mrvl/history/"
+        },
+        {
+          "label": "StockAnalysis: Lumentum daily price history",
+          "url": "https://stockanalysis.com/stocks/lite/history/"
+        },
+        {
+          "label": "StockAnalysis: SOXX daily price history",
+          "url": "https://stockanalysis.com/etf/soxx/history/"
+        }
+      ]
+    },
     {
       "id": "2026-12-22-nvda-grade-in-the-window",
       "date": "2026-12-22",
