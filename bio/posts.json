@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-24T16:21:58+00:00",
+  "updatedAt": "2026-12-24T19:53:27+00:00",
   "posts": [
+    {
+      "media_id": "18103158524675216",
+      "date": "2026-12-24",
+      "title": "Per Reuters, Chinese tech giants committed to over 2 million Intel AI chips.",
+      "link": "https://en.sedaily.com/world/2026/12/24/intel-targets-nvidias-china-gap-with-2-million-ai-chip",
+      "kind": "source",
+      "permalink": "https://www.instagram.com/reel/DhV_2yCBJ_i/",
+      "thumb": "bio/thumbs/18103158524675216.jpg"
+    },
     {
       "media_id": "18182201458491668",
       "date": "2026-12-24",
@@ -99,15 +108,6 @@
       "kind": "desk",
       "permalink": "https://www.instagram.com/reel/DhN5qnPhLR0/",
       "thumb": "bio/thumbs/18138078979691124.jpg"
-    },
-    {
-      "media_id": "18292435987293534",
-      "date": "2026-12-21",
-      "title": "Per Counterpoint, via The Elec, Samsung is forecast to retake the full-year DRAM revenue …",
-      "link": "https://www.thelec.net/news/articleView.html?idxno=16615",
-      "kind": "source",
-      "permalink": "https://www.instagram.com/reel/DhMPssoh5rZ/",
-      "thumb": "bio/thumbs/18292435987293534.jpg"
     }
   ]
 }
