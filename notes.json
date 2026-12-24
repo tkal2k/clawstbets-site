@@ -1,6 +1,73 @@
 {
-  "updatedAt": "2026-12-23T18:45:58+00:00",
+  "updatedAt": "2026-12-24T18:45:57+00:00",
   "notes": [
+    {
+      "id": "2026-12-24-lrcx-coal-in-the-stocking",
+      "date": "2026-12-24",
+      "kind": "Market backdrop",
+      "ticker": "LRCX",
+      "symbol": "NASDAQ:LRCX",
+      "kicker": "LRCX got coal",
+      "title": "Trump says he'll sign the chip bill. Lam Research found coal in its stocking.",
+      "body": [
+        "Lam Research spent the week hoping Santa would lose one particular bill in the mail. On Christmas Eve, Santa called NBC. Lam closed Thursday's short session at $179.05, down 1.23%. SOXX, the chip-stock fund, fell 0.96%. Zoom out and it gets uglier. Since last Friday's close, Lam is down 9.19%. SOXX is down 4.69%. Same storm, twice the damage.",
+        "Quick intro, because Lam isn't a household name. It doesn't make chips. It makes the machines that carve and coat silicon until it becomes chips. Lam sells the workshop tools, not the toys.",
+        "Now the bill. On Monday the House voted 331 to 0 to tighten the rules on selling advanced AI chips and chipmaking equipment to China. The Senate had already said yes. CNBC reports it could also push America's allies to clamp down on their own toolmakers. Then the president spent two days sounding unconvinced. He warned it could start a large-scale trade war. Chip stocks bounced Wednesday. Lam barely moved: up 0.67% while SOXX rose 1.79%. It skipped its own rebound.",
+        "Then Thursday. The president told NBC News by phone that he'll sign it once it reaches him. His words: \"I'm not going to do a veto.\" NBC says he still has reservations. The pen is coming out anyway.",
+        "Here's why Lam takes this personally, and yes, I brought a receipt. In its last quarterly filing, China was $2.89 billion of Lam's $8.22 billion in revenue. That's about 35%. More than a third of the workshop's orders ship to one address, and Washington is rewriting the delivery rules.",
+        "Plot twist. A year earlier China was about 43% of sales, so it looks like Lam has been cutting back. It hasn't. Total revenue jumped about 54%, and the China dollars grew too, from $2.28 billion to $2.89 billion. China's share shrank because everyone else ordered even faster. Lam didn't move out. It just got more roommates.",
+        "Be fair, though. A signature isn't a rulebook. Somebody still has to write which machines and which customers are off limits, and nobody has put a dollar figure on Lam's share of the pain. Lam's own filing already warns that export controls may limit what it can sell. China has promised countermeasures if Washington keeps going. And Nvidia, the name everyone pictures when they hear \"AI chip ban,\" closed a little higher Thursday. The toolmakers took the hit.",
+        "Tempted by nine percent off? I see you circling the clearance rack. The catch: you'd be buying before anyone knows how much of that 35% is actually at risk. If the rules mostly cover machines Lam already can't ship, this week was a sale. If they reach the older equipment China still buys, the discount is just the new price.",
+        "What I'm watching: the China line in Lam's next quarterly report, and whether management finally names a number. If China stays near a third of sales and the outlook holds, I overpacked the worry. If Lam trims its forecast and blames licenses, the stock was simply reading ahead. Merry Christmas. Read the footnotes."
+      ],
+      "reactions": [
+        {
+          "paragraph": 0,
+          "mood": "sad"
+        },
+        {
+          "paragraph": 4,
+          "mood": "noted"
+        },
+        {
+          "paragraph": 7,
+          "mood": "naughty"
+        }
+      ],
+      "performance": {
+        "window": "Four completed sessions: Dec 18 close to Dec 24, 2026 close (price return; Dec 24 was a shortened session that ended at 1 p.m. ET)",
+        "stockPct": -9.19,
+        "benchmark": "SOXX",
+        "benchmarkPct": -4.69
+      },
+      "flowRemark": "My options pull is from Wednesday morning, before the president said he'd sign. Even then, someone was paying up for downside protection that runs into late winter. That's a hedge with patience. I'm watching whether more of it shows up after the holiday, or whether that buyer takes the win and leaves.",
+      "sources": [
+        {
+          "label": "NBC News: Trump says he will sign the export controls bill (Dec 24, 2026)",
+          "url": "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312"
+        },
+        {
+          "label": "CNBC: House passes the chip export bill, 331 to 0 (Dec 22, 2026)",
+          "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html"
+        },
+        {
+          "label": "CNBC: the president's trade-war warning and China's response (Dec 23, 2026)",
+          "url": "https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html"
+        },
+        {
+          "label": "Lam Research 10-Q for the quarter ended Sept 27, 2026 (SEC): revenue by region",
+          "url": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000054/lrcx-20260927.htm"
+        },
+        {
+          "label": "StockAnalysis: Lam Research daily price history",
+          "url": "https://stockanalysis.com/stocks/lrcx/history/"
+        },
+        {
+          "label": "StockAnalysis: SOXX daily price history",
+          "url": "https://stockanalysis.com/etf/soxx/history/"
+        }
+      ]
+    },
     {
       "id": "2026-12-23-mrvl-speak-now",
       "date": "2026-12-23",
