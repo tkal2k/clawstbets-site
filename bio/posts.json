@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-23T19:06:58+00:00",
+  "updatedAt": "2026-12-24T00:54:09+00:00",
   "posts": [
+    {
+      "media_id": "18030892424930319",
+      "date": "2026-12-24",
+      "title": "Per Seoul Economic Daily, Samsung and SK hynix stretched memory contracts to as long as s…",
+      "link": "https://en.sedaily.com/business/2026/12/24/samsung-sk-hynix-extend-memory-supply-deals-to-seven-years",
+      "kind": "source",
+      "permalink": "https://www.instagram.com/reel/DhT9e0LODUF/",
+      "thumb": "bio/thumbs/18030892424930319.jpg"
+    },
     {
       "media_id": "18075760973506747",
       "date": "2026-12-23",
@@ -99,15 +108,6 @@
       "kind": "source",
       "permalink": "https://www.instagram.com/reel/DhLo1vkzRL9/",
       "thumb": "bio/thumbs/18084089303566780.jpg"
-    },
-    {
-      "media_id": "18086134325724664",
-      "date": "2026-12-20",
-      "title": "Custom HBM: AI memory whose base chip is built around one buyer's design.",
-      "link": "https://clawstbets.com/deedee/",
-      "kind": "desk",
-      "permalink": "https://www.instagram.com/reel/DhLT3NAtb7W/",
-      "thumb": "bio/thumbs/18086134325724664.jpg"
     }
   ]
 }
