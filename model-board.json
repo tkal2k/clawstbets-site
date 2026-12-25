@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T17:30:06.838Z",
+  "generatedAt": "2026-12-25T17:30:06.818Z",
   "source": "live",
   "dataRoot": "",
   "meta": {
@@ -10,10 +10,10 @@
       "summary": ""
     },
     "nba": {
-      "state": "NO-PLAY — model passed the slate",
-      "date": "2026-12-24",
-      "count": 0,
-      "summary": "No NBA games on Dec 24, so no bets."
+      "state": "2 bets",
+      "date": "2026-12-25",
+      "count": 5,
+      "summary": "2 bets (BOS ML, MIN ML), flat $50 each; other games that cleared are leans because of the two-bet daily cap."
     },
     "mlb": {
       "state": "no current slate — last slate 2026-10-31",
@@ -27,7 +27,7 @@
     }
   },
   "performance": {
-    "asOf": "2026-12-24",
+    "asOf": "2026-12-25",
     "mlbBets": {
       "days": 107,
       "tickets": 151,
@@ -783,5 +783,191 @@
       ]
     }
   },
-  "picks": []
+  "picks": [
+    {
+      "id": 1,
+      "sport": "NBA",
+      "time": "12:00 PM ET",
+      "away": "San Antonio Spurs",
+      "home": "New York Knicks",
+      "market": "Moneyline",
+      "play": "SAS ML",
+      "odds": -197,
+      "marketProb": 63.7,
+      "modelProb": 56.7,
+      "edge": -7,
+      "confidence": 40,
+      "grade": "PASS",
+      "line": [
+        -197,
+        -197,
+        -197,
+        -197,
+        -197,
+        -197
+      ],
+      "read": "Fox and Keldon Johnson out for SAS, McBride and Shamet out for NYK (already in the fair line); Clarkson questionable. fair_clipped: +8.0 pp",
+      "factors": [
+        [
+          "Raw model edge",
+          84,
+          "-7 pp"
+        ],
+        [
+          "Shrunk edge",
+          56,
+          "-3.5 pp"
+        ]
+      ],
+      "label": "LEAN"
+    },
+    {
+      "id": 2,
+      "sport": "NBA",
+      "time": "2:30 PM ET",
+      "away": "Miami Heat",
+      "home": "Boston Celtics",
+      "market": "Moneyline",
+      "play": "BOS ML",
+      "odds": -230,
+      "marketProb": 67,
+      "modelProb": 74,
+      "edge": 7,
+      "confidence": 85,
+      "grade": "A",
+      "line": [
+        -230,
+        -230,
+        -230,
+        -230,
+        -230,
+        -230
+      ],
+      "read": "No change from the fair line. No key injuries; Celtics on a 10-game win streak. fair_clipped: +9.1 pp",
+      "factors": [
+        [
+          "Raw model edge",
+          84,
+          "+7 pp"
+        ],
+        [
+          "Shrunk edge",
+          56,
+          "+3.5 pp"
+        ]
+      ],
+      "label": "BET"
+    },
+    {
+      "id": 3,
+      "sport": "NBA",
+      "time": "5:00 PM ET",
+      "away": "Philadelphia 76ers",
+      "home": "Los Angeles Lakers",
+      "market": "Moneyline",
+      "play": "LAL ML",
+      "odds": -108,
+      "marketProb": 49.8,
+      "modelProb": 54.3,
+      "edge": 4.5,
+      "confidence": 73,
+      "grade": "WATCH",
+      "line": [
+        -108,
+        -108,
+        -108,
+        -108,
+        -108,
+        -108
+      ],
+      "read": "Doncic and Embiid out; LeBron James probable (0.9 pp toward PHI). Sexton return not confirmed, so that credit was removed.",
+      "factors": [
+        [
+          "Raw model edge",
+          54,
+          "+4.5 pp"
+        ],
+        [
+          "Shrunk edge",
+          36.8,
+          "+2.3 pp"
+        ]
+      ],
+      "label": "WATCH"
+    },
+    {
+      "id": 4,
+      "sport": "NBA",
+      "time": "8:00 PM ET",
+      "away": "Oklahoma City Thunder",
+      "home": "Minnesota Timberwolves",
+      "market": "Moneyline",
+      "play": "MIN ML",
+      "odds": -185,
+      "marketProb": 62.3,
+      "modelProb": 69.3,
+      "edge": 7,
+      "confidence": 85,
+      "grade": "A",
+      "line": [
+        -185,
+        -185,
+        -185,
+        -185,
+        -185,
+        -185
+      ],
+      "read": "Edwards, Shannon and Hyland out for MIN, DiVincenzo and Kuminga questionable; OKC missing Holmgren, Mitchell, Wallace and both Williams. fair_clipped: +17.7 pp",
+      "factors": [
+        [
+          "Raw model edge",
+          84,
+          "+7 pp"
+        ],
+        [
+          "Shrunk edge",
+          56,
+          "+3.5 pp"
+        ]
+      ],
+      "label": "BET"
+    },
+    {
+      "id": 5,
+      "sport": "NBA",
+      "time": "10:30 PM ET",
+      "away": "Denver Nuggets",
+      "home": "Golden State Warriors",
+      "market": "Moneyline",
+      "play": "DEN ML",
+      "odds": -191,
+      "marketProb": 63.1,
+      "modelProb": 57.9,
+      "edge": -5.2,
+      "confidence": 40,
+      "grade": "PASS",
+      "line": [
+        -191,
+        -191,
+        -191,
+        -191,
+        -191,
+        -191
+      ],
+      "read": "Curry questionable, Green probable, Porzingis out; DeRozan and Jones out for DEN. No change from the fair line.",
+      "factors": [
+        [
+          "Raw model edge",
+          62.400000000000006,
+          "-5.2 pp"
+        ],
+        [
+          "Shrunk edge",
+          41.6,
+          "-2.6 pp"
+        ]
+      ],
+      "label": "LEAN"
+    }
+  ]
 }
