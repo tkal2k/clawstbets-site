@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-25T16:19:32+00:00",
+  "updatedAt": "2026-12-25T19:06:14+00:00",
   "posts": [
+    {
+      "media_id": "18383119567209860",
+      "date": "2026-12-25",
+      "title": "Per Seoul Economic Daily, Micron took over a New York chip site 13 days after SK hynix's …",
+      "link": "https://en.sedaily.com/business/2026/12/25/micron-plants-flag-in-new-york-13-days-after-sk-hynix-exit",
+      "kind": "source",
+      "permalink": "https://www.instagram.com/reel/DhYfQUEOGJH/",
+      "thumb": "bio/thumbs/18383119567209860.jpg"
+    },
     {
       "media_id": "18123221786611247",
       "date": "2026-12-25",
@@ -99,15 +108,6 @@
       "kind": "desk",
       "permalink": "https://www.instagram.com/reel/DhPBJ3Ihj-0/",
       "thumb": "bio/thumbs/18139226390508583.jpg"
-    },
-    {
-      "media_id": "18108655196021705",
-      "date": "2026-12-22",
-      "title": "Per the Korea Economic Daily, via TradingKey, Meta reportedly picked LG over Broadcom to …",
-      "link": "https://www.tradingkey.com/analysis/stocks/us-stocks/262356220-broadcom-loses-meta-asic-project-to-lg-tradingkey",
-      "kind": "source",
-      "permalink": "https://www.instagram.com/reel/DhOzIhyNojS/",
-      "thumb": "bio/thumbs/18108655196021705.jpg"
     }
   ]
 }
