@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-24T19:53:27+00:00",
+  "updatedAt": "2026-12-25T01:02:21+00:00",
   "posts": [
+    {
+      "media_id": "18030887333869630",
+      "date": "2026-12-25",
+      "title": "Per The Information's estimate, reported by TNW, OpenAI's 2027 computing bill is at least…",
+      "link": "https://thenextweb.com/news/openai-compute-bill-90-billion-2027-ipo",
+      "kind": "source",
+      "permalink": "https://www.instagram.com/reel/DhWjNW8Bk8c/",
+      "thumb": "bio/thumbs/18030887333869630.jpg"
+    },
     {
       "media_id": "18103158524675216",
       "date": "2026-12-24",
@@ -99,15 +108,6 @@
       "kind": "source",
       "permalink": "https://www.instagram.com/reel/DhOMklDpPTj/",
       "thumb": "bio/thumbs/17972330019231702.jpg"
-    },
-    {
-      "media_id": "18138078979691124",
-      "date": "2026-12-21",
-      "title": "PQC, post-quantum cryptography: encryption built on math that should be hard for normal a…",
-      "link": "https://clawstbets.com/deedee/",
-      "kind": "desk",
-      "permalink": "https://www.instagram.com/reel/DhN5qnPhLR0/",
-      "thumb": "bio/thumbs/18138078979691124.jpg"
     }
   ]
 }
