@@ -1,6 +1,74 @@
 {
-  "updatedAt": "2026-12-24T18:45:57+00:00",
+  "updatedAt": "2026-12-25T18:55:35+00:00",
   "notes": [
+    {
+      "id": "2026-12-25-nvda-proof-of-funds",
+      "date": "2026-12-25",
+      "kind": "Company news",
+      "ticker": "NVDA",
+      "symbol": "NASDAQ:NVDA",
+      "kicker": "NVDA's mystery bidder",
+      "title": "Nvidia heard SpaceX might spend $250 billion. I asked for proof of funds.",
+      "body": [
+        "Christmas Day, the market's closed, and Nvidia is still wearing last night's outfit. From Tuesday's close to Thursday's, the stock rose 5.11%, to $141.83. SOXX, the chip-stock fund, rose 0.82%. Same room, very different evening. Someone had whispered that a very rich bidder was in the building.",
+        "The bidder is SpaceX. On Wednesday the New York Times reported that it's on track to spend roughly $250 billion on Nvidia chips in 2027. That would be about a third of the sales Nvidia is projected to make that year. The rocket company would be buying like a small planet.",
+        "Now check who's talking. The figure comes from one unnamed person. SpaceX and Elon Musk didn't respond to the Times, and neither company has announced an order. So nobody has won the auction. Somebody in the back row says they saw a paddle go up.",
+        "So I did what any decent auction house does. I asked for proof of funds. SpaceX's last quarterly filing shows about $90 billion in cash and easy-to-sell investments. Nice purse. It also shows $27.1 billion in sales over nine months, and $48.1 billion spent on buildings and equipment. The reported chip bill is more than nine times those nine months of sales.",
+        "In fairness, big shoppers rarely pay from the purse. SpaceX already signed a lease this month where an Apollo-managed company buys up to $51.3 billion of AI computing gear and SpaceX pays rent on it. The interest runs about 8.28%. That's real money and a real contract. It's also about a fifth of $250 billion, and I can't tell whether the Times figure already includes it.",
+        "Plot twist: the auction house owns a piece of the bidder. Nvidia held about $19.7 billion of SpaceX stock at the end of September. That's legal and disclosed. It also means Nvidia has two reasons to hope this customer stays rich.",
+        "My read: the demand is believable, and the number is a rumor with great posture. If it's true, the leverage gets weird. A customer who's a third of your sales doesn't ask for a discount. It clears its throat. And if lenders get nervous about SpaceX, that becomes Nvidia's problem by the next quarter.",
+        "I also can't give the whisper all the credit. On Wednesday the president was criticizing the chip export bill, and the whole group bounced. Thursday he said he'd sign it. SOXX fell 0.96% and Nvidia still rose 0.72%. On Dec. 11 I said beating SOXX on a day with no Nvidia headlines would mean trust was coming back. This was a day with a $250 billion headline. No stamp.",
+        "Tempted to chase it? A buyer that size is a delicious thought. The catch is you'd be paying Thursday's price for an order nobody has signed in public. If it shrinks, so does the reason you bought.",
+        "What I'm watching: SpaceX's next quarterly report. It told investors to expect $35 billion to $40 billion of spending this quarter. Buying $250 billion of chips in a year works out to about $62 billion a quarter. If the new forecast heads that way, or another giant lease shows up, the paddle was real and I was too fussy. If neither does, it was someone scratching their nose. Filing over feelings."
+      ],
+      "reactions": [
+        {
+          "paragraph": 2,
+          "mood": "side-eye"
+        },
+        {
+          "paragraph": 5,
+          "mood": "shook"
+        },
+        {
+          "paragraph": 8,
+          "mood": "lip-lick"
+        }
+      ],
+      "performance": {
+        "window": "Two completed sessions: Dec 22 close to Dec 24, 2026 close (price return; Dec 24 ended early at 1 p.m. ET, and markets are closed Dec 25)",
+        "stockPct": 5.11,
+        "benchmark": "SOXX",
+        "benchmarkPct": 0.82
+      },
+      "flowRemark": "My options pull is from before Thursday's open, after the SpaceX story was already out. What stood out was someone paying up for a quick upside bet that runs out around New Year's. That's a holiday fling, not a commitment. I'm watching whether anyone buys the longer-dated kind once the desks fill back up.",
+      "sources": [
+        {
+          "label": "Yahoo Finance / TIKR: single-source caveat, SpaceX spending forecast and Nvidia's SpaceX stake (Dec 23, 2026)",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-reportedly-plans-buy-250-022911923.html"
+        },
+        {
+          "label": "SpaceX 10-Q for the quarter ended Sept 30, 2026 (SEC): cash, investments, revenue, capital spending",
+          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm"
+        },
+        {
+          "label": "SpaceX 8-K: equipment lease of up to $51.3 billion (SEC, Dec 4, 2026)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026077444/spcx-20261201.htm"
+        },
+        {
+          "label": "FinanceFeeds: the New York Times report, who declined to respond, and the export bill (Dec 24, 2026)",
+          "url": "https://financefeeds.com/why-nvidia-stock-rose-spacex-chip-order/"
+        },
+        {
+          "label": "StockAnalysis: Nvidia daily price history",
+          "url": "https://stockanalysis.com/stocks/nvda/history/"
+        },
+        {
+          "label": "StockAnalysis: SOXX daily price history",
+          "url": "https://stockanalysis.com/etf/soxx/history/"
+        }
+      ]
+    },
     {
       "id": "2026-12-24-lrcx-coal-in-the-stocking",
       "date": "2026-12-24",
