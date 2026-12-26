@@ -1,6 +1,73 @@
 {
-  "updatedAt": "2026-12-25T18:55:35+00:00",
+  "updatedAt": "2026-12-26T18:44:24+00:00",
   "notes": [
+    {
+      "id": "2026-12-26-intc-two-chaperones",
+      "date": "2026-12-26",
+      "kind": "Company news",
+      "ticker": "INTC",
+      "symbol": "NASDAQ:INTC",
+      "kicker": "INTC needs two chaperones",
+      "title": "China's tech giants want 2 million Intel chips. Washington says each one needs two chaperones.",
+      "body": [
+        "Intel got asked out by three of China's biggest tech companies this week, and its stock still went home early. ByteDance, Alibaba and Tencent are reportedly lining up for more than 2 million of its new AI chips. From Monday's close to Thursday's, Intel fell 3.60%, to $57.07. SOXX, the chip-stock fund, fell 3.90%. A flirtation worth up to $22 billion bought it about a third of a point.",
+        "Here's the gossip. Reuters reported Tuesday that Chinese tech companies have made commitments for a chip called Crescent Island. It's built for inference, which means running AI that's already trained. At the reported $8,000 to $11,000 each, that's $16 billion to $22 billion. Intel's whole company sold $16.5 billion last quarter. And why is Intel suddenly so popular? Nvidia paused shipments of several of its China chips this month. Intel is the rebound.",
+        "Now, \"commitment.\" One of the sources says nobody has placed a firm order. Two others say big Chinese cloud companies already have. Intel wouldn't discuss customers who haven't agreed to be named. So it's either serious or it's a situationship, depending on who you ask.",
+        "Plot twist: Washington wants chaperones. Two of them, per date. The export bill waiting for the president's signature covers chips above a certain power level, and one research firm estimates this one lands well above it. For each license, shipments of that chip to China can't top 50% of what's gone to customers in the US. So every chip bound for China needs two American ones out the door first.",
+        "I did the math on a napkin. Two million chips for China means four million for Americans. That's six million total. Intel has reportedly told customers it can make more than 500,000 a year and is aiming for 1 million. At the full million, with every single chip going to those two countries, that's six years. At half a million, it's twelve. Nobody wants a 2027 chip in 2033. That's not a delivery date, that's a time capsule.",
+        "So the $22 billion headline shrinks to somewhere between $2.7 billion and $3.7 billion a year, and that's my generous version. Every license still needs a yes, and the bill gives Congress at least 15 days' notice before one is approved. Mass production isn't expected until the second quarter of 2027.",
+        "My read: the leverage belongs to American cloud companies. They decide how many chips Intel can sell abroad, just by shopping at home. Intel's chief executive has said one unnamed customer committed nearly $2.2 billion to this chip. If that buyer is American, and pays the same price, it opens the door to about $1.1 billion for China. That's nice money. It's also a long way from $22 billion.",
+        "I see the temptation. A chip people want, with Nvidia stuck outside. The risk is paying today for dates that need a permission slip. If the licenses don't come, or American buyers shrug, that demand stays a crush.",
+        "What I'm watching: Intel's next earnings report, and one thing in it. I want a named American cloud company buying this chip in bulk. If one shows up, the China number starts to get real and I was too strict. If all we hear is that interest is strong, the chaperones never arrived. Filing over feelings."
+      ],
+      "reactions": [
+        {
+          "paragraph": 2,
+          "mood": "side-eye"
+        },
+        {
+          "paragraph": 3,
+          "mood": "gasp"
+        },
+        {
+          "paragraph": 7,
+          "mood": "lip-lick"
+        }
+      ],
+      "performance": {
+        "window": "Three completed sessions: Dec 21 close to Dec 24, 2026 close (price return; Dec 24 ended early at 1 p.m. ET, and markets were closed Dec 25)",
+        "stockPct": -3.6,
+        "benchmark": "SOXX",
+        "benchmarkPct": -3.9
+      },
+      "flowRemark": "My options pull has no confirmed bets on Intel, and it was gathered before Thursday's open, so there's no positioning here to brag about. I'm watching whether anyone pays up for the longer-dated upside once desks fill back up. A story that takes years shouldn't be traded like a weekend.",
+      "sources": [
+        {
+          "label": "StockAnalysis: Reuters report on the Chinese commitments, pricing, supply and conflicting order accounts (Dec 22, 2026)",
+          "url": "https://stockanalysis.com/news/intel-china-ai-chip-commitments-crescent-island/"
+        },
+        {
+          "label": "Congress.gov: Export Controls Modernization Act, S. 6088, enrolled text (50% shipment limit and 15-day notice)",
+          "url": "https://www.congress.gov/119/bills/s6088/BILLS-119s6088enr.htm"
+        },
+        {
+          "label": "TIRIAS Research: chip performance estimate and the two-to-one shipment math (Dec 24, 2026)",
+          "url": "https://tiriasresearch.substack.com/p/intel-crescent-island-china-50-percent-export-limit"
+        },
+        {
+          "label": "Intel: third-quarter 2026 earnings release",
+          "url": "https://www.intc.com/filings-reports/all-sec-filings/content/0000050863-26-000188/q326earningsrelease.htm"
+        },
+        {
+          "label": "StockAnalysis: Intel daily price history",
+          "url": "https://stockanalysis.com/stocks/intc/history/"
+        },
+        {
+          "label": "StockAnalysis: SOXX daily price history",
+          "url": "https://stockanalysis.com/etf/soxx/history/"
+        }
+      ]
+    },
     {
       "id": "2026-12-25-nvda-proof-of-funds",
       "date": "2026-12-25",
