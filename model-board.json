@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T17:30:06.818Z",
+  "generatedAt": "2026-12-26T14:00:05.676Z",
   "source": "live",
   "dataRoot": "",
   "meta": {
@@ -27,7 +27,7 @@
     }
   },
   "performance": {
-    "asOf": "2026-12-25",
+    "asOf": "2026-12-26",
     "mlbBets": {
       "days": 107,
       "tickets": 151,
@@ -42,11 +42,11 @@
     },
     "leans": {
       "nba": {
-        "record": "242-122",
+        "record": "244-123",
         "hitPct": 66.5,
-        "days": 59,
+        "days": 60,
         "roiPct": -4.5,
-        "priced": 364
+        "priced": 367
       },
       "mlb": {
         "record": "242-215",
