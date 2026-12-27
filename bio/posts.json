@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-26T19:06:20+00:00",
+  "updatedAt": "2026-12-27T00:49:29+00:00",
   "posts": [
+    {
+      "media_id": "18451380415176257",
+      "date": "2026-12-27",
+      "title": "ADATA's chairman says the DRAM shortage lasts until 2030.",
+      "link": "https://xenospectrum.com/en/adata-dram-shortage-2030-contracts/",
+      "kind": "source",
+      "permalink": "https://www.instagram.com/reel/DhbrVJYzyRI/",
+      "thumb": "bio/thumbs/18451380415176257.jpg"
+    },
     {
       "media_id": "18147404464626199",
       "date": "2026-12-26",
@@ -99,15 +108,6 @@
       "kind": "desk",
       "permalink": "https://www.instagram.com/reel/DhTCiDkKDtY/",
       "thumb": "bio/thumbs/17922309813262486.jpg"
-    },
-    {
-      "media_id": "18388083892212508",
-      "date": "2026-12-23",
-      "title": "Per TrendForce, China's data centers are 71.4% occupied, but reportedly only 36.8% of the…",
-      "link": "https://www.trendforce.com/news/2026/12/22/news-chinas-ai-data-center-boom-hits-snags-as-over-60-of-ai-compute-reportedly-sits-idle/",
-      "kind": "source",
-      "permalink": "https://www.instagram.com/reel/DhRZCJ6pLuh/",
-      "thumb": "bio/thumbs/18388083892212508.jpg"
     }
   ]
 }
