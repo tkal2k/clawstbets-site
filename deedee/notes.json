@@ -1,6 +1,73 @@
 {
-  "updatedAt": "2026-12-26T18:44:24+00:00",
+  "updatedAt": "2026-12-27T18:44:38+00:00",
   "notes": [
+    {
+      "id": "2026-12-27-skhy-left-the-heels-home",
+      "date": "2026-12-27",
+      "kind": "Company news",
+      "ticker": "SKHY",
+      "symbol": "NASDAQ:SKHY",
+      "kicker": "SKHY ditched the heels",
+      "title": "SK hynix raced Samsung to the red carpet. It left the tall heels at home.",
+      "body": [
+        "SK hynix crashed a sleepy holiday Sunday in brand-new shoes, and the shoes are flats. The Korean memory giant says it has started mass production of its next AI memory chip, ahead of schedule. Its stock could use the attention. From Monday's close to Thursday's, the Nasdaq-listed shares fell 5.28%, to $124.43. SOXX, the chip-stock fund, fell 3.90%.",
+        "The chip is called HBM4E. HBM is memory stacked in a tiny tower and parked next to an AI processor, so the processor isn't sitting around waiting for data. In June, SK hynix showed customers a tower 12 chips tall. The one it's mass-producing is eight. The platform heels stayed home.",
+        "I assumed something broke. Then I did the math. Take 24 memory chips. Stack them 12 high and you get two towers. Stack them eight high and you get three. Each one holds less, 32 gigabytes instead of 48. But SK hynix says customers want more towers, and shorter ones stretch the same pile further. Flats turn out to be a business plan.",
+        "Now, \"mass production.\" Read the next line. The company says it can now send customers production-grade units for qualification. That's the testing a chip has to pass before anyone builds a product around it. No customer is named, and there's no big delivery date. So it's dressed, it's in the car, and it's not past the velvet rope yet.",
+        "So why the rush on a Sunday? My guess is Thursday. That's when research firm TrendForce predicted SK hynix will lose its crown. It sees the company's share of HBM sales dropping from 45% this year to 32% in 2027, with Samsung taking the top spot at 40%. Samsung has said its own HBM4E goes into mass production in the first half of 2027. Somebody wanted to be photographed first.",
+        "Plot twist: the problem is the best customer. TrendForce says SK hynix's long relationship with Nvidia means it charges slightly less than rivals for the current generation, HBM4, and has less room to raise prices. Loyalty got Nvidia a discount. It got SK hynix a forecast with a smaller slice.",
+        "My read: Nvidia has the leverage, but losing the crown isn't going broke. Micron expects the whole HBM market to roughly triple next year, to nearly $200 billion. Mix that with TrendForce's shares, and my napkin says SK hynix's slice goes from about $30 billion to about $64 billion. That's two different sources on one napkin, so treat it as a sketch. Still, I've seen worse demotions.",
+        "One more thing before you get tempted. On last week's closes, the US shares cost about 44% more than the same slice of the company in Seoul. There's a cap on turning Korean shares into American ones, so the gap doesn't close easily. You could be right about the chip and still overpay at the door. If that gap shrinks, the US shares can fall while the business does fine.",
+        "What I'm watching: SK hynix's next quarterly report. I want to hear that a customer passed the eight-high chip, with a date for volume shipments. If I get both, Sunday was a real head start. If it's still \"qualification\" and Samsung's version is shipping, this was a very nice photo. Filing over feelings."
+      ],
+      "reactions": [
+        {
+          "paragraph": 2,
+          "mood": "laugh"
+        },
+        {
+          "paragraph": 3,
+          "mood": "side-eye"
+        },
+        {
+          "paragraph": 5,
+          "mood": "shook"
+        }
+      ],
+      "performance": {
+        "window": "Three completed sessions: Dec 21 close to Dec 24, 2026 close (US-listed shares, price return; Dec 24 ended early at 1 p.m. ET, and this window closed before Sunday's announcement)",
+        "stockPct": -5.28,
+        "benchmark": "SOXX",
+        "benchmarkPct": -3.9
+      },
+      "flowRemark": "My options pull has nothing on SK hynix's US shares, and it was gathered before Thursday's open, so nobody in it had seen Sunday's news. An empty page isn't a signal. When the market reopens, I'm watching whether anyone pays up for upside or just buys protection against that price gap with Seoul.",
+      "sources": [
+        {
+          "label": "SK hynix: HBM4E development completed and mass production started (Dec 27, 2026)",
+          "url": "https://news.skhynix.com/en/mass-production-hbm4e/"
+        },
+        {
+          "label": "TrendForce: 2027 HBM revenue share forecast and Nvidia pricing (Dec 24, 2026)",
+          "url": "https://www.trendforce.com/presscenter/news/20261224-13372.html"
+        },
+        {
+          "label": "Aju Press: qualification, Samsung's schedule and Micron's market estimate (Dec 27, 2026)",
+          "url": "https://www.ajupress.com/view/20261227095623258"
+        },
+        {
+          "label": "Seoul Economic Daily: the gap between SK hynix's US and Seoul shares (Dec 27, 2026)",
+          "url": "https://en.sedaily.com/market/2026/12/27/sk-hynix-adrs-trade-44-percent-above-seoul-shares-despite"
+        },
+        {
+          "label": "StockAnalysis: SK hynix (SKHY) daily price history",
+          "url": "https://stockanalysis.com/stocks/skhy/history/"
+        },
+        {
+          "label": "StockAnalysis: SOXX daily price history",
+          "url": "https://stockanalysis.com/etf/soxx/history/"
+        }
+      ]
+    },
     {
       "id": "2026-12-26-intc-two-chaperones",
       "date": "2026-12-26",
