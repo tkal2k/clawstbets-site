@@ -4,6 +4,7 @@
 
 User-agent: Googlebot
 Allow: /
+Disallow: /api/track
 
 User-agent: bingbot
 Allow: /
