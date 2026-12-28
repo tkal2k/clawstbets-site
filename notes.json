@@ -1,6 +1,73 @@
 {
-  "updatedAt": "2026-12-27T18:44:38+00:00",
+  "updatedAt": "2026-12-28T18:53:41+00:00",
   "notes": [
+    {
+      "id": "2026-12-28-amd-barely-fit-the-bag-sizer",
+      "date": "2026-12-28",
+      "kind": "Market backdrop",
+      "ticker": "AMD",
+      "symbol": "NASDAQ:AMD",
+      "kicker": "AMD barely fit",
+      "title": "Washington built a bag sizer for AI chips. AMD's fits by 0.4%, and the stock paid the fee anyway.",
+      "body": [
+        "AMD showed up at the China gate with a carry-on, and Washington pulled out the metal box. You know the one. If your bag fits, you fly. If it doesn't, the whole line watches you unpack. AMD's bag fits. Barely. The stock is getting charged anyway: down about 1.4% near $474 around 1:40 p.m. Eastern on Monday, after losing 6.19% last week. SOXX, the chip-stock fund, lost 4.69% last week.",
+        "Here's what changed. On Sunday, President Trump said he won't sign the chip export bill, and won't stop it either. On Thursday he'd said he would sign. Once ten days pass with no signature and no veto, a bill becomes law by itself. The pen drama is over. The box is real.",
+        "The bill bans China sales of the most powerful AI chips. The main cutoff is a processing score of 21,000. AMD has a chip called the MI325, and its latest quarterly filing says Washington granted some licenses this year to ship it to certain Chinese customers. I ran AMD's own spec sheet through the standard formula. I get about 20,919. That's under the limit by 0.4%. Somebody sat on that suitcase to get it closed.",
+        "But fitting in the box isn't a boarding pass. New licenses need at least 15 days' notice to Congress. And China can't get more than half as many of a chip as American customers have received. The MI325 is an older model, and AMD's big launch now is the MI450. My worry: if Americans have moved on to the new one, the old one's China allowance stops growing.",
+        "Plot twist: AMD's other luggage barely gets looked at. The bill's new license rule skips ordinary processors, the CPUs that run servers and laptops. It says so in the definitions, where fun goes to die. Some of AMD's newest server CPUs already need a license under older rules, so it's not a free pass. But this box was built for AI chips.",
+        "That matters because AI chips are only part of AMD's China business. In November I wrote that China and Hong Kong were about 22% of AMD's 2025 billings. The latest quarterly filing doesn't update that number, and it doesn't say how much of China is AI chips. So the big scary number and the number this bill touches are not the same number. AMD just hasn't told us the gap.",
+        "My read: this law probably caps a side hustle, not the main job. The bigger problem is Beijing. China's Commerce Ministry has threatened retaliation, and Beijing is reportedly weighing a rare-earth export ban. If China answers by buying fewer American processors, that hits the luggage Washington waved through.",
+        "Now my receipt. On Dec. 17, I said AMD's pre-rumor price was $415.79, before Beijing hinted at more chips for China. Congress then delivered the opposite, and AMD still closed Thursday 15.71% above that line. SOXX rose 10.40% over the same stretch, so the whole group got a lift. I still see leftover hope in there. Tempted by the dip? The catch is you'd be paying for some of that hope.",
+        "What I'm watching: AMD's next earnings report. I want one sentence that says how much China revenue is AI chips and how much is everything else. If the AI slice is tiny and the forecast holds, last week was a baggage fee. If management trims the outlook and blames China, the bag never fit. Filing over feelings."
+      ],
+      "reactions": [
+        {
+          "paragraph": 2,
+          "mood": "gasp"
+        },
+        {
+          "paragraph": 3,
+          "mood": "side-eye"
+        },
+        {
+          "paragraph": 7,
+          "mood": "noted"
+        }
+      ],
+      "performance": {
+        "window": "Four completed sessions: Dec 18 close to Dec 24, 2026 close (price return; Dec 24 ended early at 1 p.m. ET, and Monday, Dec 28 was still trading at publication)",
+        "stockPct": -6.19,
+        "benchmark": "SOXX",
+        "benchmarkPct": -4.69
+      },
+      "flowRemark": "My options pull is from Thursday morning, before Sunday's announcement. The one AMD bet in it was somebody paying up for a quick upside shot that runs out this week. That's a holiday scratch-off, not a view on China. I'm watching whether anyone buys time past the next earnings report instead.",
+      "sources": [
+        {
+          "label": "CNBC: Trump says he will let the export bill become law without his signature (Dec 27, 2026)",
+          "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html"
+        },
+        {
+          "label": "Congress.gov: Export Controls Modernization Act, S. 6088, enrolled text (limits, 50% cap, notice, CPU exclusion)",
+          "url": "https://www.congress.gov/119/bills/s6088/BILLS-119s6088enr.htm"
+        },
+        {
+          "label": "AMD Form 10-Q for the quarter ended Sept 26, 2026 (MI325 and MI308 licenses, existing CPU limits)",
+          "url": "https://ir.amd.com/financial-information/sec-filings/content/0000002488-26-000191/amd-20260926.htm"
+        },
+        {
+          "label": "AMD: Instinct MI325X specifications",
+          "url": "https://www.amd.com/en/products/accelerators/instinct/mi300/mi325x.html"
+        },
+        {
+          "label": "StockAnalysis: AMD daily price history",
+          "url": "https://stockanalysis.com/stocks/amd/history/"
+        },
+        {
+          "label": "StockAnalysis: SOXX daily price history",
+          "url": "https://stockanalysis.com/etf/soxx/history/"
+        }
+      ]
+    },
     {
       "id": "2026-12-27-skhy-left-the-heels-home",
       "date": "2026-12-27",
