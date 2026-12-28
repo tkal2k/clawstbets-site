@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T14:00:06.575Z",
+  "generatedAt": "2026-12-28T17:30:06.705Z",
   "source": "live",
   "dataRoot": "",
   "meta": {
@@ -10,10 +10,10 @@
       "summary": ""
     },
     "nba": {
-      "state": "NO-PLAY — model passed the slate",
-      "date": "2026-12-27",
-      "count": 12,
-      "summary": "Two bets cleared the engine (Clippers, Trail Blazers); both depend on teams that had not filed injury reports, so their stakes go on hold. On hold until injury reports are filed: POR ML (waiting on POR and DET), LAC ML (waiting on LAC)."
+      "state": "1 bet",
+      "date": "2026-12-28",
+      "count": 4,
+      "summary": "One bet: New Orleans +155. The other three games do not pay enough for their edge, and Cleveland, Golden State, Minnesota and Denver had not filed injury reports."
     },
     "mlb": {
       "state": "no current slate — last slate 2026-10-31",
@@ -807,26 +807,63 @@
     {
       "id": 1,
       "sport": "NBA",
-      "time": "3:30 PM ET",
-      "away": "Oklahoma City Thunder",
-      "home": "Houston Rockets",
+      "time": "7:30 PM ET",
+      "away": "New Orleans Pelicans",
+      "home": "Toronto Raptors",
       "market": "Moneyline",
-      "play": "HOU ML",
-      "odds": -1300,
-      "marketProb": 89.2,
-      "modelProb": 96.2,
+      "play": "NOP ML",
+      "odds": 155,
+      "marketProb": 37.7,
+      "modelProb": 44.7,
+      "edge": 7,
+      "confidence": 85,
+      "grade": "A",
+      "line": [
+        155,
+        155,
+        155,
+        155,
+        155,
+        155
+      ],
+      "read": "Toronto is without Scottie Barnes and Kawhi Leonard; Jamison Battle is questionable. Line moved from TOR -236 to -184. Kalshi and Polymarket both have NOP +156. fair_clipped: +13.2pp over market.",
+      "factors": [
+        [
+          "Raw model edge",
+          84,
+          "+7 pp"
+        ],
+        [
+          "Shrunk edge",
+          56,
+          "+3.5 pp"
+        ]
+      ],
+      "label": "BET"
+    },
+    {
+      "id": 2,
+      "sport": "NBA",
+      "time": "8:00 PM ET",
+      "away": "Cleveland Cavaliers",
+      "home": "Boston Celtics",
+      "market": "Moneyline",
+      "play": "BOS ML",
+      "odds": -405,
+      "marketProb": 77.1,
+      "modelProb": 84.1,
       "edge": 7,
       "confidence": 85,
       "grade": "WATCH",
       "line": [
-        -1300,
-        -1300,
-        -1300,
-        -1300,
-        -1300,
-        -1300
+        -405,
+        -405,
+        -405,
+        -405,
+        -405,
+        -405
       ],
-      "read": "Thunder list nine players out, including Gilgeous-Alexander, Holmgren and Jalen Williams; Jabari Smith probable. Line moved from -8.5 to -16.5. fair_clipped: +10.2pp over market; price eats the edge.",
+      "read": "Cleveland played yesterday and Boston is rested; Jaylon Tyson and Nae'Qwan Tomlin are listed out. Cleveland had not filed its official report. Price is just past the -402 floor. fair_clipped: +9.7pp over market.",
       "factors": [
         [
           "Raw model edge",
@@ -842,75 +879,38 @@
       "label": "WATCH"
     },
     {
-      "id": 2,
-      "sport": "NBA",
-      "time": "6:00 PM ET",
-      "away": "Washington Wizards",
-      "home": "Cleveland Cavaliers",
-      "market": "Moneyline",
-      "play": "WAS ML",
-      "odds": 389,
-      "marketProb": 19.7,
-      "modelProb": 26.6,
-      "edge": 6.9,
-      "confidence": 85,
-      "grade": "PASS",
-      "line": [
-        389,
-        389,
-        389,
-        389,
-        389,
-        389
-      ],
-      "read": "Cavaliers without Tyson and Tomlin; Wizards played yesterday, have not filed; Anthony Davis and George listed questionable on the lineup page.",
-      "factors": [
-        [
-          "Raw model edge",
-          82.80000000000001,
-          "+6.9 pp"
-        ],
-        [
-          "Shrunk edge",
-          56,
-          "+3.5 pp"
-        ]
-      ],
-      "label": "LEAN"
-    },
-    {
       "id": 3,
       "sport": "NBA",
-      "time": "6:00 PM ET",
-      "away": "Charlotte Hornets",
-      "home": "Miami Heat",
+      "time": "9:00 PM ET",
+      "away": "Golden State Warriors",
+      "home": "Phoenix Suns",
       "market": "Moneyline",
-      "play": "CHA ML",
-      "odds": 310,
-      "marketProb": 23.4,
-      "modelProb": 24.3,
-      "edge": 0.8,
-      "confidence": 54,
+      "play": "PHX ML",
+      "odds": -372,
+      "marketProb": 75.7,
+      "modelProb": 79.4,
+      "edge": 3.7,
+      "confidence": 69,
       "grade": "WATCH",
       "line": [
-        310,
-        310,
-        310,
-        310,
-        310,
-        310
+        -372,
+        -372,
+        -372,
+        -372,
+        -372,
+        -372
       ],
-      "read": "Hornets on a back-to-back without Knueppel and Coby White; Allen and Diabate questionable; Charlotte report not filed.",
+      "read": "Golden State played yesterday; Curry, Green and Horford are listed out on the injury feed. Golden State had not filed its official report. Price too high for Phoenix.",
       "factors": [
         [
           "Raw model edge",
-          9.600000000000001,
-          "+0.8 pp"
+          44.400000000000006,
+          "+3.7 pp"
         ],
         [
           "Shrunk edge",
-          6.4,
-          "+0.4 pp"
+          28.8,
+          "+1.8 pp"
         ]
       ],
       "label": "WATCH"
@@ -918,179 +918,31 @@
     {
       "id": 4,
       "sport": "NBA",
-      "time": "6:00 PM ET",
-      "away": "Brooklyn Nets",
-      "home": "New York Knicks",
+      "time": "10:30 PM ET",
+      "away": "Minnesota Timberwolves",
+      "home": "Denver Nuggets",
       "market": "Moneyline",
-      "play": "BKN ML",
-      "odds": 396,
-      "marketProb": 19.4,
-      "modelProb": 20.8,
-      "edge": 1.5,
-      "confidence": 58,
+      "play": "DEN ML",
+      "odds": -216,
+      "marketProb": 65.7,
+      "modelProb": 68.2,
+      "edge": 2.5,
+      "confidence": 63,
       "grade": "WATCH",
       "line": [
-        396,
-        396,
-        396,
-        396,
-        396,
-        396
+        -216,
+        -216,
+        -216,
+        -216,
+        -216,
+        -216
       ],
-      "read": "Knicks without McBride, Shamet upgraded to questionable; Nets on a back-to-back and not filed.",
+      "read": "Both played yesterday. Anthony Edwards is out; DiVincenzo, Hyland and Clark are questionable, as is Hachimura for Denver. Neither team had filed its official report.",
       "factors": [
         [
           "Raw model edge",
-          18,
-          "+1.5 pp"
-        ],
-        [
-          "Shrunk edge",
-          11.2,
-          "+0.7 pp"
-        ]
-      ],
-      "label": "WATCH"
-    },
-    {
-      "id": 5,
-      "sport": "NBA",
-      "time": "6:00 PM ET",
-      "away": "Milwaukee Bucks",
-      "home": "Orlando Magic",
-      "market": "Moneyline",
-      "play": "MIL ML",
-      "odds": 276,
-      "marketProb": 25.6,
-      "modelProb": 31.6,
-      "edge": 6.1,
-      "confidence": 81,
-      "grade": "PASS",
-      "line": [
-        276,
-        276,
-        276,
-        276,
-        276,
-        276
-      ],
-      "read": "Magic without Banchero and Wagner on a back-to-back, not filed; Bucks without Turner, Kuzma, Jaquez; Ware questionable.",
-      "factors": [
-        [
-          "Raw model edge",
-          73.19999999999999,
-          "+6.1 pp"
-        ],
-        [
-          "Shrunk edge",
-          48,
-          "+3 pp"
-        ]
-      ],
-      "label": "LEAN"
-    },
-    {
-      "id": 6,
-      "sport": "NBA",
-      "time": "6:00 PM ET",
-      "away": "Utah Jazz",
-      "home": "Sacramento Kings",
-      "market": "Moneyline",
-      "play": "SAC ML",
-      "odds": 120,
-      "marketProb": 43.7,
-      "modelProb": 45.6,
-      "edge": 1.9,
-      "confidence": 60,
-      "grade": "WATCH",
-      "line": [
-        120,
-        120,
-        120,
-        120,
-        120,
-        120
-      ],
-      "read": "Jazz on a back-to-back, not filed; Kings without Keegan Murray; Raynaud return not confirmed, credit removed.",
-      "factors": [
-        [
-          "Raw model edge",
-          22.799999999999997,
-          "+1.9 pp"
-        ],
-        [
-          "Shrunk edge",
-          16,
-          "+1 pp"
-        ]
-      ],
-      "label": "WATCH"
-    },
-    {
-      "id": 7,
-      "sport": "NBA",
-      "time": "7:00 PM ET",
-      "away": "Portland Trail Blazers",
-      "home": "Detroit Pistons",
-      "market": "Moneyline",
-      "play": "POR ML",
-      "odds": 114,
-      "marketProb": 44.9,
-      "modelProb": 51.9,
-      "edge": 7,
-      "confidence": 85,
-      "grade": "PASS",
-      "line": [
-        114,
-        114,
-        114,
-        114,
-        114,
-        114
-      ],
-      "read": "Both on a back-to-back and neither filed; Pistons without Cunningham, Duren counted out by the model but listed questionable on the lineup page. fair_clipped: -10.7pp.",
-      "factors": [
-        [
-          "Raw model edge",
-          84,
-          "+7 pp"
-        ],
-        [
-          "Shrunk edge",
-          56,
-          "+3.5 pp"
-        ]
-      ],
-      "label": "LEAN"
-    },
-    {
-      "id": 8,
-      "sport": "NBA",
-      "time": "7:00 PM ET",
-      "away": "Atlanta Hawks",
-      "home": "San Antonio Spurs",
-      "market": "Moneyline",
-      "play": "SAS ML",
-      "odds": -227,
-      "marketProb": 66.7,
-      "modelProb": 69,
-      "edge": 2.3,
-      "confidence": 62,
-      "grade": "WATCH",
-      "line": [
-        -227,
-        -227,
-        -227,
-        -227,
-        -227,
-        -227
-      ],
-      "read": "Wembanyama upgraded from day-to-day to doubtful (-4.0 pts to Spurs); Jalen Johnson out; Hawks not filed.",
-      "factors": [
-        [
-          "Raw model edge",
-          27.599999999999998,
-          "+2.3 pp"
+          30,
+          "+2.5 pp"
         ],
         [
           "Shrunk edge",
@@ -1099,154 +951,6 @@
         ]
       ],
       "label": "WATCH"
-    },
-    {
-      "id": 9,
-      "sport": "NBA",
-      "time": "8:00 PM ET",
-      "away": "Indiana Pacers",
-      "home": "Denver Nuggets",
-      "market": "Moneyline",
-      "play": "DEN ML",
-      "odds": -407,
-      "marketProb": 77.1,
-      "modelProb": 80.5,
-      "edge": 3.3,
-      "confidence": 67,
-      "grade": "WATCH",
-      "line": [
-        -407,
-        -407,
-        -407,
-        -407,
-        -407,
-        -407
-      ],
-      "read": "Haliburton out; Hachimura doubtful; Pacers on a back-to-back and not filed.",
-      "factors": [
-        [
-          "Raw model edge",
-          39.599999999999994,
-          "+3.3 pp"
-        ],
-        [
-          "Shrunk edge",
-          27.2,
-          "+1.7 pp"
-        ]
-      ],
-      "label": "WATCH"
-    },
-    {
-      "id": 10,
-      "sport": "NBA",
-      "time": "8:30 PM ET",
-      "away": "Minnesota Timberwolves",
-      "home": "Golden State Warriors",
-      "market": "Moneyline",
-      "play": "GSW ML",
-      "odds": 100,
-      "marketProb": 47.9,
-      "modelProb": 50.7,
-      "edge": 2.8,
-      "confidence": 64,
-      "grade": "WATCH",
-      "line": [
-        100,
-        100,
-        100,
-        100,
-        100,
-        100
-      ],
-      "read": "Edwards out; Curry probable; Kuminga questionable; Porzingis not with the Warriors. Both teams filed.",
-      "factors": [
-        [
-          "Raw model edge",
-          33.599999999999994,
-          "+2.8 pp"
-        ],
-        [
-          "Shrunk edge",
-          22.4,
-          "+1.4 pp"
-        ]
-      ],
-      "label": "WATCH"
-    },
-    {
-      "id": 11,
-      "sport": "NBA",
-      "time": "9:00 PM ET",
-      "away": "Philadelphia 76ers",
-      "home": "LA Clippers",
-      "market": "Moneyline",
-      "play": "LAC ML",
-      "odds": 311,
-      "marketProb": 23.4,
-      "modelProb": 30.4,
-      "edge": 7,
-      "confidence": 85,
-      "grade": "PASS",
-      "line": [
-        311,
-        311,
-        311,
-        311,
-        311,
-        311
-      ],
-      "read": "Embiid doubtful; Clippers on a back-to-back and not filed, Ingram and Strus return credits removed. fair_clipped: +7.6pp over market.",
-      "factors": [
-        [
-          "Raw model edge",
-          84,
-          "+7 pp"
-        ],
-        [
-          "Shrunk edge",
-          56,
-          "+3.5 pp"
-        ]
-      ],
-      "label": "LEAN"
-    },
-    {
-      "id": 12,
-      "sport": "NBA",
-      "time": "9:00 PM ET",
-      "away": "Memphis Grizzlies",
-      "home": "Los Angeles Lakers",
-      "market": "Moneyline",
-      "play": "MEM ML",
-      "odds": 111,
-      "marketProb": 45.5,
-      "modelProb": 50.1,
-      "edge": 4.6,
-      "confidence": 73,
-      "grade": "PASS",
-      "line": [
-        111,
-        111,
-        111,
-        111,
-        111,
-        111
-      ],
-      "read": "Doncic upgraded to doubtful (-4.5 pts to Lakers); Grizzlies on a back-to-back and not filed; Sexton and Stewart return credits removed.",
-      "factors": [
-        [
-          "Raw model edge",
-          55.199999999999996,
-          "+4.6 pp"
-        ],
-        [
-          "Shrunk edge",
-          36.8,
-          "+2.3 pp"
-        ]
-      ],
-      "label": "LEAN"
     }
   ]
 }
