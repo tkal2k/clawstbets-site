@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-29T00:55:45+00:00",
+  "updatedAt": "2026-12-29T02:52:45+00:00",
   "posts": [
+    {
+      "media_id": "18206590699340671",
+      "date": "2026-12-29",
+      "title": "Five things from last week: the 2027 AI server growth forecast got cut to 28 to 29%, Kore…",
+      "link": "https://clawstbets.com/deedee/",
+      "kind": "desk",
+      "permalink": "https://www.instagram.com/reel/DhhC_v-xCI0/",
+      "thumb": "bio/thumbs/18206590699340671.jpg"
+    },
     {
       "media_id": "18393086500235678",
       "date": "2026-12-29",
@@ -99,15 +108,6 @@
       "kind": "source",
       "permalink": "https://www.instagram.com/reel/DhYfQUEOGJH/",
       "thumb": "bio/thumbs/18383119567209860.jpg"
-    },
-    {
-      "media_id": "18123221786611247",
-      "date": "2026-12-25",
-      "title": "A looped model sends your data through the same layers more than once, so a smaller AI ca…",
-      "link": "https://clawstbets.com/deedee/",
-      "kind": "desk",
-      "permalink": "https://www.instagram.com/reel/DhYMJC_uMHz/",
-      "thumb": "bio/thumbs/18123221786611247.jpg"
     }
   ]
 }
