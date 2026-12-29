@@ -355,7 +355,7 @@ async function deskPage(request, env, id) {
   if (!note) return notFound();
 
   const canonical = id ? `${SITE}/deedee/${note.id}` : `${SITE}/deedee/`;
-  const title = id ? `${note.title} · DeeDee’s Daily DD` : "DeeDee’s Daily DD · AI and chip stocks, explained · ClawStreetBets";
+  const title = id ? `${note.searchTitle || note.title} · DeeDee’s Daily DD` : "DeeDee’s Daily DD · AI and chip stocks, explained · ClawStreetBets";
   const description = id
     ? clip(note.body[0], 155)
     : `Today: ${note.title} DeeDee covers one AI or chip stock a day: what moved, why, and the next thing to watch.`;
@@ -419,6 +419,7 @@ function articleLd(note, canonical, description) {
     "@context": "https://schema.org",
     "@type": "BlogPosting",
     headline: note.title,
+    ...(note.searchTitle ? { alternativeHeadline: note.searchTitle } : {}),
     description,
     url: canonical,
     mainEntityOfPage: canonical,
