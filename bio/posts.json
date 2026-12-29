@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-29T02:52:45+00:00",
+  "updatedAt": "2026-12-29T16:20:32+00:00",
   "posts": [
+    {
+      "media_id": "18401428765161979",
+      "date": "2026-12-29",
+      "title": "sHBM is SK hynix's reported name for DRAM stacked right on top of the GPU, instead of bes…",
+      "link": "https://clawstbets.com/deedee/",
+      "kind": "desk",
+      "permalink": "https://www.instagram.com/reel/DhifblzPY2N/",
+      "thumb": "bio/thumbs/18401428765161979.jpg"
+    },
     {
       "media_id": "18206590699340671",
       "date": "2026-12-29",
@@ -99,15 +108,6 @@
       "kind": "source",
       "permalink": "https://www.instagram.com/reel/DhZGSs9BCK1/",
       "thumb": "bio/thumbs/18109372448644860.jpg"
-    },
-    {
-      "media_id": "18383119567209860",
-      "date": "2026-12-25",
-      "title": "Per Seoul Economic Daily, Micron took over a New York chip site 13 days after SK hynix's …",
-      "link": "https://en.sedaily.com/business/2026/12/25/micron-plants-flag-in-new-york-13-days-after-sk-hynix-exit",
-      "kind": "source",
-      "permalink": "https://www.instagram.com/reel/DhYfQUEOGJH/",
-      "thumb": "bio/thumbs/18383119567209860.jpg"
     }
   ]
 }
