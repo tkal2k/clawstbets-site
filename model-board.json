@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T14:00:06.080Z",
+  "generatedAt": "2026-12-29T17:30:05.734Z",
   "source": "live",
   "dataRoot": "",
   "meta": {
@@ -10,10 +10,10 @@
       "summary": ""
     },
     "nba": {
-      "state": "1 bet",
-      "date": "2026-12-28",
-      "count": 4,
-      "summary": "One bet: New Orleans +155. The other three games do not pay enough for their edge, and Cleveland, Golden State, Minnesota and Denver had not filed injury reports."
+      "state": "2 bets",
+      "date": "2026-12-29",
+      "count": 9,
+      "summary": "Two bets: Milwaukee +453 and Charlotte -115. Memphis and the Clippers also cleared but the limit is two a day."
     },
     "mlb": {
       "state": "no current slate — last slate 2026-10-31",
@@ -807,26 +807,63 @@
     {
       "id": 1,
       "sport": "NBA",
-      "time": "7:30 PM ET",
-      "away": "New Orleans Pelicans",
-      "home": "Toronto Raptors",
+      "time": "7:00 PM ET",
+      "away": "Chicago Bulls",
+      "home": "Atlanta Hawks",
       "market": "Moneyline",
-      "play": "NOP ML",
-      "odds": 155,
-      "marketProb": 37.7,
-      "modelProb": 44.7,
+      "play": "CHI ML",
+      "odds": 180,
+      "marketProb": 34.3,
+      "modelProb": 37.4,
+      "edge": 3.1,
+      "confidence": 66,
+      "grade": "PASS",
+      "line": [
+        180,
+        180,
+        180,
+        180,
+        180,
+        180
+      ],
+      "read": "Atlanta is without Jalen Johnson; CJ McCollum and Corey Kispert are questionable. Nic Claxton is questionable for Chicago. Our number sits a little under the market on Atlanta.",
+      "factors": [
+        [
+          "Raw model edge",
+          37.2,
+          "+3.1 pp"
+        ],
+        [
+          "Shrunk edge",
+          25.6,
+          "+1.6 pp"
+        ]
+      ],
+      "label": "LEAN"
+    },
+    {
+      "id": 2,
+      "sport": "NBA",
+      "time": "7:00 PM ET",
+      "away": "Orlando Magic",
+      "home": "Charlotte Hornets",
+      "market": "Moneyline",
+      "play": "CHA ML",
+      "odds": -115,
+      "marketProb": 51.3,
+      "modelProb": 58.3,
       "edge": 7,
       "confidence": 85,
       "grade": "A",
       "line": [
-        155,
-        155,
-        155,
-        155,
-        155,
-        155
+        -115,
+        -115,
+        -115,
+        -115,
+        -115,
+        -115
       ],
-      "read": "Toronto is without Scottie Barnes and Kawhi Leonard; Jamison Battle is questionable. Line moved from TOR -236 to -184. Kalshi and Polymarket both have NOP +156. fair_clipped: +13.2pp over market.",
+      "read": "Orlando is without Paolo Banchero and Franz Wagner. Moussa Diabate and Naz Reid are listed probable for Charlotte, so we count them as playing. Capped at 7 points over market.",
       "factors": [
         [
           "Raw model edge",
@@ -842,28 +879,102 @@
       "label": "BET"
     },
     {
-      "id": 2,
+      "id": 3,
+      "sport": "NBA",
+      "time": "7:00 PM ET",
+      "away": "LA Clippers",
+      "home": "Indiana Pacers",
+      "market": "Moneyline",
+      "play": "LAC ML",
+      "odds": 262,
+      "marketProb": 26.5,
+      "modelProb": 32.7,
+      "edge": 6.2,
+      "confidence": 81,
+      "grade": "PASS",
+      "line": [
+        262,
+        262,
+        262,
+        262,
+        262,
+        262
+      ],
+      "read": "Indiana is without Tyrese Haliburton; Pascal Siakam and Darius Garland are questionable. Returns for Brandon Ingram and Max Strus are not officially confirmed, so no credit was given. Cleared the bar but dropped to a lean: two bets a day is the limit.",
+      "factors": [
+        [
+          "Raw model edge",
+          74.4,
+          "+6.2 pp"
+        ],
+        [
+          "Shrunk edge",
+          49.6,
+          "+3.1 pp"
+        ]
+      ],
+      "label": "LEAN"
+    },
+    {
+      "id": 4,
       "sport": "NBA",
       "time": "8:00 PM ET",
-      "away": "Cleveland Cavaliers",
-      "home": "Boston Celtics",
+      "away": "Miami Heat",
+      "home": "Dallas Mavericks",
       "market": "Moneyline",
-      "play": "BOS ML",
-      "odds": -405,
-      "marketProb": 77.1,
-      "modelProb": 84.1,
-      "edge": 7,
-      "confidence": 85,
+      "play": "MIA ML",
+      "odds": -122,
+      "marketProb": 52.7,
+      "modelProb": 56.2,
+      "edge": 3.4,
+      "confidence": 67,
       "grade": "WATCH",
       "line": [
-        -405,
-        -405,
-        -405,
-        -405,
-        -405,
-        -405
+        -122,
+        -122,
+        -122,
+        -122,
+        -122,
+        -122
       ],
-      "read": "Cleveland played yesterday and Boston is rested; Jaylon Tyson and Nae'Qwan Tomlin are listed out. Cleveland had not filed its official report. Price is just past the -402 floor. fair_clipped: +9.7pp over market.",
+      "read": "Dallas is without Kyrie Irving, Dereck Lively and P.J. Washington. Miami is better on our ratings but the -122 price takes the value.",
+      "factors": [
+        [
+          "Raw model edge",
+          40.8,
+          "+3.4 pp"
+        ],
+        [
+          "Shrunk edge",
+          27.2,
+          "+1.7 pp"
+        ]
+      ],
+      "label": "WATCH"
+    },
+    {
+      "id": 5,
+      "sport": "NBA",
+      "time": "8:00 PM ET",
+      "away": "San Antonio Spurs",
+      "home": "Memphis Grizzlies",
+      "market": "Moneyline",
+      "play": "MEM ML",
+      "odds": 135,
+      "marketProb": 40.9,
+      "modelProb": 47.9,
+      "edge": 7,
+      "confidence": 85,
+      "grade": "PASS",
+      "line": [
+        135,
+        135,
+        135,
+        135,
+        135,
+        135
+      ],
+      "read": "San Antonio is without De'Aaron Fox and Keldon Johnson; Victor Wembanyama is questionable. No credit for Isaiah Stewart's return. Cleared the bar but dropped to a lean: two bets a day is the limit.",
       "factors": [
         [
           "Raw model edge",
@@ -876,78 +987,152 @@
           "+3.5 pp"
         ]
       ],
-      "label": "WATCH"
+      "label": "LEAN"
     },
     {
-      "id": 3,
+      "id": 6,
       "sport": "NBA",
-      "time": "9:00 PM ET",
-      "away": "Golden State Warriors",
-      "home": "Phoenix Suns",
+      "time": "8:00 PM ET",
+      "away": "Milwaukee Bucks",
+      "home": "Oklahoma City Thunder",
       "market": "Moneyline",
-      "play": "PHX ML",
-      "odds": -372,
-      "marketProb": 75.7,
-      "modelProb": 79.4,
-      "edge": 3.7,
-      "confidence": 69,
-      "grade": "WATCH",
+      "play": "MIL ML",
+      "odds": 453,
+      "marketProb": 17.4,
+      "modelProb": 24.4,
+      "edge": 7,
+      "confidence": 85,
+      "grade": "A",
       "line": [
-        -372,
-        -372,
-        -372,
-        -372,
-        -372,
-        -372
+        453,
+        453,
+        453,
+        453,
+        453,
+        453
       ],
-      "read": "Golden State played yesterday; Curry, Green and Horford are listed out on the injury feed. Golden State had not filed its official report. Price too high for Phoenix.",
+      "read": "Oklahoma City is without Holmgren, both Williamses, Wallace and Mitchell. Ratings see it far closer than the market; capped (fair_clipped: +17.4pp).",
       "factors": [
         [
           "Raw model edge",
-          44.400000000000006,
-          "+3.7 pp"
+          84,
+          "+7 pp"
         ],
         [
           "Shrunk edge",
-          28.8,
-          "+1.8 pp"
+          56,
+          "+3.5 pp"
+        ]
+      ],
+      "label": "BET"
+    },
+    {
+      "id": 7,
+      "sport": "NBA",
+      "time": "10:00 PM ET",
+      "away": "Brooklyn Nets",
+      "home": "Portland Trail Blazers",
+      "market": "Moneyline",
+      "play": "BKN ML",
+      "odds": 262,
+      "marketProb": 26.5,
+      "modelProb": 28.2,
+      "edge": 1.7,
+      "confidence": 59,
+      "grade": "WATCH",
+      "line": [
+        262,
+        262,
+        262,
+        262,
+        262,
+        262
+      ],
+      "read": "Damian Lillard is questionable (the model had him out), so Portland gets half that back. Donovan Clingan is questionable.",
+      "factors": [
+        [
+          "Raw model edge",
+          20.4,
+          "+1.7 pp"
+        ],
+        [
+          "Shrunk edge",
+          12.8,
+          "+0.8 pp"
         ]
       ],
       "label": "WATCH"
     },
     {
-      "id": 4,
+      "id": 8,
       "sport": "NBA",
-      "time": "10:30 PM ET",
-      "away": "Minnesota Timberwolves",
-      "home": "Denver Nuggets",
+      "time": "10:00 PM ET",
+      "away": "Philadelphia 76ers",
+      "home": "Sacramento Kings",
       "market": "Moneyline",
-      "play": "DEN ML",
-      "odds": -216,
-      "marketProb": 65.7,
-      "modelProb": 68.2,
-      "edge": 2.5,
-      "confidence": 63,
-      "grade": "WATCH",
+      "play": "PHI ML",
+      "odds": -397,
+      "marketProb": 76.7,
+      "modelProb": 74.4,
+      "edge": -2.3,
+      "confidence": 40,
+      "grade": "PASS",
       "line": [
-        -216,
-        -216,
-        -216,
-        -216,
-        -216,
-        -216
+        -397,
+        -397,
+        -397,
+        -397,
+        -397,
+        -397
       ],
-      "read": "Both played yesterday. Anthony Edwards is out; DiVincenzo, Hyland and Clark are questionable, as is Hachimura for Denver. Neither team had filed its official report.",
+      "read": "Joel Embiid and LeBron James are questionable and Philadelphia plays again tomorrow. No credit for Maxime Raynaud's return.",
       "factors": [
         [
           "Raw model edge",
-          30,
-          "+2.5 pp"
+          27.599999999999998,
+          "-2.3 pp"
         ],
         [
           "Shrunk edge",
           19.2,
-          "+1.2 pp"
+          "-1.2 pp"
+        ]
+      ],
+      "label": "LEAN"
+    },
+    {
+      "id": 9,
+      "sport": "NBA",
+      "time": "10:30 PM ET",
+      "away": "Houston Rockets",
+      "home": "Los Angeles Lakers",
+      "market": "Moneyline",
+      "play": "HOU ML",
+      "odds": -147,
+      "marketProb": 57.1,
+      "modelProb": 58,
+      "edge": 0.9,
+      "confidence": 55,
+      "grade": "WATCH",
+      "line": [
+        -147,
+        -147,
+        -147,
+        -147,
+        -147,
+        -147
+      ],
+      "read": "Luka Doncic is questionable. No credit for Collin Sexton's return.",
+      "factors": [
+        [
+          "Raw model edge",
+          10.8,
+          "+0.9 pp"
+        ],
+        [
+          "Shrunk edge",
+          6.4,
+          "+0.4 pp"
         ]
       ],
       "label": "WATCH"
