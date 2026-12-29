@@ -1,6 +1,74 @@
 {
-  "updatedAt": "2026-12-28T18:53:41+00:00",
+  "updatedAt": "2026-12-29T18:46:56+00:00",
   "notes": [
+    {
+      "id": "2026-12-29-mu-paid-the-parking-ticket",
+      "date": "2026-12-29",
+      "kind": "Market backdrop",
+      "ticker": "MU",
+      "symbol": "NASDAQ:MU",
+      "kicker": "MU paid the ticket",
+      "title": "The Pentagon tossed a Chinese chipmaker's ticket on a technicality. Micron paid the fine.",
+      "searchTitle": "Micron stock falls as Pentagon drops CXMT from military list",
+      "body": [
+        "At 8:45 Monday morning, the Pentagon filed a two-page notice, and Micron lost its composure in public. The stock was around $739 before the bell. Four minutes later it touched $712.67. The notice doesn't mention Micron once. It's about CXMT, China's biggest maker of DRAM, the working memory inside phones, laptops and servers. It just came off the Pentagon's list of Chinese military companies.",
+        "So was CXMT cleared? No. Think of a parking ticket that gets tossed because the officer skipped the paperwork. In August, a federal appeals court ruled for a different Chinese company, Hesai, which makes laser sensors. The court said the Pentagon had to show Hesai its unclassified evidence and let it respond before listing it. It hadn't. The Pentagon says dropping CXMT complies with that ruling. It also kept the right to write a fresh ticket.",
+        "Plot twist: Micron got over it by the close, then relapsed. It finished Monday at $746.26, above where it was when the notice landed. Its 1.83% loss for the day came from earlier, when chip stocks were sulking about the China export bill. SOXX, the chip-stock fund, rose 0.60%. Then Tuesday came. Around 1:45 p.m. Eastern, Micron was near $713, down about 4.4%, with SOXX down about 1.9%. That session isn't finished.",
+        "Read what the list actually does. It mostly stops the Pentagon and a few other agencies from doing business with a company. It never stopped a laptop maker from buying the chips. This summer, Nikkei reported that HP, Asus and Acer had started using small amounts of CXMT memory, at about Samsung's price. So much for the bargain bin.",
+        "The bigger wall is still standing. A separate law names CXMT directly. Starting December 23, 2027, federal agencies generally can't buy electronics with its chips inside, though there are exceptions and waivers. Monday's notice didn't touch that.",
+        "Now the part that would keep me up if I were Micron. Its phone and PC unit sold $13.5 billion last quarter, about a fifth of the company, at a 90% gross margin. That's 90 cents kept from every sales dollar after making the chips. On phone and laptop memory. Every rival in the neighborhood can see that porch light. Micron also says it shipped less in that unit. Higher prices did the lifting.",
+        "My read: the notice didn't create a competitor. CXMT already had 7.6% of DRAM sales early this year, per TrendForce. It reminded everyone that Micron's customers would love a fourth place to shop. Micron has the leverage while memory is scarce. When it isn't, those customers get picky, and that margin is the first thing they'll bring up.",
+        "Tempted because it's cheaper than it was before earnings? From the Dec. 17 close to Monday's, Micron fell 13.21%, and SOXX fell 4.15%. That gap is more than one piece of Pentagon paperwork. The catch is you'd be betting that record prices stay record. If they slip, the dip was just the first step down.",
+        "What I'm watching: that 90% in Micron's next report. If the phone and PC unit holds it, CXMT is background noise. If it drops while memory is still scarce, I'm wrong about who has the leverage. Filing over feelings."
+      ],
+      "reactions": [
+        {
+          "paragraph": 2,
+          "mood": "shook"
+        },
+        {
+          "paragraph": 3,
+          "mood": "side-eye"
+        },
+        {
+          "paragraph": 7,
+          "mood": "lip-lick"
+        }
+      ],
+      "performance": {
+        "window": "One completed session: Dec 24 close to Dec 28, 2026 close, the day the notice was filed (price return; Tuesday, Dec 29 was still trading at publication)",
+        "stockPct": -1.83,
+        "benchmark": "SOXX",
+        "benchmarkPct": 0.6
+      },
+      "flowRemark": "This morning's options pull has Micron bets going both ways, one hoping for a bounce and one bracing for a drop, and both run out this week. That's two people arguing about tomorrow, not a verdict on Chinese memory. I'm watching whether anyone pays for time past Micron's next report.",
+      "sources": [
+        {
+          "label": "Department of Defense: Notice of Removal of Designated Chinese Military Company (filed Dec 28, published Dec 29, 2026)",
+          "url": "https://public-inspection.federalregister.gov/2026-26493.pdf"
+        },
+        {
+          "label": "Federal Register: proposed rule on federal purchases of certain chips, naming CXMT (Feb 17, 2026)",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2026-02-17/html/2026-03065.htm"
+        },
+        {
+          "label": "Micron: fiscal Q1 2027 prepared remarks (phone and PC unit revenue, margin, shipments)",
+          "url": "https://s25.q4cdn.com/621799436/files/doc_financials/2027/q1/Q1FY27-Prepared-Remarks.pdf"
+        },
+        {
+          "label": "TrendForce: CXMT market share, and Nikkei's report on HP, Asus and Acer (Aug 4, 2026)",
+          "url": "https://www.trendforce.com/news/2026/08/04/news-cxmt-reportedly-eyes-second-beijing-12-inch-dram-fab-hp-asus-and-acer-said-to-begin-limited-use/"
+        },
+        {
+          "label": "StockAnalysis: CXMT removal, the Hesai court ruling and Micron's Monday move (Dec 29, 2026)",
+          "url": "https://stockanalysis.com/news/pentagon-removes-cxmt-chinese-military-list/"
+        },
+        {
+          "label": "StockAnalysis: SOXX daily price history",
+          "url": "https://stockanalysis.com/etf/soxx/history/"
+        }
+      ]
+    },
     {
       "id": "2026-12-28-amd-barely-fit-the-bag-sizer",
       "date": "2026-12-28",
