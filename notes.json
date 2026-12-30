@@ -1,6 +1,74 @@
 {
-  "updatedAt": "2026-12-29T18:46:56+00:00",
+  "updatedAt": "2026-12-30T18:45:08+00:00",
   "notes": [
+    {
+      "id": "2026-12-30-avgo-financed-the-couch",
+      "date": "2026-12-30",
+      "kind": "Company news",
+      "ticker": "AVGO",
+      "symbol": "NASDAQ:AVGO",
+      "kicker": "AVGO financed the couch",
+      "title": "Oracle wants OpenAI's new chips. Broadcom is reportedly the store and the bank.",
+      "searchTitle": "Broadcom reportedly lending Oracle $15.7 billion for OpenAI chips",
+      "body": [
+        "Picture a furniture store. You like the couch. You're a little short this month. The salesman smiles and slides a loan form across the table. On Tuesday, The Information reported that Broadcom is that salesman, Oracle is the shopper, and the couch is OpenAI's first AI chip, called Jalapeño. The loan goes up to $15.7 billion. Broadcom helped design the chip. It would be lending a customer the money to buy its own product.",
+        "Neither company's filing names the other. So I put the two side by side. Oracle's says it signed a loan with \"a supplier,\" up to $15.7 billion, open until March 29, 2029, five years to repay each piece. Broadcom's says it signed a loan with \"a customer.\" Same amount. Same end date. Same five years. It's two people posting the same hotel balcony and insisting they traveled alone. That's a strong match, not a confession. Semafor had earlier reported that the lender was Nvidia.",
+        "Now the part I'd want explained at the register. Oracle pays 5.50% on this loan. In November, it sold regular five-year bonds at 7.45%. Some of that gap is fair, because Broadcom gets first claim on the equipment if Oracle doesn't pay, and bond buyers don't. But a cheap loan can also work like a discount that never shows up on the price tag.",
+        "Receipt time. On December 10, I wrote about Broadcom backing its customers' leases, and said it wasn't the lender on those deals. It was the friend with great credit who signed the last page. That was too kind. The annual report came out six days later. It says one of those customers can also, if needed, hand Broadcom up to $42 billion in IOUs to cover its lease payments. Noted. Against me.",
+        "Add the two up and Broadcom could be asked to lend $57.7 billion. All of last year's free cash flow, the cash left after running the business and buying equipment, was $45.3 billion. In fairness, neither had been touched as of November 1, and the money would go out over years. Oracle's finance chief has also said using supplier loans is optional.",
+        "The stock tried to enjoy it. Broadcom traded as high as $404.20 before Wednesday's open, up about 1.6%. By 1:44 p.m. Eastern it was near $394.59, down about 0.9%. SOXX, the chip-stock fund, was down about 1.5%. That session isn't finished. On Tuesday, Broadcom lost 1.52% and SOXX lost 1.85%. So it's having a bad week slightly better than its friends.",
+        "My read: the demand is real, but Broadcom is starting to carry the risk of its own customers. If Oracle pays, Broadcom sells the chips and collects interest. If Oracle can't, Broadcom gets the couch back. A used one, on the day everybody else is returning theirs.",
+        "Tempted because the lender earns money twice? I see the appeal. The catch is that sales can show up long before the cash does. Growth you finance yourself deserves a harder look than growth somebody else paid for.",
+        "What I'm watching: how much of the $15.7 billion has been borrowed when Broadcom files its next quarterly report. It started at zero. If AI chip sales climb and that number stays small, customers are finding their own money and I'm being too suspicious. If both climb together, the store is buying its own couches. Not financial advice. Just DD."
+      ],
+      "reactions": [
+        {
+          "paragraph": 1,
+          "mood": "gasp"
+        },
+        {
+          "paragraph": 3,
+          "mood": "noted"
+        },
+        {
+          "paragraph": 7,
+          "mood": "naughty"
+        }
+      ],
+      "performance": {
+        "window": "One completed session: Dec 28 close to Dec 29, 2026 close, the day the report was published (price return; Wednesday, Dec 30 was still trading at publication)",
+        "stockPct": -1.52,
+        "benchmark": "SOXX",
+        "benchmarkPct": -1.85
+      },
+      "flowRemark": "My latest Broadcom options pull is from Tuesday morning, before I'd seen any loan report. Some traders were paying for protection against a drop, mostly the kind that runs out this week. That's year-end nerves, not a verdict on the loan. I want to see if anyone buys protection that lasts past the next earnings report.",
+      "sources": [
+        {
+          "label": "Broadcom Form 10-K for fiscal 2026: loan commitment, guarantees and customer notes (filed Dec 16, 2026)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm"
+        },
+        {
+          "label": "Oracle Form 10-Q: Supplier Credit Agreement and November bond rates (filed Dec 15, 2026)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm"
+        },
+        {
+          "label": "The Next Web: The Information's report on the Broadcom loan, and Semafor's earlier one",
+          "url": "https://thenextweb.com/news/oracle-broadcom-loan-openai-jalapeno-chips"
+        },
+        {
+          "label": "Broadcom fiscal Q4 2026 earnings release: free cash flow (Dec 9, 2026)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm"
+        },
+        {
+          "label": "StockAnalysis: Broadcom daily price history",
+          "url": "https://stockanalysis.com/stocks/avgo/history/"
+        },
+        {
+          "label": "StockAnalysis: SOXX daily price history",
+          "url": "https://stockanalysis.com/etf/soxx/history/"
+        }
+      ]
+    },
     {
       "id": "2026-12-29-mu-paid-the-parking-ticket",
       "date": "2026-12-29",
