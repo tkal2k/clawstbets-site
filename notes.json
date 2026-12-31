@@ -1,6 +1,74 @@
 {
-  "updatedAt": "2026-12-30T18:45:08+00:00",
+  "updatedAt": "2026-12-31T18:45:56+00:00",
   "notes": [
+    {
+      "id": "2026-12-31-pltr-crashed-the-new-years-party",
+      "date": "2026-12-31",
+      "kind": "Market backdrop",
+      "ticker": "PLTR",
+      "symbol": "NASDAQ:PLTR",
+      "kicker": "PLTR wore the sequins",
+      "title": "Palantir hit a record while chips cried in the bathroom. Michael Burry is betting on the hangover.",
+      "searchTitle": "Palantir stock hits record high: Maven AI growth vs. Burry's short",
+      "body": [
+        "It was the day before New Year's Eve, and the market was in a mood. Nvidia fell. Micron fell. SOXX, the chip-stock fund, lost 1.54%. Then Palantir walked in wearing sequins. It closed Wednesday at $212.92, up 2.11%, its highest close ever. For December through Wednesday, it was up about 26%.",
+        "The odd part: the company hadn't dropped any big news that day. The talk of the room was a research note. William Blair, a Wall Street firm, wrote that Maven, Palantir's AI software for military planning, now brings in money at a $1.1 billion yearly pace. That's up 158% from a year earlier. The analysts think it could reach about $2 billion in 2027.",
+        "Now meet the guest in the corner with his arms folded. Michael Burry, the investor from The Big Short, told his newsletter readers on December 21 that he'd bet against the stock again, at around $208. He called its half-trillion-dollar value \"laughable.\" Betting against means he borrowed shares and sold them, hoping to buy them back cheaper. By Wednesday's close, that bet was losing about 2%. Awkward, not fatal.",
+        "And he isn't mocking the sales. Nobody can. Last quarter, revenue grew 96% to $2.31 billion, with $1.13 billion in profit. Sales to American businesses passed sales to the U.S. government for the first time. That's a real company having a ridiculous year.",
+        "So the fight is about the price of the ticket. At Wednesday's close, buyers were paying roughly $60 for every $1 of sales Palantir expects this year. Sales, not profit. At that price, a great quarter isn't a surprise. It's the dress code.",
+        "Plot twist: the hottest product in the story is on short-term money. William Blair says a stopgap spending law passed in December gives Maven up to $568 million, from December through March. A stopgap is what Congress passes when the real budget isn't done. It's a situationship with an excellent allowance. He pays for everything. He just gets quiet when you bring up April.",
+        "I don't read that as a breakup warning. If the full amount gets spent, it's a faster pace than Maven's current one. But \"up to\" is a ceiling, not a promise, and that $2 billion forecast needs somebody to keep paying after March.",
+        "My read: the growth is earned, and the price has already spent it. Tempted to join Burry? The catch is ugly. A stock you own can only go to zero. A stock you've bet against can keep climbing, and so can your loss. Being right about \"too expensive\" doesn't come with a date.",
+        "By 1:42 p.m. Eastern on Thursday, Palantir was near $209.34, down about 1.7%, with SOXX down about 2.1%. That session isn't finished. What I'm watching: whether Congress gives Maven full-year money before the stopgap runs out. If it's big enough to support $2 billion, I'm being too fussy about the allowance. If it's another short extension, the sequins are rented. Not financial advice. Just DD."
+      ],
+      "reactions": [
+        {
+          "paragraph": 1,
+          "mood": "shook"
+        },
+        {
+          "paragraph": 5,
+          "mood": "side-eye"
+        },
+        {
+          "paragraph": 7,
+          "mood": "naughty"
+        }
+      ],
+      "performance": {
+        "window": "One completed session: Dec 29 close to Dec 30, 2026 close, the day of the record (price return; Thursday, Dec 31 was still trading at publication)",
+        "stockPct": 2.11,
+        "benchmark": "SOXX",
+        "benchmarkPct": -1.54
+      },
+      "flowRemark": "My latest Palantir options pull is thin, and buyers were paying up on both sides. That's a crowd that expects a big move and can't agree on the direction. I want to see whether protection that lasts past the next earnings report gets popular while the stock is still near its high.",
+      "sources": [
+        {
+          "label": "Yahoo Finance: record high, William Blair's Maven estimates and the stopgap funding (Dec 31, 2026)",
+          "url": "https://finance.yahoo.com/technology/article/palantir-stock-hits-record-high-as-its-biggest-pentagon-contract-surges-133636052.html"
+        },
+        {
+          "label": "Palantir Q3 2026 earnings release: revenue, profit and 2026 guidance (Nov 2, 2026)",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001321655/000132165526000045/a2026q3ex991pressrelease.htm"
+        },
+        {
+          "label": "TheStreet via Yahoo Finance: Michael Burry's Palantir short (Dec 22, 2026)",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-calls-stocks-price-031700608.html"
+        },
+        {
+          "label": "StockAnalysis: Palantir daily price history",
+          "url": "https://stockanalysis.com/stocks/pltr/history/"
+        },
+        {
+          "label": "StockAnalysis: Palantir market value and share count",
+          "url": "https://stockanalysis.com/stocks/pltr/"
+        },
+        {
+          "label": "StockAnalysis: SOXX daily price history",
+          "url": "https://stockanalysis.com/etf/soxx/history/"
+        }
+      ]
+    },
     {
       "id": "2026-12-30-avgo-financed-the-couch",
       "date": "2026-12-30",
