@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-31T16:29:19+00:00",
+  "updatedAt": "2026-12-31T19:35:35+00:00",
   "posts": [
+    {
+      "media_id": "17924406549499496",
+      "date": "2026-12-31",
+      "title": "A 15% tariff on imported refined copper starts Friday, and AI data centers are wired with…",
+      "link": "https://www.nbcnews.com/business/markets/trump-copper-tariffs-oil-iran-markets-rcna617217",
+      "kind": "source",
+      "permalink": "https://www.instagram.com/reel/Dhn_XGuzfKd/",
+      "thumb": "bio/thumbs/17924406549499496.jpg"
+    },
     {
       "media_id": "18036141296906818",
       "date": "2026-12-31",
@@ -99,15 +108,6 @@
       "kind": "desk",
       "permalink": "https://www.instagram.com/reel/Dhf6NisB1zk/",
       "thumb": "bio/thumbs/18106156316534795.jpg"
-    },
-    {
-      "media_id": "18155863294482119",
-      "date": "2026-12-28",
-      "title": "Hackers reportedly got into Samsung's internal cloud with a certificate stolen from a chi…",
-      "link": "https://en.sedaily.com/politics/2026/12/27/samsung-chip-staff-data-leaked-after-supplier-hacking",
-      "kind": "source",
-      "permalink": "https://www.instagram.com/reel/DheP0JfBGqF/",
-      "thumb": "bio/thumbs/18155863294482119.jpg"
     }
   ]
 }
