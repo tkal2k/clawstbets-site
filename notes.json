@@ -1,6 +1,75 @@
 {
-  "updatedAt": "2026-12-31T18:45:56+00:00",
+  "updatedAt": "2027-01-01T18:54:47+00:00",
   "notes": [
+    {
+      "id": "2027-01-01-nvda-scalpers-want-refunds",
+      "date": "2027-01-01",
+      "kind": "Company news",
+      "ticker": "NVDA",
+      "symbol": "NASDAQ:NVDA",
+      "kicker": "NVDA got booed anyway",
+      "title": "Nvidia doubled its sales and had its worst year since 2022. Now some resellers are returning tickets.",
+      "searchTitle": "Nvidia stock fell 28% in 2026: order cancellations and what's next",
+      "body": [
+        "It's New Year's Day, the market's closed, and somebody left Nvidia's year on the floor with the confetti. The stock ended 2026 at $134.85, down 27.69%. That's its worst year since 2022. SOXX, the chip-stock fund, gained 35.15%. The whole band had a hit year, and the lead singer got booed.",
+        "Now look at the sales. Last quarter, Nvidia brought in $115.8 billion, up 103% from a year earlier. Profit was $65.3 billion. This is an act that doubled its ticket money and watched its own poster go in the clearance bin.",
+        "The fresh gossip landed Tuesday. Reuters reported that some Nvidia distributors are seeing more canceled orders. Distributors are the middlemen who resell chips to buyers who don't shop with Nvidia directly. So, politely, the resellers. When resellers start handing back tickets, I put my drink down.",
+        "But check the receipt. The claim traces to one unnamed executive who talks with distributors. No names, no order counts, no dollar amounts. Nvidia didn't respond to a request for comment, and it has been saying demand is still bigger than supply. The reasons given were leadership upheaval, Washington's scrutiny of chips diverted to China, and customers having a harder time getting financing. That last one is the one I'd circle.",
+        "Because Nvidia has already booked the arenas. It has promised suppliers up to $390 billion, mostly to lock in memory and manufacturing. About $203 billion of that falls in its next fiscal year. Some of it can be canceled or moved, but that can cost extra. If a small customer can't get a loan, it drops an order. Nvidia still has the venue booked.",
+        "Plot twist, and it was hiding in the calendar. Nvidia expects about $130 billion in sales this quarter. That sounds like a 12% jump from the last one. But this quarter has 14 weeks instead of the usual 13. Spread the sales evenly, take out the extra week, and it's about $121 billion. That's roughly 4% growth. They added a show and called it a bigger tour.",
+        "In fairness, it's still an enormous tour. Nvidia also expects sales to grow about 75% next fiscal year, and the stock costs roughly 9 times the profit analysts expect. That's a low price for a company growing like this. Either the market is being dramatic, or it doesn't believe the setlist.",
+        "My read: it's the second one. Nobody is arguing about last year's tickets. They're arguing about who pays for next year's, and whether those buyers need a loan to get in. One anonymous report doesn't prove the crowd is leaving. It does tell me which door to watch.",
+        "Tempted by the clearance bin? Me too, a little. The catch is that a stock only looks cheap if those profit forecasts hold. If cancellations spread, the forecasts come down and the bargain disappears with them.",
+        "What I'm watching: the pile of unsold chips and parts in Nvidia's next quarterly report. It was $39.7 billion in October, up from $21.4 billion in January. If sales reach $130 billion and that pile stays about flat, the returns were noise and I was fussing over a few empty seats. If the pile jumps and sales come up short, the resellers knew first. Filing over feelings."
+      ],
+      "reactions": [
+        {
+          "paragraph": 0,
+          "mood": "sad"
+        },
+        {
+          "paragraph": 5,
+          "mood": "gasp"
+        },
+        {
+          "paragraph": 8,
+          "mood": "lip-lick"
+        }
+      ],
+      "performance": {
+        "window": "Full year 2026: Dec 31, 2025 close to Dec 31, 2026 close (split-adjusted price return; markets closed Jan 1)",
+        "stockPct": -27.69,
+        "benchmark": "SOXX",
+        "benchmarkPct": 35.15
+      },
+      "flowRemark": "My options pull is from before Thursday's open, after the cancellation report was out. Someone paid up for a quick rebound bet that runs out in mid-January, while the wider crowd leaned the other way. That's one person dancing at a party that's winding down. I want to see whether anyone buys upside that lasts past the next earnings report.",
+      "sources": [
+        {
+          "label": "24/7 Wall St. via Yahoo Finance: what the cancellation report did and didn't say (Dec 30, 2026)",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-still-down-25-133734587.html"
+        },
+        {
+          "label": "Nvidia Q3 fiscal 2027 results and fourth-quarter outlook (Nov 17, 2026)",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027"
+        },
+        {
+          "label": "Nvidia Form 10-Q for the quarter ended Oct 25, 2026: supplier commitments, inventory and the 14-week quarter",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
+        },
+        {
+          "label": "StockAnalysis: Nvidia valuation",
+          "url": "https://stockanalysis.com/stocks/nvda/"
+        },
+        {
+          "label": "StockAnalysis: Nvidia daily price history",
+          "url": "https://stockanalysis.com/stocks/nvda/history/"
+        },
+        {
+          "label": "StockAnalysis: SOXX daily price history",
+          "url": "https://stockanalysis.com/etf/soxx/history/"
+        }
+      ]
+    },
     {
       "id": "2026-12-31-pltr-crashed-the-new-years-party",
       "date": "2026-12-31",
