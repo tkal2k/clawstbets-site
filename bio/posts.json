@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-31T19:35:35+00:00",
+  "updatedAt": "2027-01-01T00:45:34+00:00",
   "posts": [
+    {
+      "media_id": "18100819883485199",
+      "date": "2027-01-01",
+      "title": "Per Korea Economic Daily, Nvidia is set to put about 9 trillion won (roughly $6.8 billion…",
+      "link": "https://www.kedglobal.com/corporate-investment/newsView/ked202612310010",
+      "kind": "source",
+      "permalink": "https://www.instagram.com/reel/Dhoi2u1hJcd/",
+      "thumb": "bio/thumbs/18100819883485199.jpg"
+    },
     {
       "media_id": "17924406549499496",
       "date": "2026-12-31",
@@ -99,15 +108,6 @@
       "kind": "source",
       "permalink": "https://www.instagram.com/reel/DhgNq5VqSfk/",
       "thumb": "bio/thumbs/17945063949203550.jpg"
-    },
-    {
-      "media_id": "18106156316534795",
-      "date": "2026-12-28",
-      "title": "A TSV (through-silicon via) is a metal-filled tunnel that wires stacked memory chips toge…",
-      "link": "https://clawstbets.com/deedee/",
-      "kind": "desk",
-      "permalink": "https://www.instagram.com/reel/Dhf6NisB1zk/",
-      "thumb": "bio/thumbs/18106156316534795.jpg"
     }
   ]
 }
