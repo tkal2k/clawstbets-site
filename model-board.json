@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T14:00:06.629Z",
+  "generatedAt": "2027-01-02T17:30:05.771Z",
   "source": "live",
   "dataRoot": "",
   "meta": {
@@ -10,10 +10,10 @@
       "summary": ""
     },
     "nba": {
-      "state": "NO-PLAY — model passed the slate",
-      "date": "2027-01-01",
-      "count": 6,
-      "summary": "Two bets cleared (Washington, LA Clippers) and are on hold: San Antonio and the Clippers had not filed injury reports. On hold until injury reports are filed: LAC ML (waiting on LAC), WAS ML (waiting on SAS)."
+      "state": "2 bets",
+      "date": "2027-01-02",
+      "count": 10,
+      "summary": "5 sides cleared; the two with the most edge are the bets (CHA ML, NOP ML), the daily limit."
     },
     "mlb": {
       "state": "no current slate — last slate 2026-10-31",
@@ -823,26 +823,26 @@
     {
       "id": 1,
       "sport": "NBA",
-      "time": "5:00 PM ET",
-      "away": "San Antonio Spurs",
-      "home": "Washington Wizards",
+      "time": "1:00 PM ET",
+      "away": "Cleveland Cavaliers",
+      "home": "Charlotte Hornets",
       "market": "Moneyline",
-      "play": "WAS ML",
-      "odds": 498,
-      "marketProb": 16.1,
-      "modelProb": 23.1,
+      "play": "CHA ML",
+      "odds": 109,
+      "marketProb": 45.9,
+      "modelProb": 52.9,
       "edge": 7,
       "confidence": 85,
-      "grade": "PASS",
+      "grade": "A",
       "line": [
-        498,
-        498,
-        498,
-        498,
-        498,
-        498
+        109,
+        109,
+        109,
+        109,
+        109,
+        109
       ],
-      "read": "San Antonio played last night and is without De'Aaron Fox; Washington has Kyshawn George out and Alex Sarr questionable. San Antonio had not filed its injury report. fair_clipped: +14.6pp",
+      "read": "Official report: Allen, Porter and Tyson are all questionable for Cleveland; the model had Tyson out and the other two day-to-day. fair_clipped: +8.6pp",
       "factors": [
         [
           "Raw model edge",
@@ -855,68 +855,105 @@
           "+3.5 pp"
         ]
       ],
-      "label": "LEAN"
+      "label": "BET"
     },
     {
       "id": 2,
       "sport": "NBA",
-      "time": "7:30 PM ET",
-      "away": "Orlando Magic",
-      "home": "Detroit Pistons",
+      "time": "5:00 PM ET",
+      "away": "New York Knicks",
+      "home": "Denver Nuggets",
       "market": "Moneyline",
-      "play": "DET ML",
-      "odds": -268,
-      "marketProb": 70,
-      "modelProb": 72.1,
-      "edge": 2.1,
-      "confidence": 61,
-      "grade": "WATCH",
+      "play": "DEN ML",
+      "odds": -174,
+      "marketProb": 61,
+      "modelProb": 67.5,
+      "edge": 6.6,
+      "confidence": 83,
+      "grade": "PASS",
       "line": [
-        -268,
-        -268,
-        -268,
-        -268,
-        -268,
-        -268
+        -174,
+        -174,
+        -174,
+        -174,
+        -174,
+        -174
       ],
-      "read": "Detroit is without Cade Cunningham and John Collins; Orlando, on a second night in a row, is without Paolo Banchero and Franz Wagner. Orlando had not filed its report.",
+      "read": "Official report: Anunoby questionable and Shamet doubtful for New York.",
       "factors": [
         [
           "Raw model edge",
-          25.200000000000003,
-          "+2.1 pp"
+          79.19999999999999,
+          "+6.6 pp"
         ],
         [
           "Shrunk edge",
-          16,
-          "+1 pp"
+          52.8,
+          "+3.3 pp"
+        ]
+      ],
+      "label": "LEAN"
+    },
+    {
+      "id": 3,
+      "sport": "NBA",
+      "time": "7:00 PM ET",
+      "away": "Minnesota Timberwolves",
+      "home": "Indiana Pacers",
+      "market": "Moneyline",
+      "play": "IND ML",
+      "odds": 120,
+      "marketProb": 43.7,
+      "modelProb": 43.9,
+      "edge": 0.3,
+      "confidence": 52,
+      "grade": "WATCH",
+      "line": [
+        120,
+        120,
+        120,
+        120,
+        120,
+        120
+      ],
+      "read": "No official-report change to the model's injury inputs.",
+      "factors": [
+        [
+          "Raw model edge",
+          8,
+          "+0.3 pp"
+        ],
+        [
+          "Shrunk edge",
+          6,
+          "+0.1 pp"
         ]
       ],
       "label": "WATCH"
     },
     {
-      "id": 3,
+      "id": 4,
       "sport": "NBA",
-      "time": "7:30 PM ET",
-      "away": "LA Clippers",
-      "home": "Toronto Raptors",
+      "time": "7:00 PM ET",
+      "away": "Miami Heat",
+      "home": "New Orleans Pelicans",
       "market": "Moneyline",
-      "play": "LAC ML",
-      "odds": 319,
-      "marketProb": 22.9,
-      "modelProb": 29.9,
+      "play": "NOP ML",
+      "odds": 216,
+      "marketProb": 30.4,
+      "modelProb": 37.4,
       "edge": 7,
       "confidence": 85,
-      "grade": "PASS",
+      "grade": "A",
       "line": [
-        319,
-        319,
-        319,
-        319,
-        319,
-        319
+        216,
+        216,
+        216,
+        216,
+        216,
+        216
       ],
-      "read": "Toronto is without Kawhi Leonard and Scottie Barnes. No credit is given for Brandon Ingram or Max Strus returning because neither is officially confirmed. The Clippers had not filed their report. fair_clipped: -18.5pp",
+      "read": "Official report: Williamson, Bey and Larsson are probable. fair_clipped: +7.5pp",
       "factors": [
         [
           "Raw model edge",
@@ -929,78 +966,41 @@
           "+3.5 pp"
         ]
       ],
-      "label": "LEAN"
-    },
-    {
-      "id": 4,
-      "sport": "NBA",
-      "time": "8:00 PM ET",
-      "away": "Philadelphia 76ers",
-      "home": "Milwaukee Bucks",
-      "market": "Moneyline",
-      "play": "PHI ML",
-      "odds": -660,
-      "marketProb": 83.5,
-      "modelProb": 81.9,
-      "edge": -1.6,
-      "confidence": 42,
-      "grade": "PASS",
-      "line": [
-        -660,
-        -660,
-        -660,
-        -660,
-        -660,
-        -660
-      ],
-      "read": "Milwaukee played last night and is without Jaime Jaquez Jr. and Myles Turner. Milwaukee had not filed its report.",
-      "factors": [
-        [
-          "Raw model edge",
-          19.200000000000003,
-          "-1.6 pp"
-        ],
-        [
-          "Shrunk edge",
-          12.8,
-          "-0.8 pp"
-        ]
-      ],
-      "label": "LEAN"
+      "label": "BET"
     },
     {
       "id": 5,
       "sport": "NBA",
-      "time": "8:30 PM ET",
+      "time": "7:30 PM ET",
       "away": "Dallas Mavericks",
-      "home": "Houston Rockets",
+      "home": "Atlanta Hawks",
       "market": "Moneyline",
-      "play": "HOU ML",
-      "odds": -750,
-      "marketProb": 84.8,
-      "modelProb": 88.7,
-      "edge": 4,
-      "confidence": 70,
+      "play": "DAL ML",
+      "odds": 196,
+      "marketProb": 32.5,
+      "modelProb": 33.3,
+      "edge": 0.9,
+      "confidence": 55,
       "grade": "WATCH",
       "line": [
-        -750,
-        -750,
-        -750,
-        -750,
-        -750,
-        -750
+        196,
+        196,
+        196,
+        196,
+        196,
+        196
       ],
-      "read": "Dallas lists Cooper Flagg doubtful on the official report (the model had him day-to-day) and is without Kyrie Irving and Dereck Lively II. Houston +3.1 points for Flagg.",
+      "read": "No official-report change to the model's injury inputs.",
       "factors": [
         [
           "Raw model edge",
-          48,
-          "+4 pp"
+          10.8,
+          "+0.9 pp"
         ],
         [
           "Shrunk edge",
-          32,
-          "+2 pp"
+          6.4,
+          "+0.4 pp"
         ]
       ],
       "label": "WATCH"
@@ -1008,36 +1008,184 @@
     {
       "id": 6,
       "sport": "NBA",
-      "time": "9:30 PM ET",
-      "away": "Boston Celtics",
-      "home": "Utah Jazz",
+      "time": "8:00 PM ET",
+      "away": "Los Angeles Lakers",
+      "home": "Chicago Bulls",
       "market": "Moneyline",
-      "play": "BOS ML",
-      "odds": -348,
-      "marketProb": 74.6,
-      "modelProb": 77.9,
-      "edge": 3.3,
-      "confidence": 67,
-      "grade": "WATCH",
+      "play": "LAL ML",
+      "odds": -283,
+      "marketProb": 71,
+      "modelProb": 68,
+      "edge": -3,
+      "confidence": 40,
+      "grade": "PASS",
       "line": [
-        -348,
-        -348,
-        -348,
-        -348,
-        -348,
-        -348
+        -283,
+        -283,
+        -283,
+        -283,
+        -283,
+        -283
       ],
-      "read": "Utah is without Ace Bailey, Darryn Peterson, Jaxson Hayes, Josh Green and Jusuf Nurkic; Boston lists Jayson Tatum questionable for rest.",
+      "read": "Official report: Kessler and Giddey are questionable.",
       "factors": [
         [
           "Raw model edge",
-          39.599999999999994,
-          "+3.3 pp"
+          36,
+          "-3 pp"
         ],
         [
           "Shrunk edge",
-          25.6,
-          "+1.6 pp"
+          24,
+          "-1.5 pp"
+        ]
+      ],
+      "label": "LEAN"
+    },
+    {
+      "id": 7,
+      "sport": "NBA",
+      "time": "8:00 PM ET",
+      "away": "Utah Jazz",
+      "home": "Oklahoma City Thunder",
+      "market": "Moneyline",
+      "play": "UTA ML",
+      "odds": 451,
+      "marketProb": 17.4,
+      "modelProb": 24.4,
+      "edge": 7,
+      "confidence": 85,
+      "grade": "PASS",
+      "line": [
+        451,
+        451,
+        451,
+        451,
+        451,
+        451
+      ],
+      "read": "No official-report change to the model's injury inputs. fair_clipped: -23.0pp",
+      "factors": [
+        [
+          "Raw model edge",
+          84,
+          "+7 pp"
+        ],
+        [
+          "Shrunk edge",
+          56,
+          "+3.5 pp"
+        ]
+      ],
+      "label": "LEAN"
+    },
+    {
+      "id": 8,
+      "sport": "NBA",
+      "time": "8:30 PM ET",
+      "away": "Brooklyn Nets",
+      "home": "Golden State Warriors",
+      "market": "Moneyline",
+      "play": "BKN ML",
+      "odds": 249,
+      "marketProb": 27.5,
+      "modelProb": 34.5,
+      "edge": 7,
+      "confidence": 85,
+      "grade": "PASS",
+      "line": [
+        249,
+        249,
+        249,
+        249,
+        249,
+        249
+      ],
+      "read": "Official report: Curry is probable. fair_clipped: -10.6pp",
+      "factors": [
+        [
+          "Raw model edge",
+          84,
+          "+7 pp"
+        ],
+        [
+          "Shrunk edge",
+          56,
+          "+3.5 pp"
+        ]
+      ],
+      "label": "LEAN"
+    },
+    {
+      "id": 9,
+      "sport": "NBA",
+      "time": "9:00 PM ET",
+      "away": "Sacramento Kings",
+      "home": "Phoenix Suns",
+      "market": "Moneyline",
+      "play": "PHX ML",
+      "odds": -670,
+      "marketProb": 83.6,
+      "modelProb": 84.7,
+      "edge": 1.1,
+      "confidence": 56,
+      "grade": "WATCH",
+      "line": [
+        -670,
+        -670,
+        -670,
+        -670,
+        -670,
+        -670
+      ],
+      "read": "No official-report change to the model's injury inputs.",
+      "factors": [
+        [
+          "Raw model edge",
+          13.200000000000001,
+          "+1.1 pp"
+        ],
+        [
+          "Shrunk edge",
+          9.6,
+          "+0.6 pp"
+        ]
+      ],
+      "label": "WATCH"
+    },
+    {
+      "id": 10,
+      "sport": "NBA",
+      "time": "10:00 PM ET",
+      "away": "Boston Celtics",
+      "home": "Portland Trail Blazers",
+      "market": "Moneyline",
+      "play": "BOS ML",
+      "odds": -113,
+      "marketProb": 50.9,
+      "modelProb": 55.6,
+      "edge": 4.7,
+      "confidence": 74,
+      "grade": "WATCH",
+      "line": [
+        -113,
+        -113,
+        -113,
+        -113,
+        -113,
+        -113
+      ],
+      "read": "Official report: Morant is questionable; Boston has not filed.",
+      "factors": [
+        [
+          "Raw model edge",
+          56.400000000000006,
+          "+4.7 pp"
+        ],
+        [
+          "Shrunk edge",
+          38.4,
+          "+2.4 pp"
         ]
       ],
       "label": "WATCH"
