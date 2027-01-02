@@ -1,6 +1,76 @@
 {
-  "updatedAt": "2027-01-01T18:54:47+00:00",
+  "updatedAt": "2027-01-02T18:45:39+00:00",
   "notes": [
+    {
+      "id": "2027-01-02-mu-happy-hour-sign",
+      "date": "2027-01-02",
+      "kind": "Market backdrop",
+      "ticker": "MU",
+      "symbol": "NASDAQ:MU",
+      "kicker": "MU saw happy hour",
+      "title": "Korea just had its biggest chip month ever. Micron fell nine days straight, and somebody put out a happy hour sign.",
+      "searchTitle": "Why Micron stock fell 9 days in a row: DDR5 memory prices slip",
+      "body": [
+        "Friday was New Year's Day, and South Korea showed up with a bar receipt as long as my arm. Its chip exports hit $74.45 billion in December, up 258.5% from a year earlier. That's a record. Meanwhile Micron was outside on the curb. It closed 2026 at $680.03, after falling nine sessions in a row.",
+        "Add up those nine days and Micron lost 20.91%. SOXX, the chip-stock fund, lost 8.81%. So the whole group had a rough end to the year, and Micron had the kind people text you about.",
+        "Korea is Samsung and SK hynix's home turf, so those aren't Micron's sales. But all three pour the same drink: memory, the chips that hold whatever a computer is working on. If the room is that packed, why is Micron crying?",
+        "Plot twist: check the window. The contract price of a common memory chip, a 16-gigabit DDR5, slipped from $51 in November to $46 in December. That's down 9.8%, and it ended a climb that began in spring 2025. A popular storage chip fell 13.9%. That's the first happy hour sign DDR5 has hung in over a year.",
+        "Before anyone flips a table, read who gets the discount. That $46 price is for companies that buy loose chips and build memory sticks. The finished stick sold to PC makers stayed at $280. And Korea says the average price of the DRAM it exported, the working-memory kind, still rose 6.3% from November. So the well drinks got cheaper, and the average tab went up anyway.",
+        "PC makers aren't thirsty, though. They reportedly had 12 to 15 weeks of memory stashed in December, up from 7 to 10 at the start of the quarter. They've been drinking at home. TrendForce, the firm that tracks these prices, now expects PC memory contracts to go flat to slightly up this quarter.",
+        "Receipt time. On Tuesday I said buying Micron's dip meant betting that record prices stay record, and that if they slipped, the dip was just the first step down. One of them slipped. The stock has dropped another 8.88% since that Monday's close. Noted.",
+        "Micron does have a VIP section. Its fanciest AI memory is sold out for 2027, with prices already set. It also has 29 long-term deals where customers pay for what they reserved, whether they drink it or not. Customers have put up $41 billion in commitments, mostly cash deposits. Those tables don't care about happy hour.",
+        "My read: this is a crack in the cheap seats, not a collapse. But PCs and phones were about a fifth of Micron's sales last quarter, and that's the part of the room that can just go home. The stock isn't arguing with the record. It's asking whether the record was last call.",
+        "Tempted after nine red days? I get it. A losing streak isn't a discount code, though. The catch is that memory prices can keep sliding long after a stock looks cheap.",
+        "What I'm watching: January's price for that same DDR5 chip, due around the end of the month. If it holds near $46 or climbs, December was a year-end clearance and I'm being dramatic. If it drops again and the PC sticks follow it down, happy hour is the new menu. Filing over feelings."
+      ],
+      "reactions": [
+        {
+          "paragraph": 3,
+          "mood": "shook"
+        },
+        {
+          "paragraph": 6,
+          "mood": "noted"
+        },
+        {
+          "paragraph": 9,
+          "mood": "naughty"
+        }
+      ],
+      "performance": {
+        "window": "Nine completed sessions: Dec 17 close to Dec 31, 2026 close, Micron's full losing streak (price return; markets were closed Jan 1 and the weekend)",
+        "stockPct": -20.91,
+        "benchmark": "SOXX",
+        "benchmarkPct": -8.81
+      },
+      "flowRemark": "My latest Micron options pull is from before Thursday's open, so it can't know about Korea's record. Someone was paying up for a bet on more downside, and it runs out soon. That's a quick grudge, not a long-term opinion. I want to see whether anyone buys protection that lasts past the next earnings report.",
+      "sources": [
+        {
+          "label": "Edge Consultancy: Korea trade ministry's December chip exports, memory export prices and contract prices (Jan 2027)",
+          "url": "https://edgeconsultancykw.com/south-korea-exports-record-december-2026-1-trillion/"
+        },
+        {
+          "label": "Arab Hardware: December DDR5, PC module and storage contract prices, citing TrendForce and Yonhap (Dec 31, 2026)",
+          "url": "https://arabhardware.net/en/news/dram-contract-prices-december"
+        },
+        {
+          "label": "TrendForce: DRAM contract prices and first-quarter outlook (updated Dec 31, 2026)",
+          "url": "https://www.trendforce.com/price/dram/dram_contract"
+        },
+        {
+          "label": "Micron: fiscal Q1 2027 prepared remarks (long-term deals, commitments, sold-out AI memory, PC and phone unit)",
+          "url": "https://s25.q4cdn.com/621799436/files/doc_financials/2027/q1/Q1FY27-Prepared-Remarks.pdf"
+        },
+        {
+          "label": "StockAnalysis: Micron daily price history",
+          "url": "https://stockanalysis.com/stocks/mu/history/"
+        },
+        {
+          "label": "StockAnalysis: SOXX daily price history",
+          "url": "https://stockanalysis.com/etf/soxx/history/"
+        }
+      ]
+    },
     {
       "id": "2027-01-01-nvda-scalpers-want-refunds",
       "date": "2027-01-01",
